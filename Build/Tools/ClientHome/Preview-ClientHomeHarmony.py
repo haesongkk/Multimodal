@@ -1,12 +1,13 @@
-"""Open Harmony or the untouched Original using the running editor bridge."""
+"""Open the retained Harmony map using the running editor bridge."""
 import sys, time
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / 'Outputs/ClientHomeLinear'))
 from mcp_client import call
 
-style = sys.argv[1] if len(sys.argv) > 1 else 'Harmony'
-assert style in ['Harmony', 'Original']
+style = 'Harmony'
+if len(sys.argv)>1 and sys.argv[1]!='Harmony':
+    raise SystemExit('Only LV_ClientHome_Harmony is retained in this project.')
 call('call_tool', {'toolset_name':'EditorToolset.EditorAppToolset','tool_name':'StopPIE','arguments':{}})
 done = ROOT / 'Outputs/ClientHomeHarmony/preview_ready.txt'
 token = str(time.time_ns())

@@ -1,7 +1,0 @@
-{
-  "blueprint": "/Game/Multimodal/90_Sandbox/Experiments/ClientHome/Framework/BP_CH_Player_StylePreview",
-  "status": "<BlueprintStatus.BS_UP_TO_DATE: 3>",
-  "mesh": "/Game/Multimodal/03_Graphics/Meshes/Characters/Detective/SK_Detective.SK_Detective",
-  "function_nodes": 21,
-  "initial_state": -1
-}

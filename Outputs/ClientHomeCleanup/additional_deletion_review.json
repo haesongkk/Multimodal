@@ -1,0 +1,87 @@
+[
+  {
+    "path": "D:\\Multimodal\\SourceAssets\\ClientHome\\Papercraft",
+    "files": 37,
+    "bytes": 745324.0
+  },
+  {
+    "path": "D:\\Multimodal\\SourceAssets\\ClientHome\\Storybook",
+    "files": 17,
+    "bytes": 3688634.0
+  },
+  {
+    "path": "D:\\Multimodal\\Outputs\\ClientHomeStyles",
+    "files": 35,
+    "bytes": 16709713.0
+  },
+  {
+    "path": "D:\\Multimodal\\Outputs\\ClientHomeStorybook",
+    "files": 18,
+    "bytes": 25512.0
+  },
+  {
+    "path": "D:\\Multimodal\\Outputs\\ClientHomeVideos",
+    "files": 29,
+    "bytes": 52542399.0
+  },
+  {
+    "path": "D:\\Multimodal\\Build\\Tools\\ClientHome\\Apply-SandboxDetective.py",
+    "files": 1,
+    "bytes": 5507.0
+  },
+  {
+    "path": "D:\\Multimodal\\Build\\Tools\\ClientHome\\Verify-SandboxDetective.py",
+    "files": 1,
+    "bytes": 2759.0
+  },
+  {
+    "path": "D:\\Multimodal\\Build\\Tools\\ClientHome\\Build-ClientHomeHarmony.py",
+    "files": 1,
+    "bytes": 10109.0
+  },
+  {
+    "path": "D:\\Multimodal\\Build\\Tools\\ClientHome\\Fix-CameraLeftBound.py",
+    "files": 1,
+    "bytes": 1434.0
+  },
+  {
+    "path": "D:\\Multimodal\\Build\\Tools\\ClientHome\\Inspect-CameraBounds.py",
+    "files": 1,
+    "bytes": 1454.0
+  },
+  {
+    "path": "D:\\Multimodal\\Build\\Tools\\ClientHome\\Preview-CameraLeft.py",
+    "files": 1,
+    "bytes": 208.0
+  },
+  {
+    "path": "D:\\Multimodal\\Build\\Tools\\ClientHome\\Verify-CameraBounds.py",
+    "files": 1,
+    "bytes": 1521.0
+  },
+  {
+    "path": "D:\\Multimodal\\Build\\Tools\\ClientHome\\Fix-HarmonyLocomotion.py",
+    "files": 1,
+    "bytes": 7464.0
+  },
+  {
+    "path": "D:\\Multimodal\\Build\\Tools\\ClientHome\\Straighten-HarmonyRun.py",
+    "files": 1,
+    "bytes": 2509.0
+  },
+  {
+    "path": "D:\\Multimodal\\Build\\Tools\\ClientHome\\Use-HarmonyWalk.py",
+    "files": 1,
+    "bytes": 1980.0
+  },
+  {
+    "path": "D:\\Multimodal\\Docs\\ClientHome\\StyleComparison.md",
+    "files": 1,
+    "bytes": 4490.0
+  },
+  {
+    "path": "D:\\Multimodal\\Docs\\ClientHome\\CameraBounds.md",
+    "files": 1,
+    "bytes": 1263.0
+  }
+]
