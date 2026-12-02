@@ -1,0 +1,7 @@
+{
+  "map": "LV_ClientHome_Harmony",
+  "pawn": "/Game/Multimodal/90_Sandbox/Experiments/ClientHome/Harmony/Framework/BP_CH_Player_Harmony.BP_CH_Player_Harmony_C",
+  "material": "/Game/Multimodal/90_Sandbox/Experiments/ClientHome/Harmony/Materials/M_CH_Harmony_Detective.M_CH_Harmony_Detective",
+  "state": 0,
+  "position": "<Struct 'Vector' (0x000001CA195C3E40) {x: -1450.000000, y: 110.000000, z: 111.102965}>"
+}

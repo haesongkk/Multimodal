@@ -1,0 +1,2924 @@
+{
+  "index": 20,
+  "hold_until": 771817.25,
+  "last": 771817.25,
+  "start": 771659.593,
+  "events": [
+    {
+      "action": "Confirm",
+      "count": 0
+    },
+    {
+      "action": "Interact",
+      "clue": 5,
+      "count": 1
+    },
+    {
+      "action": "Confirm",
+      "count": 1
+    },
+    {
+      "action": "Interact",
+      "clue": 2,
+      "count": 2
+    },
+    {
+      "action": "Confirm",
+      "count": 2
+    },
+    {
+      "action": "Interact",
+      "clue": 6,
+      "count": 3
+    },
+    {
+      "action": "Confirm",
+      "count": 3
+    },
+    {
+      "action": "Interact",
+      "clue": 1,
+      "count": 4
+    },
+    {
+      "action": "Confirm",
+      "count": 4
+    },
+    {
+      "action": "Interact",
+      "clue": 3,
+      "count": 5
+    },
+    {
+      "action": "Confirm",
+      "count": 5
+    },
+    {
+      "action": "Confirm",
+      "count": 5
+    },
+    {
+      "action": "Interact",
+      "clue": 4,
+      "count": 5
+    }
+  ],
+  "stuck": 0,
+  "last_pos": [
+    -1649.2218156219697,
+    126.49349071159595
+  ],
+  "complete": true,
+  "poses": [
+    {
+      "time": 0.33,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.0
+    },
+    {
+      "time": 0.66,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.33333349227905273
+    },
+    {
+      "time": 1.0,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.6666669845581055
+    },
+    {
+      "time": 1.33,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 1.0000005960464478
+    },
+    {
+      "time": 1.67,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 1.3333340883255005
+    },
+    {
+      "time": 1.98,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 1.6666676998138428
+    },
+    {
+      "time": 2.33,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 2.0000011920928955
+    },
+    {
+      "time": 2.66,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 2.3333346843719482
+    },
+    {
+      "time": 2.98,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 2.66666841506958
+    },
+    {
+      "time": 3.33,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 3.000001907348633
+    },
+    {
+      "time": 3.66,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 3.3333353996276855
+    },
+    {
+      "time": 3.98,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 3.6666688919067383
+    },
+    {
+      "time": 4.33,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.03333568572998047
+    },
+    {
+      "time": 4.66,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.36666929721832275
+    },
+    {
+      "time": 5.0,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.7000027894973755
+    },
+    {
+      "time": 5.33,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 1.0333361625671387
+    },
+    {
+      "time": 5.66,
+      "state": 1,
+      "speed": 219.99999999999937,
+      "animation_position": 0.0
+    },
+    {
+      "time": 6.0,
+      "state": 1,
+      "speed": 220.00000000000114,
+      "animation_position": 0.33333349227905273
+    },
+    {
+      "time": 6.33,
+      "state": 1,
+      "speed": 219.99999999999983,
+      "animation_position": 0.666667103767395
+    },
+    {
+      "time": 6.66,
+      "state": 1,
+      "speed": 219.99999999999937,
+      "animation_position": 1.0000004768371582
+    },
+    {
+      "time": 7.0,
+      "state": 1,
+      "speed": 220.00000000000117,
+      "animation_position": 1.333333969116211
+    },
+    {
+      "time": 7.33,
+      "state": 1,
+      "speed": 219.99999999999991,
+      "animation_position": 1.6666675806045532
+    },
+    {
+      "time": 7.66,
+      "state": 1,
+      "speed": 219.99999999999991,
+      "animation_position": 2.0000011920928955
+    },
+    {
+      "time": 7.98,
+      "state": 1,
+      "speed": 219.99999999999991,
+      "animation_position": 0.13333487510681152
+    },
+    {
+      "time": 8.33,
+      "state": 1,
+      "speed": 219.99999999999946,
+      "animation_position": 0.4666682779788971
+    },
+    {
+      "time": 8.66,
+      "state": 1,
+      "speed": 219.99999999999946,
+      "animation_position": 0.8000016808509827
+    },
+    {
+      "time": 8.98,
+      "state": 1,
+      "speed": 219.99999999999991,
+      "animation_position": 1.1333353519439697
+    },
+    {
+      "time": 9.33,
+      "state": 1,
+      "speed": 220.0000000000012,
+      "animation_position": 1.4666688442230225
+    },
+    {
+      "time": 9.66,
+      "state": 1,
+      "speed": 220.0000000000012,
+      "animation_position": 1.8000023365020752
+    },
+    {
+      "time": 9.98,
+      "state": 1,
+      "speed": 220.00000000000125,
+      "animation_position": 2.133335828781128
+    },
+    {
+      "time": 10.33,
+      "state": 1,
+      "speed": 220.00000000000128,
+      "animation_position": 0.26666927337646484
+    },
+    {
+      "time": 10.66,
+      "state": 1,
+      "speed": 219.99999999999957,
+      "animation_position": 0.600002646446228
+    },
+    {
+      "time": 11.0,
+      "state": 1,
+      "speed": 220.00000000000134,
+      "animation_position": 0.9333361387252808
+    },
+    {
+      "time": 11.33,
+      "state": 1,
+      "speed": 220.00000000000006,
+      "animation_position": 1.266669750213623
+    },
+    {
+      "time": 11.66,
+      "state": 1,
+      "speed": 220.00000000000134,
+      "animation_position": 1.6000032424926758
+    },
+    {
+      "time": 11.98,
+      "state": 1,
+      "speed": 220.00000000000006,
+      "animation_position": 1.933336853981018
+    },
+    {
+      "time": 12.33,
+      "state": 1,
+      "speed": 220.00000000000136,
+      "animation_position": 0.06667017936706543
+    },
+    {
+      "time": 12.66,
+      "state": 1,
+      "speed": 220.00000000000136,
+      "animation_position": 0.40000367164611816
+    },
+    {
+      "time": 12.98,
+      "state": 1,
+      "speed": 220.00000000000185,
+      "animation_position": 0.73333740234375
+    },
+    {
+      "time": 13.33,
+      "state": 1,
+      "speed": 219.99999999999972,
+      "animation_position": 1.0666707754135132
+    },
+    {
+      "time": 13.66,
+      "state": 1,
+      "speed": 220.00000000000148,
+      "animation_position": 1.400004267692566
+    },
+    {
+      "time": 13.98,
+      "state": 1,
+      "speed": 220.00000000000153,
+      "animation_position": 1.7333377599716187
+    },
+    {
+      "time": 14.33,
+      "state": 1,
+      "speed": 220.00000000000023,
+      "animation_position": 2.066671371459961
+    },
+    {
+      "time": 14.66,
+      "state": 1,
+      "speed": 220.00000000000156,
+      "animation_position": 0.20000481605529785
+    },
+    {
+      "time": 14.98,
+      "state": 1,
+      "speed": 220.00000000000028,
+      "animation_position": 0.5333384275436401
+    },
+    {
+      "time": 15.33,
+      "state": 1,
+      "speed": 220.00000000000162,
+      "animation_position": 0.8666719198226929
+    },
+    {
+      "time": 15.66,
+      "state": 1,
+      "speed": 219.9999999999999,
+      "animation_position": 1.200005292892456
+    },
+    {
+      "time": 16.0,
+      "state": 1,
+      "speed": 220.00000000000037,
+      "animation_position": 1.5333389043807983
+    },
+    {
+      "time": 16.33,
+      "state": 1,
+      "speed": 220.00000000000043,
+      "animation_position": 1.8666725158691406
+    },
+    {
+      "time": 16.66,
+      "state": 1,
+      "speed": 220.00000000000043,
+      "animation_position": 5.9604644775390625e-06
+    },
+    {
+      "time": 17.0,
+      "state": 1,
+      "speed": 220.00000000000173,
+      "animation_position": 0.3333394527435303
+    },
+    {
+      "time": 17.33,
+      "state": 1,
+      "speed": 220.00000000000176,
+      "animation_position": 0.666672945022583
+    },
+    {
+      "time": 17.66,
+      "state": 1,
+      "speed": 220.00000000000003,
+      "animation_position": 1.0000063180923462
+    },
+    {
+      "time": 17.98,
+      "state": 1,
+      "speed": 220.00000000000176,
+      "animation_position": 1.333339810371399
+    },
+    {
+      "time": 18.33,
+      "state": 1,
+      "speed": 220.00000000000003,
+      "animation_position": 1.666673183441162
+    },
+    {
+      "time": 18.66,
+      "state": 1,
+      "speed": 220.0000000000018,
+      "animation_position": 2.000006675720215
+    },
+    {
+      "time": 19.0,
+      "state": 1,
+      "speed": 220.0000000000005,
+      "animation_position": 0.13334012031555176
+    },
+    {
+      "time": 19.33,
+      "state": 1,
+      "speed": 220.0000000000005,
+      "animation_position": 0.46667373180389404
+    },
+    {
+      "time": 19.66,
+      "state": 1,
+      "speed": 220.0000000000005,
+      "animation_position": 0.8000073432922363
+    },
+    {
+      "time": 19.98,
+      "state": 1,
+      "speed": 220.0000000000005,
+      "animation_position": 1.1333409547805786
+    },
+    {
+      "time": 20.33,
+      "state": 1,
+      "speed": 220.0000000000005,
+      "animation_position": 1.466674566268921
+    },
+    {
+      "time": 20.66,
+      "state": 1,
+      "speed": 220.0000000000018,
+      "animation_position": 1.8000080585479736
+    },
+    {
+      "time": 20.98,
+      "state": 1,
+      "speed": 220.0000000000018,
+      "animation_position": 2.1333415508270264
+    },
+    {
+      "time": 21.33,
+      "state": 1,
+      "speed": 220.00000000000006,
+      "animation_position": 0.2666749954223633
+    },
+    {
+      "time": 21.66,
+      "state": 1,
+      "speed": 220.0000000000018,
+      "animation_position": 0.600008487701416
+    },
+    {
+      "time": 22.0,
+      "state": 1,
+      "speed": 220.00000000000176,
+      "animation_position": 0.9333419799804688
+    },
+    {
+      "time": 22.33,
+      "state": 1,
+      "speed": 220.00000000000045,
+      "animation_position": 1.266675591468811
+    },
+    {
+      "time": 22.66,
+      "state": 1,
+      "speed": 220.00000000000173,
+      "animation_position": 1.6000090837478638
+    },
+    {
+      "time": 22.98,
+      "state": 1,
+      "speed": 220.00000000000043,
+      "animation_position": 1.933342695236206
+    },
+    {
+      "time": 23.33,
+      "state": 1,
+      "speed": 220.00000000000043,
+      "animation_position": 0.06667637825012207
+    },
+    {
+      "time": 23.66,
+      "state": 1,
+      "speed": 220.00000000000034,
+      "animation_position": 0.4004664719104767
+    },
+    {
+      "time": 23.98,
+      "state": 1,
+      "speed": 220.00000000000176,
+      "animation_position": 0.733799934387207
+    },
+    {
+      "time": 24.33,
+      "state": 1,
+      "speed": 220.00000000000003,
+      "animation_position": 1.0671333074569702
+    },
+    {
+      "time": 24.66,
+      "state": 1,
+      "speed": 220.00000000000048,
+      "animation_position": 1.4004669189453125
+    },
+    {
+      "time": 24.98,
+      "state": 1,
+      "speed": 220.00000000000048,
+      "animation_position": 1.7338005304336548
+    },
+    {
+      "time": 25.33,
+      "state": 1,
+      "speed": 220.00000000000048,
+      "animation_position": 2.067134141921997
+    },
+    {
+      "time": 25.66,
+      "state": 1,
+      "speed": 220.00000000000048,
+      "animation_position": 0.20046782493591309
+    },
+    {
+      "time": 25.98,
+      "state": 1,
+      "speed": 220.00000000000003,
+      "animation_position": 0.5338011980056763
+    },
+    {
+      "time": 26.33,
+      "state": 1,
+      "speed": 220.00000000000176,
+      "animation_position": 0.867134690284729
+    },
+    {
+      "time": 26.66,
+      "state": 1,
+      "speed": 220.00000000000176,
+      "animation_position": 1.2004681825637817
+    },
+    {
+      "time": 27.0,
+      "state": 1,
+      "speed": 220.0000000000022,
+      "animation_position": 1.5338019132614136
+    },
+    {
+      "time": 27.33,
+      "state": 1,
+      "speed": 219.99999999999994,
+      "animation_position": 1.8671352863311768
+    },
+    {
+      "time": 27.66,
+      "state": 1,
+      "speed": 220.00000000000168,
+      "animation_position": 0.0004687309265136719
+    },
+    {
+      "time": 28.0,
+      "state": 1,
+      "speed": 219.99999999999994,
+      "animation_position": 0.33380213379859924
+    },
+    {
+      "time": 28.33,
+      "state": 1,
+      "speed": 220.00000000000045,
+      "animation_position": 0.6671357154846191
+    },
+    {
+      "time": 28.66,
+      "state": 1,
+      "speed": 220.00000000000222,
+      "animation_position": 1.000469446182251
+    },
+    {
+      "time": 28.98,
+      "state": 1,
+      "speed": 220.00000000000003,
+      "animation_position": 1.3338028192520142
+    },
+    {
+      "time": 29.33,
+      "state": 1,
+      "speed": 220.0000000000005,
+      "animation_position": 1.6671364307403564
+    },
+    {
+      "time": 29.66,
+      "state": 1,
+      "speed": 220.0000000000018,
+      "animation_position": 2.000469923019409
+    },
+    {
+      "time": 29.98,
+      "state": 1,
+      "speed": 220.00000000000009,
+      "animation_position": 0.1338033676147461
+    },
+    {
+      "time": 30.33,
+      "state": 1,
+      "speed": 220.00000000000054,
+      "animation_position": 0.4671369791030884
+    },
+    {
+      "time": 30.66,
+      "state": 1,
+      "speed": 220.00000000000057,
+      "animation_position": 0.8004705905914307
+    },
+    {
+      "time": 30.98,
+      "state": 1,
+      "speed": 220.00000000000057,
+      "animation_position": 1.133804202079773
+    },
+    {
+      "time": 31.33,
+      "state": 1,
+      "speed": 220.00000000000188,
+      "animation_position": 1.4671376943588257
+    },
+    {
+      "time": 31.66,
+      "state": 1,
+      "speed": 220.00000000000185,
+      "animation_position": 1.8004711866378784
+    },
+    {
+      "time": 31.98,
+      "state": 1,
+      "speed": 220.00000000000054,
+      "animation_position": 2.1338047981262207
+    },
+    {
+      "time": 32.33,
+      "state": 1,
+      "speed": 220.00000000000054,
+      "animation_position": 0.2671382427215576
+    },
+    {
+      "time": 32.66,
+      "state": 1,
+      "speed": 220.00000000000009,
+      "animation_position": 0.6004716157913208
+    },
+    {
+      "time": 33.0,
+      "state": 1,
+      "speed": 220.00000000000009,
+      "animation_position": 0.933804988861084
+    },
+    {
+      "time": 33.33,
+      "state": 1,
+      "speed": 220.00000000000054,
+      "animation_position": 1.2671386003494263
+    },
+    {
+      "time": 33.66,
+      "state": 1,
+      "speed": 220.00000000000185,
+      "animation_position": 1.600472092628479
+    },
+    {
+      "time": 33.98,
+      "state": 1,
+      "speed": 220.00000000000009,
+      "animation_position": 1.9338054656982422
+    },
+    {
+      "time": 34.33,
+      "state": 1,
+      "speed": 220.00000000000185,
+      "animation_position": 0.0671389102935791
+    },
+    {
+      "time": 34.66,
+      "state": 1,
+      "speed": 220.00000000000006,
+      "animation_position": 0.4004723131656647
+    },
+    {
+      "time": 34.98,
+      "state": 1,
+      "speed": 220.0000000000005,
+      "animation_position": 0.7338058948516846
+    },
+    {
+      "time": 35.33,
+      "state": 1,
+      "speed": 220.0000000000018,
+      "animation_position": 1.0671393871307373
+    },
+    {
+      "time": 35.66,
+      "state": 1,
+      "speed": 220.0000000000018,
+      "animation_position": 1.40047287940979
+    },
+    {
+      "time": 35.98,
+      "state": 1,
+      "speed": 220.0000000000018,
+      "animation_position": 1.7338063716888428
+    },
+    {
+      "time": 36.33,
+      "state": 1,
+      "speed": 220.0000000000018,
+      "animation_position": 2.0671398639678955
+    },
+    {
+      "time": 36.66,
+      "state": 1,
+      "speed": 220.0000000000005,
+      "animation_position": 0.20047354698181152
+    },
+    {
+      "time": 37.0,
+      "state": 1,
+      "speed": 220.0000000000018,
+      "animation_position": 0.5338070392608643
+    },
+    {
+      "time": 37.33,
+      "state": 1,
+      "speed": 220.00000000000006,
+      "animation_position": 0.8671404123306274
+    },
+    {
+      "time": 37.66,
+      "state": 1,
+      "speed": 220.00000000000225,
+      "animation_position": 1.2004741430282593
+    },
+    {
+      "time": 38.03,
+      "state": 1,
+      "speed": 220.00000000000185,
+      "animation_position": 1.533807635307312
+    },
+    {
+      "time": 38.33,
+      "state": 1,
+      "speed": 220.00000000000054,
+      "animation_position": 1.8671412467956543
+    },
+    {
+      "time": 38.66,
+      "state": 1,
+      "speed": 220.00000000000057,
+      "animation_position": 0.00047469139099121094
+    },
+    {
+      "time": 39.0,
+      "state": 1,
+      "speed": 220.00000000000017,
+      "animation_position": 0.3338080942630768
+    },
+    {
+      "time": 39.33,
+      "state": 1,
+      "speed": 220.0000000000002,
+      "animation_position": 0.6671414971351624
+    },
+    {
+      "time": 39.66,
+      "state": 1,
+      "speed": 220.0000000000002,
+      "animation_position": 1.0004749298095703
+    },
+    {
+      "time": 40.0,
+      "state": 1,
+      "speed": 220.00000000000068,
+      "animation_position": 1.3338085412979126
+    },
+    {
+      "time": 40.33,
+      "state": 1,
+      "speed": 220.00000000000026,
+      "animation_position": 1.6671419143676758
+    },
+    {
+      "time": 40.66,
+      "state": 1,
+      "speed": 220.00000000000205,
+      "animation_position": 2.0004754066467285
+    },
+    {
+      "time": 41.0,
+      "state": 1,
+      "speed": 220.00000000000077,
+      "animation_position": 0.13380885124206543
+    },
+    {
+      "time": 41.33,
+      "state": 1,
+      "speed": 220.00000000000077,
+      "animation_position": 0.4671424627304077
+    },
+    {
+      "time": 41.66,
+      "state": 1,
+      "speed": 220.00000000000077,
+      "animation_position": 0.80047607421875
+    },
+    {
+      "time": 41.98,
+      "state": 1,
+      "speed": 220.00000000000028,
+      "animation_position": 1.1338094472885132
+    },
+    {
+      "time": 42.33,
+      "state": 1,
+      "speed": 220.00000000000205,
+      "animation_position": 1.467142939567566
+    },
+    {
+      "time": 42.66,
+      "state": 1,
+      "speed": 220.00000000000205,
+      "animation_position": 1.8004764318466187
+    },
+    {
+      "time": 43.0,
+      "state": 1,
+      "speed": 220.00000000000202,
+      "animation_position": 2.133810043334961
+    },
+    {
+      "time": 43.33,
+      "state": 1,
+      "speed": 220.00000000000074,
+      "animation_position": 0.26714348793029785
+    },
+    {
+      "time": 43.66,
+      "state": 1,
+      "speed": 220.00000000000202,
+      "animation_position": 0.6004769802093506
+    },
+    {
+      "time": 44.0,
+      "state": 1,
+      "speed": 220.00000000000205,
+      "animation_position": 0.9338104724884033
+    },
+    {
+      "time": 44.33,
+      "state": 1,
+      "speed": 220.00000000000205,
+      "animation_position": 1.267143964767456
+    },
+    {
+      "time": 44.66,
+      "state": 1,
+      "speed": 220.00000000000205,
+      "animation_position": 1.6004774570465088
+    },
+    {
+      "time": 45.0,
+      "state": 1,
+      "speed": 220.00000000000247,
+      "animation_position": 1.9338111877441406
+    },
+    {
+      "time": 45.33,
+      "state": 1,
+      "speed": 220.00000000000074,
+      "animation_position": 0.06714463233947754
+    },
+    {
+      "time": 45.66,
+      "state": 1,
+      "speed": 220.0000000000025,
+      "animation_position": 0.400478333234787
+    },
+    {
+      "time": 45.98,
+      "state": 1,
+      "speed": 220.00000000000205,
+      "animation_position": 0.7338118553161621
+    },
+    {
+      "time": 46.33,
+      "state": 1,
+      "speed": 220.00000000000077,
+      "animation_position": 1.0671454668045044
+    },
+    {
+      "time": 46.66,
+      "state": 1,
+      "speed": 220.00000000000202,
+      "animation_position": 1.4004789590835571
+    },
+    {
+      "time": 46.98,
+      "state": 1,
+      "speed": 220.00000000000074,
+      "animation_position": 1.7338125705718994
+    },
+    {
+      "time": 47.33,
+      "state": 1,
+      "speed": 220.00000000000026,
+      "animation_position": 2.067146062850952
+    },
+    {
+      "time": 47.66,
+      "state": 1,
+      "speed": 220.00000000000205,
+      "animation_position": 0.20047950744628906
+    },
+    {
+      "time": 48.0,
+      "state": 1,
+      "speed": 220.00000000000028,
+      "animation_position": 0.5338128805160522
+    },
+    {
+      "time": 48.33,
+      "state": 1,
+      "speed": 220.00000000000205,
+      "animation_position": 0.867146372795105
+    },
+    {
+      "time": 48.66,
+      "state": 1,
+      "speed": 220.00000000000077,
+      "animation_position": 1.2004799842834473
+    },
+    {
+      "time": 49.0,
+      "state": 1,
+      "speed": 220.00000000000028,
+      "animation_position": 1.5338133573532104
+    },
+    {
+      "time": 49.33,
+      "state": 1,
+      "speed": 220.00000000000205,
+      "animation_position": 1.8671468496322632
+    },
+    {
+      "time": 49.66,
+      "state": 1,
+      "speed": 220.00000000000205,
+      "animation_position": 0.00048041343688964844
+    },
+    {
+      "time": 49.98,
+      "state": 1,
+      "speed": 220.00000000000205,
+      "animation_position": 0.3338139057159424
+    },
+    {
+      "time": 50.33,
+      "state": 1,
+      "speed": 220.00000000000205,
+      "animation_position": 0.6671473979949951
+    },
+    {
+      "time": 50.66,
+      "state": 1,
+      "speed": 220.00000000000077,
+      "animation_position": 1.0004810094833374
+    },
+    {
+      "time": 50.98,
+      "state": 1,
+      "speed": 220.00000000000077,
+      "animation_position": 1.3338146209716797
+    },
+    {
+      "time": 51.33,
+      "state": 1,
+      "speed": 220.00000000000205,
+      "animation_position": 1.6671481132507324
+    },
+    {
+      "time": 51.66,
+      "state": 1,
+      "speed": 220.00000000000077,
+      "animation_position": 2.000481605529785
+    },
+    {
+      "time": 52.0,
+      "state": 1,
+      "speed": 220.00000000000028,
+      "animation_position": 0.13381505012512207
+    },
+    {
+      "time": 52.33,
+      "state": 1,
+      "speed": 220.00000000000077,
+      "animation_position": 0.46714866161346436
+    },
+    {
+      "time": 52.66,
+      "state": 1,
+      "speed": 220.00000000000028,
+      "animation_position": 0.8004820346832275
+    },
+    {
+      "time": 52.98,
+      "state": 1,
+      "speed": 220.00000000000077,
+      "animation_position": 1.1338156461715698
+    },
+    {
+      "time": 53.33,
+      "state": 1,
+      "speed": 220.00000000000205,
+      "animation_position": 1.4671491384506226
+    },
+    {
+      "time": 53.66,
+      "state": 1,
+      "speed": 220.00000000000077,
+      "animation_position": 1.8004827499389648
+    },
+    {
+      "time": 53.98,
+      "state": 1,
+      "speed": 220.00000000000205,
+      "animation_position": 2.1338162422180176
+    },
+    {
+      "time": 54.33,
+      "state": 1,
+      "speed": 220.00000000000205,
+      "animation_position": 0.2671496868133545
+    },
+    {
+      "time": 54.66,
+      "state": 1,
+      "speed": 220.00000000000028,
+      "animation_position": 0.6004830598831177
+    },
+    {
+      "time": 54.98,
+      "state": 1,
+      "speed": 220.00000000000205,
+      "animation_position": 0.9338165521621704
+    },
+    {
+      "time": 55.33,
+      "state": 1,
+      "speed": 220.00000000000205,
+      "animation_position": 1.2671500444412231
+    },
+    {
+      "time": 55.66,
+      "state": 1,
+      "speed": 220.00000000000202,
+      "animation_position": 1.6004835367202759
+    },
+    {
+      "time": 56.0,
+      "state": 1,
+      "speed": 220.00000000000074,
+      "animation_position": 1.9338171482086182
+    },
+    {
+      "time": 56.33,
+      "state": 1,
+      "speed": 220.00000000000074,
+      "animation_position": 0.06715083122253418
+    },
+    {
+      "time": 56.66,
+      "state": 1,
+      "speed": 220.00000000000202,
+      "animation_position": 0.4004843235015869
+    },
+    {
+      "time": 57.0,
+      "state": 1,
+      "speed": 220.00000000000202,
+      "animation_position": 0.7338178157806396
+    },
+    {
+      "time": 57.33,
+      "state": 1,
+      "speed": 220.00000000000074,
+      "animation_position": 1.067151427268982
+    },
+    {
+      "time": 57.66,
+      "state": 1,
+      "speed": 220.00000000000026,
+      "animation_position": 1.4004848003387451
+    },
+    {
+      "time": 57.98,
+      "state": 1,
+      "speed": 89.99999999999933,
+      "animation_position": 0.0
+    },
+    {
+      "time": 58.5,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.0
+    },
+    {
+      "time": 58.66,
+      "state": 1,
+      "speed": 90.00000000000114,
+      "animation_position": 0.0
+    },
+    {
+      "time": 58.98,
+      "state": 1,
+      "speed": 89.99999999999854,
+      "animation_position": 0.33333340287208557
+    },
+    {
+      "time": 59.33,
+      "state": 1,
+      "speed": 90.00000000000114,
+      "animation_position": 0.6666669845581055
+    },
+    {
+      "time": 59.66,
+      "state": 1,
+      "speed": 90.00000000000114,
+      "animation_position": 1.0000005960464478
+    },
+    {
+      "time": 60.0,
+      "state": 1,
+      "speed": 89.99999999999733,
+      "animation_position": 1.3333340883255005
+    },
+    {
+      "time": 60.33,
+      "state": 1,
+      "speed": 87.11176946497321,
+      "animation_position": 1.6666675806045532
+    },
+    {
+      "time": 60.66,
+      "state": 1,
+      "speed": 88.90678464698914,
+      "animation_position": 2.0000009536743164
+    },
+    {
+      "time": 60.98,
+      "state": 1,
+      "speed": 88.43637979031546,
+      "animation_position": 0.13333439826965332
+    },
+    {
+      "time": 61.33,
+      "state": 1,
+      "speed": 90.00000000000071,
+      "animation_position": 0.46666789054870605
+    },
+    {
+      "time": 61.66,
+      "state": 1,
+      "speed": 89.99999999999858,
+      "animation_position": 0.8000012636184692
+    },
+    {
+      "time": 61.98,
+      "state": 1,
+      "speed": 89.99999999999821,
+      "animation_position": 1.133334755897522
+    },
+    {
+      "time": 62.33,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.0
+    },
+    {
+      "time": 62.66,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.33333349227905273
+    },
+    {
+      "time": 62.98,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.666667103767395
+    },
+    {
+      "time": 63.33,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 1.0000005960464478
+    },
+    {
+      "time": 63.66,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 1.3333340883255005
+    },
+    {
+      "time": 64.0,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 1.6666676998138428
+    },
+    {
+      "time": 64.33,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 2.0000014305114746
+    },
+    {
+      "time": 64.66,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 2.3333349227905273
+    },
+    {
+      "time": 65.0,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 2.66666841506958
+    },
+    {
+      "time": 65.33,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 3.000001907348633
+    },
+    {
+      "time": 65.66,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 3.3333353996276855
+    },
+    {
+      "time": 66.0,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 3.6666688919067383
+    },
+    {
+      "time": 66.33,
+      "state": 1,
+      "speed": 90.00000000000142,
+      "animation_position": 0.0
+    },
+    {
+      "time": 66.66,
+      "state": 1,
+      "speed": 89.99999999999805,
+      "animation_position": 0.3333914875984192
+    },
+    {
+      "time": 67.0,
+      "state": 1,
+      "speed": 90.00000000000215,
+      "animation_position": 0.6667249798774719
+    },
+    {
+      "time": 67.33,
+      "state": 1,
+      "speed": 90.00000000000134,
+      "animation_position": 1.0000584125518799
+    },
+    {
+      "time": 67.66,
+      "state": 1,
+      "speed": 89.99999999999868,
+      "animation_position": 1.3333920240402222
+    },
+    {
+      "time": 67.98,
+      "state": 1,
+      "speed": 90.00000000000134,
+      "animation_position": 1.6667253971099854
+    },
+    {
+      "time": 68.33,
+      "state": 1,
+      "speed": 90.00000000000134,
+      "animation_position": 2.000058889389038
+    },
+    {
+      "time": 68.66,
+      "state": 1,
+      "speed": 90.00000000000031,
+      "animation_position": 0.1333925724029541
+    },
+    {
+      "time": 68.98,
+      "state": 1,
+      "speed": 89.99999999999942,
+      "animation_position": 0.46672606468200684
+    },
+    {
+      "time": 69.33,
+      "state": 1,
+      "speed": 89.99999999999865,
+      "animation_position": 0.80005943775177
+    },
+    {
+      "time": 69.66,
+      "state": 1,
+      "speed": 89.99999999999942,
+      "animation_position": 1.1333929300308228
+    },
+    {
+      "time": 69.98,
+      "state": 1,
+      "speed": 89.99999999999942,
+      "animation_position": 1.4667264223098755
+    },
+    {
+      "time": 70.33,
+      "state": 1,
+      "speed": 89.99999999999946,
+      "animation_position": 1.8000599145889282
+    },
+    {
+      "time": 70.66,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.0
+    },
+    {
+      "time": 70.98,
+      "state": 1,
+      "speed": 89.99999999999903,
+      "animation_position": 0.0
+    },
+    {
+      "time": 71.33,
+      "state": 1,
+      "speed": 89.99999999999946,
+      "animation_position": 0.33333340287208557
+    },
+    {
+      "time": 71.66,
+      "state": 1,
+      "speed": 90.00000000000051,
+      "animation_position": 0.6667487025260925
+    },
+    {
+      "time": 71.98,
+      "state": 1,
+      "speed": 89.99999999999946,
+      "animation_position": 1.0000821352005005
+    },
+    {
+      "time": 72.33,
+      "state": 1,
+      "speed": 89.99999999999903,
+      "animation_position": 1.3334156274795532
+    },
+    {
+      "time": 72.66,
+      "state": 1,
+      "speed": 89.99999999999903,
+      "animation_position": 1.666749119758606
+    },
+    {
+      "time": 72.98,
+      "state": 1,
+      "speed": 90.0000000000008,
+      "animation_position": 2.0000948905944824
+    },
+    {
+      "time": 73.33,
+      "state": 1,
+      "speed": 89.99999999999963,
+      "animation_position": 0.13347268104553223
+    },
+    {
+      "time": 73.66,
+      "state": 1,
+      "speed": 89.99999999999963,
+      "animation_position": 0.4668062925338745
+    },
+    {
+      "time": 74.0,
+      "state": 1,
+      "speed": 89.99999999999946,
+      "animation_position": 0.8001396656036377
+    },
+    {
+      "time": 74.33,
+      "state": 1,
+      "speed": 89.99999999999946,
+      "animation_position": 1.1334730386734009
+    },
+    {
+      "time": 74.66,
+      "state": 1,
+      "speed": 89.99999999999963,
+      "animation_position": 1.4668066501617432
+    },
+    {
+      "time": 75.0,
+      "state": 1,
+      "speed": 90.00000000000055,
+      "animation_position": 1.800140142440796
+    },
+    {
+      "time": 75.33,
+      "state": 1,
+      "speed": 90.00000000000055,
+      "animation_position": 2.1334736347198486
+    },
+    {
+      "time": 75.66,
+      "state": 1,
+      "speed": 89.99999999999963,
+      "animation_position": 0.26680731773376465
+    },
+    {
+      "time": 76.17,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.0
+    },
+    {
+      "time": 76.33,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.3333336114883423
+    },
+    {
+      "time": 76.66,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.6666669845581055
+    },
+    {
+      "time": 77.0,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 1.0000003576278687
+    },
+    {
+      "time": 77.33,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 1.3333340883255005
+    },
+    {
+      "time": 77.66,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 1.6666675806045532
+    },
+    {
+      "time": 78.0,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 2.0000009536743164
+    },
+    {
+      "time": 78.33,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 2.3333446979522705
+    },
+    {
+      "time": 78.66,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 2.6666784286499023
+    },
+    {
+      "time": 78.98,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 3.000011920928955
+    },
+    {
+      "time": 79.33,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 3.333345413208008
+    },
+    {
+      "time": 79.66,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 3.6666791439056396
+    },
+    {
+      "time": 79.98,
+      "state": 1,
+      "speed": 89.99999999999942,
+      "animation_position": 0.0
+    },
+    {
+      "time": 80.33,
+      "state": 1,
+      "speed": 89.99999999999959,
+      "animation_position": 0.33333349227905273
+    },
+    {
+      "time": 80.66,
+      "state": 1,
+      "speed": 90.00000000000027,
+      "animation_position": 0.6666669845581055
+    },
+    {
+      "time": 81.0,
+      "state": 1,
+      "speed": 89.99999999999972,
+      "animation_position": 1.0000003576278687
+    },
+    {
+      "time": 81.33,
+      "state": 1,
+      "speed": 90.0000000000001,
+      "animation_position": 1.333333969116211
+    },
+    {
+      "time": 81.66,
+      "state": 1,
+      "speed": 90.00000000000027,
+      "animation_position": 1.6666674613952637
+    },
+    {
+      "time": 81.98,
+      "state": 1,
+      "speed": 89.99999999999993,
+      "animation_position": 2.0000009536743164
+    },
+    {
+      "time": 82.33,
+      "state": 1,
+      "speed": 90.00000000000006,
+      "animation_position": 0.13333439826965332
+    },
+    {
+      "time": 82.66,
+      "state": 1,
+      "speed": 90.00000000000006,
+      "animation_position": 0.4666678011417389
+    },
+    {
+      "time": 82.98,
+      "state": 1,
+      "speed": 90.00000000000001,
+      "animation_position": 0.8000012636184692
+    },
+    {
+      "time": 83.33,
+      "state": 1,
+      "speed": 89.99999999999999,
+      "animation_position": 1.1333348751068115
+    },
+    {
+      "time": 83.66,
+      "state": 1,
+      "speed": 90.00000000000001,
+      "animation_position": 1.4666683673858643
+    },
+    {
+      "time": 84.0,
+      "state": 1,
+      "speed": 89.99999999999996,
+      "animation_position": 1.800002098083496
+    },
+    {
+      "time": 84.33,
+      "state": 1,
+      "speed": 90.0000000000001,
+      "animation_position": 2.133335590362549
+    },
+    {
+      "time": 84.66,
+      "state": 1,
+      "speed": 89.99999999999993,
+      "animation_position": 0.26666903495788574
+    },
+    {
+      "time": 84.98,
+      "state": 1,
+      "speed": 90.0000000000001,
+      "animation_position": 0.600002646446228
+    },
+    {
+      "time": 85.33,
+      "state": 1,
+      "speed": 90.0000000000001,
+      "animation_position": 0.9333362579345703
+    },
+    {
+      "time": 85.66,
+      "state": 1,
+      "speed": 89.99999999999972,
+      "animation_position": 1.2666696310043335
+    },
+    {
+      "time": 85.98,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.0
+    },
+    {
+      "time": 86.33,
+      "state": 1,
+      "speed": 89.9999999999998,
+      "animation_position": 0.0
+    },
+    {
+      "time": 86.66,
+      "state": 1,
+      "speed": 90.00000000000058,
+      "animation_position": 0.33333349227905273
+    },
+    {
+      "time": 87.0,
+      "state": 1,
+      "speed": 90.0,
+      "animation_position": 0.6666669845581055
+    },
+    {
+      "time": 87.33,
+      "state": 1,
+      "speed": 90.0,
+      "animation_position": 1.0000004768371582
+    },
+    {
+      "time": 87.66,
+      "state": 1,
+      "speed": 89.99999999999923,
+      "animation_position": 1.3333338499069214
+    },
+    {
+      "time": 87.98,
+      "state": 1,
+      "speed": 89.99999999999997,
+      "animation_position": 1.6666674613952637
+    },
+    {
+      "time": 88.33,
+      "state": 1,
+      "speed": 90.00000000000058,
+      "animation_position": 2.0000009536743164
+    },
+    {
+      "time": 88.66,
+      "state": 1,
+      "speed": 90.00000000000054,
+      "animation_position": 0.13333439826965332
+    },
+    {
+      "time": 88.98,
+      "state": 1,
+      "speed": 90.00000000000054,
+      "animation_position": 0.4666680097579956
+    },
+    {
+      "time": 89.5,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.0
+    },
+    {
+      "time": 89.66,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.33333340287208557
+    },
+    {
+      "time": 89.98,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.6666668057441711
+    },
+    {
+      "time": 90.33,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 1.000000238418579
+    },
+    {
+      "time": 90.66,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 1.3333338499069214
+    },
+    {
+      "time": 91.0,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 1.6666673421859741
+    },
+    {
+      "time": 91.33,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 2.0000009536743164
+    },
+    {
+      "time": 91.66,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 2.333334445953369
+    },
+    {
+      "time": 91.98,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 2.666667938232422
+    },
+    {
+      "time": 92.33,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 3.0000014305114746
+    },
+    {
+      "time": 92.66,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 3.3333349227905273
+    },
+    {
+      "time": 93.0,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 3.6666784286499023
+    },
+    {
+      "time": 93.33,
+      "state": 1,
+      "speed": 89.99999999999999,
+      "animation_position": 0.0
+    },
+    {
+      "time": 93.66,
+      "state": 1,
+      "speed": 89.99999999999999,
+      "animation_position": 0.33333340287208557
+    },
+    {
+      "time": 93.98,
+      "state": 1,
+      "speed": 90.00000000000117,
+      "animation_position": 0.6666669845581055
+    },
+    {
+      "time": 94.33,
+      "state": 1,
+      "speed": 90.00000000000117,
+      "animation_position": 1.0000005960464478
+    },
+    {
+      "time": 94.66,
+      "state": 1,
+      "speed": 89.9999999999992,
+      "animation_position": 1.3333340883255005
+    },
+    {
+      "time": 94.98,
+      "state": 1,
+      "speed": 89.99999999999999,
+      "animation_position": 1.6666674613952637
+    },
+    {
+      "time": 95.33,
+      "state": 1,
+      "speed": 89.99999999999855,
+      "animation_position": 2.0000009536743164
+    },
+    {
+      "time": 95.66,
+      "state": 1,
+      "speed": 89.99999999999893,
+      "animation_position": 0.13333439826965332
+    },
+    {
+      "time": 96.0,
+      "state": 1,
+      "speed": 90.00000000000036,
+      "animation_position": 0.4666678011417389
+    },
+    {
+      "time": 96.33,
+      "state": 1,
+      "speed": 89.9999999999992,
+      "animation_position": 0.8000012636184692
+    },
+    {
+      "time": 96.66,
+      "state": 1,
+      "speed": 89.99999999999893,
+      "animation_position": 1.1333348751068115
+    },
+    {
+      "time": 96.98,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.0
+    },
+    {
+      "time": 97.33,
+      "state": 1,
+      "speed": 89.99999999999942,
+      "animation_position": 0.0
+    },
+    {
+      "time": 97.66,
+      "state": 1,
+      "speed": 90.00000000000031,
+      "animation_position": 0.33333340287208557
+    },
+    {
+      "time": 97.98,
+      "state": 1,
+      "speed": 90.00000000000031,
+      "animation_position": 0.6666668057441711
+    },
+    {
+      "time": 98.33,
+      "state": 1,
+      "speed": 89.99999999999942,
+      "animation_position": 1.000000238418579
+    },
+    {
+      "time": 98.66,
+      "state": 1,
+      "speed": 89.99999999999942,
+      "animation_position": 1.3333337306976318
+    },
+    {
+      "time": 98.98,
+      "state": 1,
+      "speed": 9.157430570415135,
+      "animation_position": 1.666667103767395
+    },
+    {
+      "time": 99.38,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.0
+    },
+    {
+      "time": 99.66,
+      "state": 1,
+      "speed": 90.00000000000051,
+      "animation_position": 0.0
+    },
+    {
+      "time": 100.0,
+      "state": 1,
+      "speed": 89.99999999999912,
+      "animation_position": 0.33333349227905273
+    },
+    {
+      "time": 100.33,
+      "state": 1,
+      "speed": 90.00000000000082,
+      "animation_position": 0.666667103767395
+    },
+    {
+      "time": 100.66,
+      "state": 1,
+      "speed": 90.00000000000074,
+      "animation_position": 1.0000005960464478
+    },
+    {
+      "time": 101.0,
+      "state": 1,
+      "speed": 90.0000000000004,
+      "animation_position": 1.333333969116211
+    },
+    {
+      "time": 101.33,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.0
+    },
+    {
+      "time": 101.66,
+      "state": 1,
+      "speed": 90.00000000000148,
+      "animation_position": 0.0
+    },
+    {
+      "time": 102.0,
+      "state": 1,
+      "speed": 89.99999999999996,
+      "animation_position": 0.33333349227905273
+    },
+    {
+      "time": 102.33,
+      "state": 1,
+      "speed": 89.99999999999996,
+      "animation_position": 0.6666669845581055
+    },
+    {
+      "time": 102.66,
+      "state": 1,
+      "speed": 89.99999999999868,
+      "animation_position": 1.0000005960464478
+    },
+    {
+      "time": 103.16,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.0
+    },
+    {
+      "time": 103.33,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.33333829045295715
+    },
+    {
+      "time": 103.66,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.6666717529296875
+    },
+    {
+      "time": 104.0,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 1.0000051259994507
+    },
+    {
+      "time": 104.33,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 1.333338737487793
+    },
+    {
+      "time": 104.66,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 1.6666721105575562
+    },
+    {
+      "time": 104.98,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 2.0000057220458984
+    },
+    {
+      "time": 105.33,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 2.3333394527435303
+    },
+    {
+      "time": 105.66,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 2.666673183441162
+    },
+    {
+      "time": 105.98,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 3.0000112056732178
+    },
+    {
+      "time": 106.33,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 3.3333446979522705
+    },
+    {
+      "time": 106.66,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 3.6666781902313232
+    },
+    {
+      "time": 107.0,
+      "state": 1,
+      "speed": 89.99999999999957,
+      "animation_position": 0.0
+    },
+    {
+      "time": 107.33,
+      "state": 1,
+      "speed": 90.00000000000146,
+      "animation_position": 0.3333336114883423
+    },
+    {
+      "time": 107.66,
+      "state": 1,
+      "speed": 87.51732509927082,
+      "animation_position": 0.666667103767395
+    },
+    {
+      "time": 107.98,
+      "state": 1,
+      "speed": 89.99999999999852,
+      "animation_position": 1.0000005960464478
+    },
+    {
+      "time": 108.33,
+      "state": 1,
+      "speed": 90.00000000000041,
+      "animation_position": 1.33333420753479
+    },
+    {
+      "time": 108.66,
+      "state": 1,
+      "speed": 86.62895667477288,
+      "animation_position": 1.6666676998138428
+    },
+    {
+      "time": 108.98,
+      "state": 1,
+      "speed": 86.20757600321154,
+      "animation_position": 2.0000011920928955
+    },
+    {
+      "time": 109.33,
+      "state": 1,
+      "speed": 82.79938912160857,
+      "animation_position": 0.13333463668823242
+    },
+    {
+      "time": 109.66,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.0
+    },
+    {
+      "time": 109.98,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.3333336114883423
+    },
+    {
+      "time": 110.33,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.666667103767395
+    },
+    {
+      "time": 110.66,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 1.0000007152557373
+    },
+    {
+      "time": 110.98,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 1.3333340883255005
+    },
+    {
+      "time": 111.33,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 1.6666676998138428
+    },
+    {
+      "time": 111.66,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 2.0000011920928955
+    },
+    {
+      "time": 111.98,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 2.3333346843719482
+    },
+    {
+      "time": 112.33,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 2.66666841506958
+    },
+    {
+      "time": 112.66,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 3.000001907348633
+    },
+    {
+      "time": 112.98,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 3.3333353996276855
+    },
+    {
+      "time": 113.33,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 3.6666688919067383
+    },
+    {
+      "time": 113.66,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.03333568572998047
+    },
+    {
+      "time": 113.98,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.36666908860206604
+    },
+    {
+      "time": 114.33,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.7000026702880859
+    },
+    {
+      "time": 114.66,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 1.0333360433578491
+    },
+    {
+      "time": 114.98,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 1.3666695356369019
+    },
+    {
+      "time": 115.33,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 1.7000031471252441
+    },
+    {
+      "time": 115.66,
+      "state": 1,
+      "speed": 89.99999999999994,
+      "animation_position": 0.0
+    },
+    {
+      "time": 115.98,
+      "state": 1,
+      "speed": 90.0000000000006,
+      "animation_position": 0.33333340287208557
+    },
+    {
+      "time": 116.33,
+      "state": 1,
+      "speed": 51.580599180844004,
+      "animation_position": 0.6666668653488159
+    },
+    {
+      "time": 116.66,
+      "state": 1,
+      "speed": 51.22389856262907,
+      "animation_position": 1.0000003576278687
+    },
+    {
+      "time": 116.98,
+      "state": 1,
+      "speed": 42.12165376107016,
+      "animation_position": 1.333333969116211
+    },
+    {
+      "time": 117.33,
+      "state": 1,
+      "speed": 42.36645845152759,
+      "animation_position": 1.6666674613952637
+    },
+    {
+      "time": 117.66,
+      "state": 1,
+      "speed": 73.45458998510459,
+      "animation_position": 2.0000009536743164
+    },
+    {
+      "time": 117.98,
+      "state": 1,
+      "speed": 88.5905728507355,
+      "animation_position": 0.13333439826965332
+    },
+    {
+      "time": 118.33,
+      "state": 1,
+      "speed": 89.87598914173455,
+      "animation_position": 0.46666789054870605
+    },
+    {
+      "time": 118.66,
+      "state": 1,
+      "speed": 89.80029946608825,
+      "animation_position": 0.8000012636184692
+    },
+    {
+      "time": 118.98,
+      "state": 1,
+      "speed": 89.59328818633772,
+      "animation_position": 1.133334755897522
+    },
+    {
+      "time": 119.33,
+      "state": 1,
+      "speed": 88.7826286407654,
+      "animation_position": 1.4666683673858643
+    },
+    {
+      "time": 119.66,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.0
+    },
+    {
+      "time": 119.98,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.33333349227905273
+    },
+    {
+      "time": 120.33,
+      "state": 1,
+      "speed": 90.00000000000016,
+      "animation_position": 0.0
+    },
+    {
+      "time": 120.66,
+      "state": 1,
+      "speed": 90.00000000000146,
+      "animation_position": 0.3333336114883423
+    },
+    {
+      "time": 120.98,
+      "state": 1,
+      "speed": 90.00000000000016,
+      "animation_position": 0.6666669845581055
+    },
+    {
+      "time": 121.33,
+      "state": 1,
+      "speed": 90.00000000000146,
+      "animation_position": 1.0000005960464478
+    },
+    {
+      "time": 121.66,
+      "state": 1,
+      "speed": 89.99999999999945,
+      "animation_position": 1.3333340883255005
+    },
+    {
+      "time": 121.98,
+      "state": 1,
+      "speed": 85.99180822753925,
+      "animation_position": 1.6666674613952637
+    },
+    {
+      "time": 122.33,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.0
+    },
+    {
+      "time": 122.66,
+      "state": 1,
+      "speed": 89.99999999999908,
+      "animation_position": 0.0
+    },
+    {
+      "time": 122.98,
+      "state": 1,
+      "speed": 89.99999999999956,
+      "animation_position": 0.33333349227905273
+    },
+    {
+      "time": 123.33,
+      "state": 1,
+      "speed": 90.00000000000061,
+      "animation_position": 0.6666669845581055
+    },
+    {
+      "time": 123.66,
+      "state": 1,
+      "speed": 90.00000000000045,
+      "animation_position": 1.0000004768371582
+    },
+    {
+      "time": 123.98,
+      "state": 1,
+      "speed": 89.99999999999899,
+      "animation_position": 1.3333371877670288
+    },
+    {
+      "time": 124.33,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.0
+    },
+    {
+      "time": 124.66,
+      "state": 1,
+      "speed": 90.00000000000034,
+      "animation_position": 0.0
+    },
+    {
+      "time": 124.98,
+      "state": 1,
+      "speed": 89.99999999999977,
+      "animation_position": 0.33333349227905273
+    },
+    {
+      "time": 125.33,
+      "state": 1,
+      "speed": 89.99999999999977,
+      "animation_position": 0.6666669845581055
+    },
+    {
+      "time": 125.66,
+      "state": 1,
+      "speed": 89.99999999999984,
+      "animation_position": 1.0000005960464478
+    },
+    {
+      "time": 126.0,
+      "state": 1,
+      "speed": 89.99999999999977,
+      "animation_position": 1.3333340883255005
+    },
+    {
+      "time": 126.33,
+      "state": 1,
+      "speed": 90.00000000000036,
+      "animation_position": 1.6666674613952637
+    },
+    {
+      "time": 126.66,
+      "state": 1,
+      "speed": 90.00000000000007,
+      "animation_position": 2.0000009536743164
+    },
+    {
+      "time": 126.98,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.0
+    },
+    {
+      "time": 127.33,
+      "state": 1,
+      "speed": 90.00000000000033,
+      "animation_position": 0.0
+    },
+    {
+      "time": 127.66,
+      "state": 1,
+      "speed": 90.00000000000023,
+      "animation_position": 0.33333349227905273
+    },
+    {
+      "time": 127.98,
+      "state": 1,
+      "speed": 89.9999999999992,
+      "animation_position": 0.666667103767395
+    },
+    {
+      "time": 128.33,
+      "state": 1,
+      "speed": 90.00000000000023,
+      "animation_position": 1.0000005960464478
+    },
+    {
+      "time": 128.66,
+      "state": 1,
+      "speed": 89.9999999999992,
+      "animation_position": 1.33333420753479
+    },
+    {
+      "time": 129.0,
+      "state": 1,
+      "speed": 90.00000000000023,
+      "animation_position": 1.6666676998138428
+    },
+    {
+      "time": 129.33,
+      "state": 1,
+      "speed": 90.00000000000033,
+      "animation_position": 2.0000011920928955
+    },
+    {
+      "time": 129.66,
+      "state": 1,
+      "speed": 90.00000000000023,
+      "animation_position": 0.13333463668823242
+    },
+    {
+      "time": 130.0,
+      "state": 1,
+      "speed": 90.00000000000033,
+      "animation_position": 0.466668039560318
+    },
+    {
+      "time": 130.33,
+      "state": 1,
+      "speed": 89.9999999999992,
+      "animation_position": 0.8000016212463379
+    },
+    {
+      "time": 130.66,
+      "state": 1,
+      "speed": 90.00000000000033,
+      "animation_position": 1.133334994316101
+    },
+    {
+      "time": 131.0,
+      "state": 1,
+      "speed": 90.00000000000023,
+      "animation_position": 1.4666684865951538
+    },
+    {
+      "time": 131.33,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.0
+    },
+    {
+      "time": 131.66,
+      "state": 1,
+      "speed": 89.99999999999956,
+      "animation_position": 0.0
+    },
+    {
+      "time": 131.98,
+      "state": 1,
+      "speed": 89.99999999999956,
+      "animation_position": 0.3333336114883423
+    },
+    {
+      "time": 132.33,
+      "state": 1,
+      "speed": 90.00000000000009,
+      "animation_position": 0.666667103767395
+    },
+    {
+      "time": 132.66,
+      "state": 1,
+      "speed": 89.99999999999946,
+      "animation_position": 1.0000004768371582
+    },
+    {
+      "time": 132.98,
+      "state": 1,
+      "speed": 89.99999999999959,
+      "animation_position": 1.333335041999817
+    },
+    {
+      "time": 133.33,
+      "state": 1,
+      "speed": 89.99999999999956,
+      "animation_position": 1.6666686534881592
+    },
+    {
+      "time": 133.66,
+      "state": 1,
+      "speed": 90.00000000000014,
+      "animation_position": 2.000002145767212
+    },
+    {
+      "time": 133.98,
+      "state": 1,
+      "speed": 90.00000000000024,
+      "animation_position": 0.13333582878112793
+    },
+    {
+      "time": 134.33,
+      "state": 1,
+      "speed": 90.00000000000009,
+      "animation_position": 0.46666932106018066
+    },
+    {
+      "time": 134.66,
+      "state": 1,
+      "speed": 90.00000000000009,
+      "animation_position": 0.8000028133392334
+    },
+    {
+      "time": 134.98,
+      "state": 1,
+      "speed": 90.00000000000014,
+      "animation_position": 1.1333361864089966
+    },
+    {
+      "time": 135.33,
+      "state": 1,
+      "speed": 90.00000000000014,
+      "animation_position": 1.4666695594787598
+    },
+    {
+      "time": 135.66,
+      "state": 1,
+      "speed": 89.9999999999999,
+      "animation_position": 1.800003170967102
+    },
+    {
+      "time": 135.98,
+      "state": 1,
+      "speed": 90.00000000000009,
+      "animation_position": 2.1333365440368652
+    },
+    {
+      "time": 136.33,
+      "state": 1,
+      "speed": 90.00000000000003,
+      "animation_position": 0.26666998863220215
+    },
+    {
+      "time": 136.66,
+      "state": 1,
+      "speed": 90.00000000000001,
+      "animation_position": 0.6000033617019653
+    },
+    {
+      "time": 136.98,
+      "state": 1,
+      "speed": 89.99999999999997,
+      "animation_position": 0.9333367347717285
+    },
+    {
+      "time": 137.33,
+      "state": 1,
+      "speed": 90.00000000000009,
+      "animation_position": 1.2666702270507812
+    },
+    {
+      "time": 137.66,
+      "state": 1,
+      "speed": 89.9999999999999,
+      "animation_position": 1.6000038385391235
+    },
+    {
+      "time": 137.98,
+      "state": 1,
+      "speed": 90.00000000000014,
+      "animation_position": 1.9333372116088867
+    },
+    {
+      "time": 138.33,
+      "state": 1,
+      "speed": 90.00000000000014,
+      "animation_position": 0.06667065620422363
+    },
+    {
+      "time": 138.66,
+      "state": 1,
+      "speed": 90.00000000000024,
+      "animation_position": 0.4000042676925659
+    },
+    {
+      "time": 138.98,
+      "state": 1,
+      "speed": 90.00000000000024,
+      "animation_position": 0.7333378791809082
+    },
+    {
+      "time": 139.33,
+      "state": 1,
+      "speed": 90.00000000000009,
+      "animation_position": 1.066671371459961
+    },
+    {
+      "time": 139.66,
+      "state": 1,
+      "speed": 90.00000000000009,
+      "animation_position": 1.4000048637390137
+    },
+    {
+      "time": 139.98,
+      "state": 1,
+      "speed": 90.00000000000009,
+      "animation_position": 1.7333383560180664
+    },
+    {
+      "time": 140.33,
+      "state": 1,
+      "speed": 89.99999999999946,
+      "animation_position": 2.066671848297119
+    },
+    {
+      "time": 140.66,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.0
+    },
+    {
+      "time": 141.0,
+      "state": 1,
+      "speed": 89.99999999999979,
+      "animation_position": 0.0
+    },
+    {
+      "time": 141.33,
+      "state": 1,
+      "speed": 89.99999999999979,
+      "animation_position": 0.33333340287208557
+    },
+    {
+      "time": 141.66,
+      "state": 1,
+      "speed": 89.99999999999979,
+      "animation_position": 0.6666668057441711
+    },
+    {
+      "time": 142.0,
+      "state": 1,
+      "speed": 89.99999999999979,
+      "animation_position": 1.0000004768371582
+    },
+    {
+      "time": 142.33,
+      "state": 1,
+      "speed": 89.99999999999979,
+      "animation_position": 1.3333338499069214
+    },
+    {
+      "time": 142.66,
+      "state": 1,
+      "speed": 90.00000000000115,
+      "animation_position": 1.6666673421859741
+    },
+    {
+      "time": 143.0,
+      "state": 1,
+      "speed": 90.00000000000115,
+      "animation_position": 2.0000007152557373
+    },
+    {
+      "time": 143.33,
+      "state": 1,
+      "speed": 90.00000000000115,
+      "animation_position": 0.13333415985107422
+    },
+    {
+      "time": 143.66,
+      "state": 1,
+      "speed": 90.00000000000115,
+      "animation_position": 0.4666675627231598
+    },
+    {
+      "time": 143.98,
+      "state": 1,
+      "speed": 90.00000000000115,
+      "animation_position": 0.8000011444091797
+    },
+    {
+      "time": 144.33,
+      "state": 1,
+      "speed": 90.00000000000115,
+      "animation_position": 1.1333346366882324
+    },
+    {
+      "time": 144.66,
+      "state": 1,
+      "speed": 90.00000000000115,
+      "animation_position": 1.4666682481765747
+    },
+    {
+      "time": 145.0,
+      "state": 1,
+      "speed": 90.00000000000115,
+      "animation_position": 1.800001859664917
+    },
+    {
+      "time": 145.33,
+      "state": 1,
+      "speed": 90.00000000000115,
+      "animation_position": 2.1333353519439697
+    },
+    {
+      "time": 145.66,
+      "state": 1,
+      "speed": 90.00000000000115,
+      "animation_position": 0.26666879653930664
+    },
+    {
+      "time": 146.0,
+      "state": 1,
+      "speed": 90.00000000000115,
+      "animation_position": 0.6000021696090698
+    },
+    {
+      "time": 146.33,
+      "state": 1,
+      "speed": 90.00000000000115,
+      "animation_position": 0.9333356618881226
+    },
+    {
+      "time": 146.66,
+      "state": 1,
+      "speed": 90.00000000000115,
+      "animation_position": 1.2666692733764648
+    },
+    {
+      "time": 146.98,
+      "state": 1,
+      "speed": 90.00000000000115,
+      "animation_position": 1.6000028848648071
+    },
+    {
+      "time": 147.33,
+      "state": 1,
+      "speed": 90.00000000000115,
+      "animation_position": 1.9333364963531494
+    },
+    {
+      "time": 147.66,
+      "state": 1,
+      "speed": 90.00000000000115,
+      "animation_position": 0.06666994094848633
+    },
+    {
+      "time": 147.98,
+      "state": 1,
+      "speed": 90.00000000000115,
+      "animation_position": 0.4000033438205719
+    },
+    {
+      "time": 148.33,
+      "state": 1,
+      "speed": 90.00000000000115,
+      "animation_position": 0.7333370447158813
+    },
+    {
+      "time": 148.66,
+      "state": 1,
+      "speed": 90.00000000000115,
+      "animation_position": 1.0666704177856445
+    },
+    {
+      "time": 148.98,
+      "state": 1,
+      "speed": 90.00000000000115,
+      "animation_position": 1.4000037908554077
+    },
+    {
+      "time": 149.33,
+      "state": 1,
+      "speed": 90.00000000000115,
+      "animation_position": 1.7333372831344604
+    },
+    {
+      "time": 149.66,
+      "state": 1,
+      "speed": 90.00000000000115,
+      "animation_position": 2.0666706562042236
+    },
+    {
+      "time": 149.98,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.0
+    },
+    {
+      "time": 150.33,
+      "state": 1,
+      "speed": 52.75618824075975,
+      "animation_position": 0.0
+    },
+    {
+      "time": 150.66,
+      "state": 1,
+      "speed": 86.96516286744686,
+      "animation_position": 0.3333336114883423
+    },
+    {
+      "time": 150.98,
+      "state": 1,
+      "speed": 89.9999999999974,
+      "animation_position": 0.666667103767395
+    },
+    {
+      "time": 151.33,
+      "state": 1,
+      "speed": 89.99999999999939,
+      "animation_position": 1.0000007152557373
+    },
+    {
+      "time": 151.66,
+      "state": 1,
+      "speed": 90.00000000000193,
+      "animation_position": 1.3333340883255005
+    },
+    {
+      "time": 152.0,
+      "state": 1,
+      "speed": 89.99999999999942,
+      "animation_position": 1.6666675806045532
+    },
+    {
+      "time": 152.33,
+      "state": 1,
+      "speed": 90.0000000000013,
+      "animation_position": 2.0000009536743164
+    },
+    {
+      "time": 152.66,
+      "state": 1,
+      "speed": 89.99999999999808,
+      "animation_position": 0.13333439826965332
+    },
+    {
+      "time": 152.98,
+      "state": 1,
+      "speed": 89.99999999999763,
+      "animation_position": 0.4666680097579956
+    },
+    {
+      "time": 153.33,
+      "state": 1,
+      "speed": 89.99999999999763,
+      "animation_position": 0.8000016212463379
+    },
+    {
+      "time": 153.66,
+      "state": 1,
+      "speed": 89.99999999999828,
+      "animation_position": 1.1333351135253906
+    },
+    {
+      "time": 153.98,
+      "state": 1,
+      "speed": 89.9999999999974,
+      "animation_position": 1.4666684865951538
+    },
+    {
+      "time": 154.33,
+      "state": 1,
+      "speed": 89.9999999999974,
+      "animation_position": 1.800001859664917
+    },
+    {
+      "time": 154.66,
+      "state": 1,
+      "speed": 89.99999999999763,
+      "animation_position": 2.133335590362549
+    },
+    {
+      "time": 154.98,
+      "state": 1,
+      "speed": 89.99999999999763,
+      "animation_position": 0.26666903495788574
+    },
+    {
+      "time": 155.33,
+      "state": 1,
+      "speed": 89.99999999999736,
+      "animation_position": 0.6000024080276489
+    },
+    {
+      "time": 155.66,
+      "state": 1,
+      "speed": 89.81868445621063,
+      "animation_position": 0.9333357810974121
+    },
+    {
+      "time": 156.0,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.0
+    },
+    {
+      "time": 156.33,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.33333349227905273
+    },
+    {
+      "time": 156.66,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 0.666667103767395
+    },
+    {
+      "time": 156.98,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 1.0000007152557373
+    },
+    {
+      "time": 157.33,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 1.3333340883255005
+    },
+    {
+      "time": 157.66,
+      "state": 0,
+      "speed": 0.0,
+      "animation_position": 1.6666676998138428
+    }
+  ],
+  "captures": [
+    "Harmony_Kitchen.png",
+    "Harmony_Study.png",
+    "Harmony_Bathroom.png",
+    "Harmony_Living.png",
+    "Harmony_Complete.png"
+  ],
+  "count": 5,
+  "deduced": true,
+  "door_open": true,
+  "map": "LV_ClientHome_Harmony",
+  "pawn": "/Game/Multimodal/90_Sandbox/Experiments/ClientHome/Harmony/Framework/BP_CH_Player_Harmony.BP_CH_Player_Harmony_C"
+}

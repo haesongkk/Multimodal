@@ -1,0 +1,7 @@
+{
+  "map": "LV_ClientHome_Harmony",
+  "pawn": "/Game/Multimodal/90_Sandbox/Experiments/ClientHome/Harmony/Framework/BP_CH_Player_Harmony.BP_CH_Player_Harmony_C",
+  "mesh": "/Game/Multimodal/03_Graphics/Meshes/Characters/Detective/SK_Detective.SK_Detective",
+  "material": "/Game/Multimodal/90_Sandbox/Experiments/ClientHome/Harmony/Materials/M_CH_Harmony_Detective.M_CH_Harmony_Detective",
+  "state": 0
+}
