@@ -1,0 +1,47 @@
+{
+  "index": 4,
+  "start": 775652.234,
+  "captured": true,
+  "samples": [
+    {
+      "position": "LeftFront",
+      "player_x": 1300.0,
+      "camera_x": 1029.9654869740486,
+      "camera_y": -508.316654,
+      "camera_z": 350.0,
+      "fov": 60.0,
+      "rotation": "<Struct 'Rotator' (0x000001CAF12879E0) {pitch: -15.000000, yaw: 90.000000, roll: -0.000000}>",
+      "passed": true
+    },
+    {
+      "position": "LeftBack",
+      "player_x": 1300.0,
+      "camera_x": 1030.0,
+      "camera_y": -508.316654,
+      "camera_z": 350.0,
+      "fov": 60.0,
+      "rotation": "<Struct 'Rotator' (0x000001CB12593260) {pitch: -15.000000, yaw: 90.000000, roll: -0.000000}>",
+      "passed": true
+    },
+    {
+      "position": "RightFront",
+      "player_x": -1803.5,
+      "camera_x": -1449.948376536749,
+      "camera_y": -508.316654,
+      "camera_z": 350.0,
+      "fov": 60.0,
+      "rotation": "<Struct 'Rotator' (0x000001CB12593260) {pitch: -15.000000, yaw: 90.000000, roll: -0.000000}>",
+      "passed": true
+    },
+    {
+      "position": "RightBack",
+      "player_x": -1803.5,
+      "camera_x": -1450.0,
+      "camera_y": -508.316654,
+      "camera_z": 350.0,
+      "fov": 60.0,
+      "rotation": "<Struct 'Rotator' (0x000001CB12593260) {pitch: -15.000000, yaw: 90.000000, roll: -0.000000}>",
+      "passed": true
+    }
+  ]
+}

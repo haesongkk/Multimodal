@@ -1,0 +1,10 @@
+{
+  "leg_swing_multiplier": 1.65,
+  "native_stride_speed": 55.57707832725357,
+  "movement_speed": 270,
+  "cadence": 4.37230612536246,
+  "previous_cadence": 5.788113218357354,
+  "allowed_slip_fraction": 0.1,
+  "asset": "/Game/Multimodal/90_Sandbox/Experiments/ClientHome/Harmony/Animations/AS_CH_Harmony_Walk_Wide",
+  "compiled": true
+}
