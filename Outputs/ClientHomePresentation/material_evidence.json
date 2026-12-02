@@ -1,0 +1,1100 @@
+{
+  "/Game/Multimodal/03_Graphics/Materials/Buildings/ClientHome/Harmony/M_CH_Harmony_3way_MRE_VertBlend": [
+    {
+      "class": "MaterialExpressionStaticSwitchParameter",
+      "default_value": "False",
+      "parameter_name": "Use Blue Channel Vert Color"
+    },
+    {
+      "class": "MaterialExpressionMaterialFunctionCall"
+    },
+    {
+      "class": "MaterialExpressionLinearInterpolate"
+    },
+    {
+      "class": "MaterialExpressionTextureSampleParameter2D",
+      "parameter_name": "Base_1"
+    },
+    {
+      "class": "MaterialExpressionTextureSampleParameter2D",
+      "parameter_name": "Base_2(Red)"
+    },
+    {
+      "class": "MaterialExpressionTextureSampleParameter2D",
+      "parameter_name": "Base_3(Green)"
+    },
+    {
+      "class": "MaterialExpressionTextureSampleParameter2D",
+      "parameter_name": "MRE_1"
+    },
+    {
+      "class": "MaterialExpressionTextureSampleParameter2D",
+      "parameter_name": "Normal_1"
+    },
+    {
+      "class": "MaterialExpressionTextureSampleParameter2D",
+      "parameter_name": "MRE_2(Red)"
+    },
+    {
+      "class": "MaterialExpressionTextureSampleParameter2D",
+      "parameter_name": "MRE_3(Green)"
+    },
+    {
+      "class": "MaterialExpressionTextureSampleParameter2D",
+      "parameter_name": "Normal_2(Red)"
+    },
+    {
+      "class": "MaterialExpressionTextureSampleParameter2D",
+      "parameter_name": "Normal_3(Green)"
+    },
+    {
+      "class": "MaterialExpressionTextureCoordinate"
+    },
+    {
+      "class": "MaterialExpressionMultiply"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "1.0",
+      "parameter_name": "Texture_1_Tiling"
+    },
+    {
+      "class": "MaterialExpressionTextureCoordinate"
+    },
+    {
+      "class": "MaterialExpressionMultiply"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "1.0",
+      "parameter_name": "Texture_2_Tiling"
+    },
+    {
+      "class": "MaterialExpressionTextureCoordinate"
+    },
+    {
+      "class": "MaterialExpressionMultiply"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "1.0",
+      "parameter_name": "Texture_3_Tiling"
+    },
+    {
+      "class": "MaterialExpressionMultiply"
+    },
+    {
+      "class": "MaterialExpressionVertexColor"
+    },
+    {
+      "class": "MaterialExpressionVectorParameter",
+      "default_value": "<Struct 'LinearColor' (0x000001CB0F450B78) {r: 1.000000, g: 0.000000, b: 0.165070, a: 1.000000}>",
+      "parameter_name": "Base_Color_Tint"
+    },
+    {
+      "class": "MaterialExpressionStaticSwitchParameter",
+      "default_value": "False",
+      "parameter_name": "Base_Detail_Normal"
+    },
+    {
+      "class": "MaterialExpressionMaterialFunctionCall"
+    },
+    {
+      "class": "MaterialExpressionTextureObjectParameter",
+      "parameter_name": "Detail_Normal"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "1.0",
+      "parameter_name": "Intensity"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "1.0",
+      "parameter_name": "Scale"
+    },
+    {
+      "class": "MaterialExpressionCustom",
+      "code": "float3 c=lerp(C,dot(C,float3(.2126,.7152,.0722)).xxx,.16);c=lerp(c,float3(.34,.30,.23),.12);return c*float3(.96,.96,.93);"
+    },
+    {
+      "class": "MaterialExpressionMax"
+    },
+    {
+      "class": "MaterialExpressionConstant"
+    },
+    {
+      "class": "MaterialExpressionLinearInterpolate"
+    },
+    {
+      "class": "MaterialExpressionConstant3Vector",
+      "constant": "<Struct 'LinearColor' (0x000001CB78BBFCC8) {r: 0.000000, g: 0.000000, b: 1.000000, a: 1.000000}>"
+    }
+  ],
+  "/Game/Multimodal/03_Graphics/Materials/Buildings/ClientHome/Harmony/M_CH_Harmony_Backsplash": [
+    {
+      "class": "MaterialExpressionTextureSampleParameter2D",
+      "parameter_name": "Diffuse"
+    },
+    {
+      "class": "MaterialExpressionTextureSampleParameter2D",
+      "parameter_name": "ROM"
+    },
+    {
+      "class": "MaterialExpressionTextureSampleParameter2D",
+      "parameter_name": "Normal"
+    },
+    {
+      "class": "MaterialExpressionMaterialFunctionCall"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "0.02500000037252903",
+      "parameter_name": "HeightOfTexture"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "8.0",
+      "parameter_name": "Min Steps"
+    },
+    {
+      "class": "MaterialExpressionMultiply"
+    },
+    {
+      "class": "MaterialExpressionMaterialFunctionCall"
+    },
+    {
+      "class": "MaterialExpressionLinearInterpolate"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "32.0",
+      "parameter_name": "Max Steps"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "1.2000000476837158",
+      "parameter_name": "TempAA Step Multiplier"
+    },
+    {
+      "class": "MaterialExpressionMultiply"
+    },
+    {
+      "class": "MaterialExpressionTextureCoordinate"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "1.0",
+      "parameter_name": "Tiling"
+    },
+    {
+      "class": "MaterialExpressionAppendVector"
+    },
+    {
+      "class": "MaterialExpressionVectorParameter",
+      "default_value": "<Struct 'LinearColor' (0x000001CB0F450878) {r: 1.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+      "parameter_name": "Channel"
+    },
+    {
+      "class": "MaterialExpressionStaticBoolParameter",
+      "default_value": "False",
+      "parameter_name": "Specify Manual Texture"
+    },
+    {
+      "class": "MaterialExpressionDDX"
+    },
+    {
+      "class": "MaterialExpressionDDY"
+    },
+    {
+      "class": "MaterialExpressionConstant"
+    },
+    {
+      "class": "MaterialExpressionTextureObject"
+    },
+    {
+      "class": "MaterialExpressionCustom",
+      "code": "float3 c=lerp(C,dot(C,float3(.2126,.7152,.0722)).xxx,.16);return c*float3(.96,.96,.93);"
+    },
+    {
+      "class": "MaterialExpressionMax"
+    },
+    {
+      "class": "MaterialExpressionConstant"
+    },
+    {
+      "class": "MaterialExpressionLinearInterpolate"
+    },
+    {
+      "class": "MaterialExpressionConstant3Vector",
+      "constant": "<Struct 'LinearColor' (0x000001CBA1E06568) {r: 0.000000, g: 0.000000, b: 1.000000, a: 1.000000}>"
+    }
+  ],
+  "/Game/Multimodal/03_Graphics/Materials/Buildings/ClientHome/Harmony/M_CH_Harmony_Base01": [
+    {
+      "class": "MaterialExpressionMultiply"
+    },
+    {
+      "class": "MaterialExpressionTextureSampleParameter2D",
+      "parameter_name": "ORM"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "1.0",
+      "parameter_name": "Specular"
+    },
+    {
+      "class": "MaterialExpressionTextureSampleParameter2D",
+      "parameter_name": "NORMAL"
+    },
+    {
+      "class": "MaterialExpressionLinearInterpolate"
+    },
+    {
+      "class": "MaterialExpressionTextureSampleParameter2D",
+      "parameter_name": "BaseColor"
+    },
+    {
+      "class": "MaterialExpressionMultiply"
+    },
+    {
+      "class": "MaterialExpressionClamp"
+    },
+    {
+      "class": "MaterialExpressionSubtract"
+    },
+    {
+      "class": "MaterialExpressionDivide"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "30.0",
+      "parameter_name": "GradientFalloff"
+    },
+    {
+      "class": "MaterialExpressionAdd"
+    },
+    {
+      "class": "MaterialExpressionSubtract"
+    },
+    {
+      "class": "MaterialExpressionObjectPositionWS"
+    },
+    {
+      "class": "MaterialExpressionObjectRadius"
+    },
+    {
+      "class": "MaterialExpressionWorldPosition"
+    },
+    {
+      "class": "MaterialExpressionAppendVector"
+    },
+    {
+      "class": "MaterialExpressionConstant2Vector"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "2.1500000953674316",
+      "parameter_name": "ZOffset"
+    },
+    {
+      "class": "MaterialExpressionComponentMask"
+    },
+    {
+      "class": "MaterialExpressionVectorParameter",
+      "default_value": "<Struct 'LinearColor' (0x000001CBB72DC278) {r: 0.000000, g: 0.000000, b: 0.000000, a: 1.000000}>",
+      "parameter_name": "ColorGradient"
+    },
+    {
+      "class": "MaterialExpressionTextureCoordinate"
+    },
+    {
+      "class": "MaterialExpressionMultiply"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "1.0",
+      "parameter_name": "TextureScale"
+    },
+    {
+      "class": "MaterialExpressionVectorParameter",
+      "default_value": "<Struct 'LinearColor' (0x000001CBB72D4EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>",
+      "parameter_name": "Color"
+    },
+    {
+      "class": "MaterialExpressionMultiply"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "1.0",
+      "parameter_name": "ColorPower"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "1.0",
+      "parameter_name": "RoughnessInt"
+    },
+    {
+      "class": "MaterialExpressionMultiply"
+    },
+    {
+      "class": "MaterialExpressionCustom",
+      "code": "float3 c=lerp(C,dot(C,float3(.2126,.7152,.0722)).xxx,.16);return c*float3(.96,.96,.93);"
+    },
+    {
+      "class": "MaterialExpressionMax"
+    },
+    {
+      "class": "MaterialExpressionConstant"
+    },
+    {
+      "class": "MaterialExpressionLinearInterpolate"
+    },
+    {
+      "class": "MaterialExpressionConstant3Vector",
+      "constant": "<Struct 'LinearColor' (0x000001CBA1E02668) {r: 0.000000, g: 0.000000, b: 1.000000, a: 1.000000}>"
+    }
+  ],
+  "/Game/Multimodal/03_Graphics/Materials/Buildings/ClientHome/Harmony/M_CH_Harmony_Basic": [
+    {
+      "class": "MaterialExpressionStaticSwitchParameter",
+      "default_value": "False",
+      "parameter_name": "Base_Color_Tint"
+    },
+    {
+      "class": "MaterialExpressionTextureSampleParameter2D",
+      "parameter_name": "Metal/Rough/Emissive"
+    },
+    {
+      "class": "MaterialExpressionStaticSwitchParameter",
+      "default_value": "False",
+      "parameter_name": "Detail_Normal"
+    },
+    {
+      "class": "MaterialExpressionStaticSwitchParameter",
+      "default_value": "False",
+      "parameter_name": "Fresnel_Glow"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "0.0",
+      "parameter_name": "Opacity"
+    },
+    {
+      "class": "MaterialExpressionMultiply"
+    },
+    {
+      "class": "MaterialExpressionStaticSwitchParameter",
+      "default_value": "False",
+      "parameter_name": "SimpleGrassWind"
+    },
+    {
+      "class": "MaterialExpressionStaticSwitchParameter",
+      "default_value": "False",
+      "parameter_name": "Subsurface Color"
+    },
+    {
+      "class": "MaterialExpressionStaticSwitchParameter",
+      "default_value": "False",
+      "parameter_name": "Dithering"
+    },
+    {
+      "class": "MaterialExpressionTextureSampleParameter2D",
+      "parameter_name": "Base_Color"
+    },
+    {
+      "class": "MaterialExpressionStaticSwitch",
+      "default_value": "False"
+    },
+    {
+      "class": "MaterialExpressionTextureSampleParameter2D",
+      "parameter_name": "Normal"
+    },
+    {
+      "class": "MaterialExpressionStaticSwitchParameter",
+      "default_value": "False",
+      "parameter_name": "Emissive"
+    },
+    {
+      "class": "MaterialExpressionConstant"
+    },
+    {
+      "class": "MaterialExpressionVectorParameter",
+      "default_value": "<Struct 'LinearColor' (0x000001CBB72D0CF8) {r: 0.500000, g: 0.500000, b: 0.500000, a: 0.000000}>",
+      "parameter_name": "Emissive Color_Scroll"
+    },
+    {
+      "class": "MaterialExpressionMultiply"
+    },
+    {
+      "class": "MaterialExpressionMultiply"
+    },
+    {
+      "class": "MaterialExpressionVectorParameter",
+      "default_value": "<Struct 'LinearColor' (0x000001CBB72D5078) {r: 0.500000, g: 0.500000, b: 0.500000, a: 1.000000}>",
+      "parameter_name": "Color_Tint"
+    },
+    {
+      "class": "MaterialExpressionMultiply"
+    },
+    {
+      "class": "MaterialExpressionTextureCoordinate"
+    },
+    {
+      "class": "MaterialExpressionMultiply"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "1.0",
+      "parameter_name": "Base_Texture_Tile"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "1.0",
+      "parameter_name": "Emissive_Power_Scroll"
+    },
+    {
+      "class": "MaterialExpressionPanner"
+    },
+    {
+      "class": "MaterialExpressionMultiply"
+    },
+    {
+      "class": "MaterialExpressionTextureCoordinate"
+    },
+    {
+      "class": "MaterialExpressionMultiply"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "1.0",
+      "parameter_name": "Emissive_Scroll_Tile"
+    },
+    {
+      "class": "MaterialExpressionStaticSwitchParameter",
+      "default_value": "False",
+      "parameter_name": "Emissive_Scroll"
+    },
+    {
+      "class": "MaterialExpressionVectorParameter",
+      "default_value": "<Struct 'LinearColor' (0x000001CBB72DCFF8) {r: 0.500000, g: 0.500000, b: 0.500000, a: 0.000000}>",
+      "parameter_name": "Emissive Color_Base"
+    },
+    {
+      "class": "MaterialExpressionMultiply"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "1.0",
+      "parameter_name": "Emissive_Power_Base"
+    },
+    {
+      "class": "MaterialExpressionTextureSampleParameter2D",
+      "parameter_name": "Emissive_Scroll"
+    },
+    {
+      "class": "MaterialExpressionVectorParameter",
+      "default_value": "<Struct 'LinearColor' (0x000001CB290BF878) {r: 0.100000, g: 0.100000, b: 0.000000, a: 0.000000}>",
+      "parameter_name": "Emissive_Scroll_Speed"
+    },
+    {
+      "class": "MaterialExpressionMaterialFunctionCall"
+    },
+    {
+      "class": "MaterialExpressionConstant"
+    },
+    {
+      "class": "MaterialExpressionConstant"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "0.6499999761581421",
+      "parameter_name": "WindIntensity"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "0.3499999940395355",
+      "parameter_name": "WindSpeed"
+    },
+    {
+      "class": "MaterialExpressionMaterialFunctionCall"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "1.0",
+      "parameter_name": "Alpha"
+    },
+    {
+      "class": "MaterialExpressionLinearInterpolate"
+    },
+    {
+      "class": "MaterialExpressionStaticBoolParameter",
+      "default_value": "False",
+      "parameter_name": "CameraFade"
+    },
+    {
+      "class": "MaterialExpressionMultiply"
+    },
+    {
+      "class": "MaterialExpressionFresnel"
+    },
+    {
+      "class": "MaterialExpressionMultiply"
+    },
+    {
+      "class": "MaterialExpressionVectorParameter",
+      "default_value": "<Struct 'LinearColor' (0x000001CB290B7D78) {r: 0.000000, g: 0.000000, b: 0.000000, a: 1.000000}>",
+      "parameter_name": "Fresnel_Color"
+    },
+    {
+      "class": "MaterialExpressionAdd"
+    },
+    {
+      "class": "MaterialExpressionMultiply"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "1.0",
+      "parameter_name": "Fresnel_Color_Power"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "1.0",
+      "parameter_name": "Fresnel_Amount"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "1.0",
+      "parameter_name": "Reflection_Amount"
+    },
+    {
+      "class": "MaterialExpressionStaticSwitchParameter",
+      "default_value": "False",
+      "parameter_name": "Base_Texture_Scroll"
+    },
+    {
+      "class": "MaterialExpressionPanner"
+    },
+    {
+      "class": "MaterialExpressionVectorParameter",
+      "default_value": "<Struct 'LinearColor' (0x000001CB290B3278) {r: 1.000000, g: 1.000000, b: 0.000000, a: 0.000000}>",
+      "parameter_name": "Base_Texture_Scroll_Speed"
+    },
+    {
+      "class": "MaterialExpressionMaterialFunctionCall"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "1.0",
+      "parameter_name": "Detail_Normal_Power"
+    },
+    {
+      "class": "MaterialExpressionTextureObjectParameter",
+      "parameter_name": "Detail_Normal"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "1.0",
+      "parameter_name": "Detail_Normal_Tile"
+    },
+    {
+      "class": "MaterialExpressionMultiply"
+    },
+    {
+      "class": "MaterialExpressionMaterialFunctionCall"
+    },
+    {
+      "class": "MaterialExpressionTextureSample"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "20.0",
+      "parameter_name": "Distance"
+    },
+    {
+      "class": "MaterialExpressionConstant"
+    },
+    {
+      "class": "MaterialExpressionLinearInterpolate"
+    },
+    {
+      "class": "MaterialExpressionMaterialFunctionCall"
+    },
+    {
+      "class": "MaterialExpressionCeil"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "0.0",
+      "parameter_name": "Fade Time"
+    },
+    {
+      "class": "MaterialExpressionTime"
+    },
+    {
+      "class": "MaterialExpressionSubtract"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "0.0",
+      "parameter_name": "Time Cut"
+    },
+    {
+      "class": "MaterialExpressionSaturate"
+    },
+    {
+      "class": "MaterialExpressionSaturate"
+    },
+    {
+      "class": "MaterialExpressionMultiply"
+    },
+    {
+      "class": "MaterialExpressionOneMinus"
+    },
+    {
+      "class": "MaterialExpressionStaticSwitchParameter",
+      "default_value": "False",
+      "parameter_name": "Is Breakable"
+    },
+    {
+      "class": "MaterialExpressionConstant"
+    },
+    {
+      "class": "MaterialExpressionMultiply"
+    },
+    {
+      "class": "MaterialExpressionLinearInterpolate"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "0.0",
+      "parameter_name": "WindMask On/Off"
+    },
+    {
+      "class": "MaterialExpressionOneMinus"
+    },
+    {
+      "class": "MaterialExpressionCustom",
+      "code": "float3 c=lerp(C,dot(C,float3(.2126,.7152,.0722)).xxx,.16);return c*float3(.96,.96,.93);"
+    },
+    {
+      "class": "MaterialExpressionMax"
+    },
+    {
+      "class": "MaterialExpressionConstant"
+    },
+    {
+      "class": "MaterialExpressionLinearInterpolate"
+    },
+    {
+      "class": "MaterialExpressionConstant3Vector",
+      "constant": "<Struct 'LinearColor' (0x000001CB3678C5A8) {r: 0.000000, g: 0.000000, b: 1.000000, a: 1.000000}>"
+    }
+  ],
+  "/Game/Multimodal/03_Graphics/Materials/Buildings/ClientHome/Harmony/M_CH_Harmony_DuskSky": [
+    {
+      "class": "MaterialExpressionConstant3Vector",
+      "constant": "<Struct 'LinearColor' (0x000001CB3678F4E8) {r: 0.025000, g: 0.045000, b: 0.085000, a: 1.000000}>"
+    }
+  ],
+  "/Game/Multimodal/03_Graphics/Materials/Buildings/ClientHome/Harmony/M_CH_Harmony_Reveal_Walls_Tile_Master": [
+    {
+      "class": "MaterialExpressionMaterialFunctionCall"
+    },
+    {
+      "class": "MaterialExpressionMaterialFunctionCall"
+    },
+    {
+      "class": "MaterialExpressionMultiply"
+    },
+    {
+      "class": "MaterialExpressionVectorParameter",
+      "default_value": "<Struct 'LinearColor' (0x000001CB2AA0EC78) {r: 1.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+      "parameter_name": "Channel"
+    },
+    {
+      "class": "MaterialExpressionConstant"
+    },
+    {
+      "class": "MaterialExpressionTextureSampleParameter2D",
+      "parameter_name": "ROM"
+    },
+    {
+      "class": "MaterialExpressionMaterialFunctionCall"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "8.0",
+      "parameter_name": "Min Steps"
+    },
+    {
+      "class": "MaterialExpressionMaterialFunctionCall"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "32.0",
+      "parameter_name": "Max Steps"
+    },
+    {
+      "class": "MaterialExpressionMultiply"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "1.0",
+      "parameter_name": "Tiling"
+    },
+    {
+      "class": "MaterialExpressionVectorParameter",
+      "default_value": "<Struct 'LinearColor' (0x000001CB2AA0EAF8) {r: 1.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+      "parameter_name": "Channel"
+    },
+    {
+      "class": "MaterialExpressionDDX"
+    },
+    {
+      "class": "MaterialExpressionConstant"
+    },
+    {
+      "class": "MaterialExpressionTextureSampleParameter2D",
+      "parameter_name": "Diffuse"
+    },
+    {
+      "class": "MaterialExpressionTextureSampleParameter2D",
+      "parameter_name": "ROM"
+    },
+    {
+      "class": "MaterialExpressionTextureSampleParameter2D",
+      "parameter_name": "Normal"
+    },
+    {
+      "class": "MaterialExpressionMaterialFunctionCall"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "0.02500000037252903",
+      "parameter_name": "HeightOfTexture"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "8.0",
+      "parameter_name": "Min Steps"
+    },
+    {
+      "class": "MaterialExpressionMultiply"
+    },
+    {
+      "class": "MaterialExpressionMaterialFunctionCall"
+    },
+    {
+      "class": "MaterialExpressionLinearInterpolate"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "32.0",
+      "parameter_name": "Max Steps"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "1.2000000476837158",
+      "parameter_name": "TempAA Step Multiplier"
+    },
+    {
+      "class": "MaterialExpressionMultiply"
+    },
+    {
+      "class": "MaterialExpressionTextureCoordinate"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "1.0",
+      "parameter_name": "Tiling"
+    },
+    {
+      "class": "MaterialExpressionAppendVector"
+    },
+    {
+      "class": "MaterialExpressionVectorParameter",
+      "default_value": "<Struct 'LinearColor' (0x000001CB2AA0BC78) {r: 1.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+      "parameter_name": "Channel"
+    },
+    {
+      "class": "MaterialExpressionStaticBoolParameter",
+      "default_value": "False",
+      "parameter_name": "Specify Manual Texture"
+    },
+    {
+      "class": "MaterialExpressionDDX"
+    },
+    {
+      "class": "MaterialExpressionDDY"
+    },
+    {
+      "class": "MaterialExpressionConstant"
+    },
+    {
+      "class": "MaterialExpressionTextureObject"
+    },
+    {
+      "class": "MaterialExpressionWorldPosition"
+    },
+    {
+      "class": "MaterialExpressionCameraVectorWS"
+    },
+    {
+      "class": "MaterialExpressionCollectionParameter",
+      "parameter_name": "PlayerPosition"
+    },
+    {
+      "class": "MaterialExpressionCustom",
+      "code": "float3 dir = normalize(Camera);\nfloat along = dot(World - Player.xyz, dir);\nfloat3 offset = World - Player.xyz - dir * along;\nfloat distanceToSight = length(offset);\nfloat reveal = 1.0 - smoothstep(110.0, 200.0, distanceToSight);\nfloat inFront = smoothstep(0.0, 35.0, along);\nreturn lerp(1.0, 0.18, reveal * inFront * saturate(Player.a));"
+    },
+    {
+      "class": "MaterialExpressionMaterialFunctionCall"
+    },
+    {
+      "class": "MaterialExpressionCustom",
+      "code": "float3 c=lerp(C,dot(C,float3(.2126,.7152,.0722)).xxx,.16);return c*float3(.96,.96,.93);"
+    },
+    {
+      "class": "MaterialExpressionMax"
+    },
+    {
+      "class": "MaterialExpressionConstant"
+    },
+    {
+      "class": "MaterialExpressionLinearInterpolate"
+    },
+    {
+      "class": "MaterialExpressionConstant3Vector",
+      "constant": "<Struct 'LinearColor' (0x000001CB371ACD88) {r: 0.000000, g: 0.000000, b: 1.000000, a: 1.000000}>"
+    }
+  ],
+  "/Game/Multimodal/03_Graphics/Materials/Buildings/ClientHome/Harmony/M_CH_Harmony_SMaster": [
+    {
+      "class": "MaterialExpressionTextureSampleParameter2D",
+      "parameter_name": "Diffuse"
+    },
+    {
+      "class": "MaterialExpressionTextureSampleParameter2D",
+      "parameter_name": "ROM"
+    },
+    {
+      "class": "MaterialExpressionTextureSampleParameter2D",
+      "parameter_name": "Normal"
+    },
+    {
+      "class": "MaterialExpressionMaterialFunctionCall"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "0.02500000037252903",
+      "parameter_name": "HeightOfTexture"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "8.0",
+      "parameter_name": "Min Steps"
+    },
+    {
+      "class": "MaterialExpressionMultiply"
+    },
+    {
+      "class": "MaterialExpressionMaterialFunctionCall"
+    },
+    {
+      "class": "MaterialExpressionLinearInterpolate"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "32.0",
+      "parameter_name": "Max Steps"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "1.2000000476837158",
+      "parameter_name": "TempAA Step Multiplier"
+    },
+    {
+      "class": "MaterialExpressionMultiply"
+    },
+    {
+      "class": "MaterialExpressionTextureCoordinate"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "1.0",
+      "parameter_name": "Tiling"
+    },
+    {
+      "class": "MaterialExpressionAppendVector"
+    },
+    {
+      "class": "MaterialExpressionVectorParameter",
+      "default_value": "<Struct 'LinearColor' (0x000001CB290B8078) {r: 1.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+      "parameter_name": "Channel"
+    },
+    {
+      "class": "MaterialExpressionStaticBoolParameter",
+      "default_value": "False",
+      "parameter_name": "Specify Manual Texture"
+    },
+    {
+      "class": "MaterialExpressionDDX"
+    },
+    {
+      "class": "MaterialExpressionDDY"
+    },
+    {
+      "class": "MaterialExpressionConstant"
+    },
+    {
+      "class": "MaterialExpressionTextureObject"
+    },
+    {
+      "class": "MaterialExpressionCustom",
+      "code": "float3 c=lerp(C,dot(C,float3(.2126,.7152,.0722)).xxx,.16);return c*float3(.96,.96,.93);"
+    },
+    {
+      "class": "MaterialExpressionMax"
+    },
+    {
+      "class": "MaterialExpressionConstant"
+    },
+    {
+      "class": "MaterialExpressionLinearInterpolate"
+    },
+    {
+      "class": "MaterialExpressionConstant3Vector",
+      "constant": "<Struct 'LinearColor' (0x000001CB3678F328) {r: 0.000000, g: 0.000000, b: 1.000000, a: 1.000000}>"
+    }
+  ],
+  "/Game/Multimodal/03_Graphics/Materials/Buildings/ClientHome/Harmony/M_CH_Harmony_Walls_Tile_Master": [
+    {
+      "class": "MaterialExpressionTextureSampleParameter2D",
+      "parameter_name": "Diffuse"
+    },
+    {
+      "class": "MaterialExpressionTextureSampleParameter2D",
+      "parameter_name": "ROM"
+    },
+    {
+      "class": "MaterialExpressionTextureSampleParameter2D",
+      "parameter_name": "Normal"
+    },
+    {
+      "class": "MaterialExpressionMaterialFunctionCall"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "0.02500000037252903",
+      "parameter_name": "HeightOfTexture"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "8.0",
+      "parameter_name": "Min Steps"
+    },
+    {
+      "class": "MaterialExpressionMultiply"
+    },
+    {
+      "class": "MaterialExpressionMaterialFunctionCall"
+    },
+    {
+      "class": "MaterialExpressionLinearInterpolate"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "32.0",
+      "parameter_name": "Max Steps"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "1.2000000476837158",
+      "parameter_name": "TempAA Step Multiplier"
+    },
+    {
+      "class": "MaterialExpressionMultiply"
+    },
+    {
+      "class": "MaterialExpressionTextureCoordinate"
+    },
+    {
+      "class": "MaterialExpressionScalarParameter",
+      "default_value": "1.0",
+      "parameter_name": "Tiling"
+    },
+    {
+      "class": "MaterialExpressionAppendVector"
+    },
+    {
+      "class": "MaterialExpressionVectorParameter",
+      "default_value": "<Struct 'LinearColor' (0x000001CB29108C78) {r: 1.000000, g: 0.000000, b: 0.000000, a: 0.000000}>",
+      "parameter_name": "Channel"
+    },
+    {
+      "class": "MaterialExpressionStaticBoolParameter",
+      "default_value": "False",
+      "parameter_name": "Specify Manual Texture"
+    },
+    {
+      "class": "MaterialExpressionDDX"
+    },
+    {
+      "class": "MaterialExpressionDDY"
+    },
+    {
+      "class": "MaterialExpressionConstant"
+    },
+    {
+      "class": "MaterialExpressionTextureObject"
+    },
+    {
+      "class": "MaterialExpressionCustom",
+      "code": "float3 c=lerp(C,dot(C,float3(.2126,.7152,.0722)).xxx,.16);return c*float3(.96,.96,.93);"
+    },
+    {
+      "class": "MaterialExpressionMax"
+    },
+    {
+      "class": "MaterialExpressionConstant"
+    },
+    {
+      "class": "MaterialExpressionLinearInterpolate"
+    },
+    {
+      "class": "MaterialExpressionConstant3Vector",
+      "constant": "<Struct 'LinearColor' (0x000001CB36780528) {r: 0.000000, g: 0.000000, b: 1.000000, a: 1.000000}>"
+    }
+  ],
+  "/Game/Multimodal/08_Effects/Materials/ClientHome/M_CH_ClueOutline": [
+    {
+      "class": "MaterialExpressionSceneTexture"
+    },
+    {
+      "class": "MaterialExpressionSceneTexture"
+    },
+    {
+      "class": "MaterialExpressionSceneTexture"
+    },
+    {
+      "class": "MaterialExpressionCustom",
+      "code": "\nfloat2 uv=GetDefaultSceneTextureUV(Parameters,25);\nfloat center=abs(StencilSupport.r-201.0)<0.5 ? 1.0:0.0;\ncenter *= DepthSupport.r <= SceneDepthSupport.r+3.0 ? 1.0:0.0;\nfloat edge=0.0;\nfloat2 offsets[8]={float2(1,0),float2(-1,0),float2(0,1),float2(0,-1),float2(0.707,0.707),float2(-0.707,0.707),float2(0.707,-0.707),float2(-0.707,-0.707)};\n[unroll] for(int i=0;i<8;i++){\n float2 p=uv+offsets[i]*Texel*2.0;\n float st=SceneTextureLookup(p,25,false).r;\n float cd=SceneTextureLookup(p,13,false).r;\n float sd=SceneTextureLookup(p,1,false).r;\n float hit=(abs(st-201.0)<0.5 && cd<=sd+3.0)?1.0:0.0;\n edge=max(edge,hit);\n\n}\nfloat pulse=0.72+0.18*sin(Clock*2.0943951);\nfloat mask=saturate(edge-center)+center*0.12;\nreturn lerp(Scene.rgb,float3(1.0,0.86,0.61),saturate(mask*pulse));\n"
+    },
+    {
+      "class": "MaterialExpressionSceneTexture"
+    },
+    {
+      "class": "MaterialExpressionSceneTexture"
+    },
+    {
+      "class": "MaterialExpressionSceneTexture"
+    },
+    {
+      "class": "MaterialExpressionSceneTexture"
+    },
+    {
+      "class": "MaterialExpressionTime"
+    }
+  ]
+}

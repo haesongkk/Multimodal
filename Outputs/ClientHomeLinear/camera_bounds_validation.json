@@ -1,0 +1,37 @@
+[
+  {
+    "requested_x": 1100,
+    "player_x": 1100.0,
+    "camera_x": 1029.9431498525753,
+    "expected_x": 1030,
+    "passed": true
+  },
+  {
+    "requested_x": 1250,
+    "player_x": 1176.0259823616766,
+    "camera_x": 1030.0,
+    "expected_x": 1030,
+    "passed": true
+  },
+  {
+    "requested_x": 1350,
+    "player_x": 1350.0,
+    "camera_x": 1030.0,
+    "expected_x": 1030,
+    "passed": true
+  },
+  {
+    "requested_x": -1700,
+    "player_x": -1700.0,
+    "camera_x": -1449.941485388922,
+    "expected_x": -1450,
+    "passed": true
+  },
+  {
+    "requested_x": 1030,
+    "player_x": 1030.0,
+    "camera_x": 1029.9421525254434,
+    "expected_x": 1030.0,
+    "passed": true
+  }
+]

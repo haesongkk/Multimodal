@@ -39,6 +39,15 @@ Original에서 이어받은 가구 배치와 민트색·붉은색 포인트에 �
 
 ## 유지 도구와 검증
 
+발자국 배치는 `SourceAssets/Data/ClientHome/PawprintLayout.json`의 원본 좌표와
+`Build/Tools/ClientHome/Place-ClientHomePawprints.py`로 관리한다. Harmony 맵을 연 상태에서
+Unreal의 Execute Python Script로 실행한다. 기존 이름과 액터를 재사용하며, 세 발자국의
+15개 메시 조각에 저장된 위치·쿼터니언 회전·크기를 적용한 뒤 맵을 저장한다.
+없는 액터를 임의 생성하지 않으며 대상이 없거나 이름이 바뀌면 중단한다.
+적용 및 반복 실행 후 원본 트랜스폼과의 차이는 0이었고, 메시·재질·태그·충돌·스텐실이
+유지됨을 확인했다. PIE에서 발자국 첫 조사와 재조사 모두 Count=1로 검증했다.
+결과는 `Outputs/ClientHomePresentation/pawprints_*_result.json`에 있다.
+
 - 아트 조정: `Tune-ClientHomeHarmony.py`
 - 걷기 생성: `Widen-HarmonyWalk.py`
 - 카메라 제한: `Fix-HarmonyCameraBounds.py`
@@ -48,5 +57,24 @@ Original에서 이어받은 가구 배치와 민트색·붉은색 포인트에 �
 - 정리 도구: `Cleanup-ClientHomeVariants.py`
 
 위 도구와 `editor_bridge.py`, `mcp_client.py`는 `Build/Tools/ClientHome`에 있다. 생성 작업 파일 `job.py`와 실행 결과 `job_status.txt`만 기존 연동 경로 `Outputs/ClientHomeLinear`에 남긴다. 과거 제작 스크립트는 `Build/Tools/ClientHome/Archive`에 보관하며 현재 맵에 재실행하지 않는다.
+
+## 발표 영상과 자료
+
+최종 영상·자막·녹음 대본 및 시각자료는 `Outputs/ClientHomePresentation`에 있다.
+영상은 131.094초, 30fps이며 음성은 없다. 원본은 1280×720, 자막 버전은 게임 화면을
+가리지 않도록 아래 여백을 더한 1280×816이다. 나레이션 원본은
+`SourceAssets/Data/ClientHome/PresentationNarration.json`에서 수정한다.
+
+- `Capture-ClientHomePresentation.py`: PIE에서 기존 이동과 조사 기능으로 다섯 단서 및 완료까지 진행한다.
+- `Record-ClientHomePresentation.py LEFT TOP`: 화면의 지정한 좌표에서 1280×720 영역을 녹화한다.
+  게임 창을 해당 위치에 두고 가리지 않아야 한다. Python의 `imageio-ffmpeg`와 실행 중인 에디터 브리지가 필요하다.
+- `Assemble-ClientHomePresentation.py`: 원본 녹화와 이벤트 시간으로 편집하거나, 기존 완성 원본을 이용해
+  자막 영상·SRT·녹음 대본을 다시 만든다. `imageio-ffmpeg`와 Windows의 맑은 고딕이 필요하다.
+- `Inspect-ClientHomePresentation.py`: PIE 실행 중 구현 근거를 읽어 보고서로 저장한다.
+
+원시 녹화, 중간 프레임, 로그, 강의 추출본 및 Google Docs PDF 검토본은 로컬 산출물로만
+유지한다. 최종 자료와 검증 보고서는 버전 관리한다. 문서는
+[기말 발표 준비](https://docs.google.com/document/d/1AJ5z-tQ5sdCQkMTD9daikJccaWvEAkX-eYdlQVf2HDA),
+공유 영상은 [발표자료 폴더](https://drive.google.com/drive/folders/1LaZkf2SSeS7Tj0AglxjKhdH2VKpe4PRQ)에 있다.
 
 현재 검증 자료는 `Outputs/ClientHomeHarmony`, 삭제 목록과 참조 검사는 `Outputs/ClientHomeCleanup`에 기록한다. 채택된 맵과 에셋은 PROJECT_RULES.md 6절에 따라 Sandbox에서 제품 분류로 이동했다. 패키징 검증이나 다른 레벨과의 전환 구현은 별도다. 이동 목록과 참조 검증은 `Outputs/ClientHomeOrganization`에 있다. 검증 보고서에 기록된 과거 경로는 당시 상태를 나타내므로 유지한다.

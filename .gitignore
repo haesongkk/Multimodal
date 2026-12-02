@@ -108,3 +108,46 @@ __pycache__/
 /Outputs/ClientHomeStyles/preview_ready.txt
 /Outputs/ClientHomeStyles/model_build.log
 /Outputs/ClientHomeStorybook/model_build.log
+
+# Intermediate frames for ClientHome gameplay videos.
+/Outputs/ClientHomeVideos/*_Frames/
+/Outputs/ClientHomeVideos/*_frames.txt
+/Outputs/ClientHomeVideos/*_progress.json
+
+# Local presentation scratch files; retain deliverables and reproducibility evidence.
+/Outputs/ClientHomePresentation/*
+!/Outputs/ClientHomePresentation/ClientHome_Play.mp4
+!/Outputs/ClientHomePresentation/ClientHome_Play_Subtitled.mp4
+!/Outputs/ClientHomePresentation/ClientHome_KO.srt
+!/Outputs/ClientHomePresentation/ClientHome_Narration.txt
+!/Outputs/ClientHomePresentation/04_SnackRepeat.png
+!/Outputs/ClientHomePresentation/17_Complete.png
+!/Outputs/ClientHomePresentation/PawprintsPythonPlaced.png
+!/Outputs/ClientHomePresentation/external_result.json
+!/Outputs/ClientHomePresentation/capture_timing.json
+!/Outputs/ClientHomePresentation/delivery_metadata.json
+!/Outputs/ClientHomePresentation/narration_timed.json
+!/Outputs/ClientHomePresentation/implementation.json
+!/Outputs/ClientHomePresentation/material_evidence.json
+!/Outputs/ClientHomePresentation/pawprints_placement_result.json
+!/Outputs/ClientHomePresentation/pawprints_runtime_result.json
+!/Outputs/ClientHomePresentation/ui_compile_result.json
+/Outputs/ClientHomeHarmony/preview_ready.txt
+/Outputs/ClientHomeHarmony/play_progress.json
+/Outputs/ClientHomeOrganization/move_progress.json
+
+# One-off inspection dumps and before-images remain available locally.
+/Outputs/ClientHomeHarmony/Dialogue_Before_*.png
+/Outputs/ClientHomeHarmony/Posture_Current.png
+/Outputs/ClientHomeHarmony/*_inspect.json
+/Outputs/ClientHomeHarmony/*_inspection.json
+/Outputs/ClientHomeHarmony/*_before.json
+/Outputs/ClientHomeHarmony/gait_graph.json
+/Outputs/ClientHomeHarmony/lounge_collision.json
+/Outputs/ClientHomeHarmony/snack_scene.json
+/Outputs/ClientHomeHarmony/stride_samples.json
+/Outputs/ClientHomeLinear/*_graph.json
+/Outputs/ClientHomeLinear/*_inspect.json
+/Outputs/ClientHomeOrganization/*api.txt
+/Outputs/ClientHomeOrganization/api.json
+/Outputs/ClientHomeOrganization/rename_options.txt
