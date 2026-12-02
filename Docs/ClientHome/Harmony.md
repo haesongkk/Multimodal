@@ -70,3 +70,9 @@ Harmony의 활성 BeginPlay/Tick 카메라 한계가 이전 값 X [-1450, 1250]�
 사용자가 표시한 소파 2개·작은 테이블·러그 및 딸린 과일/화분 17개 Actor를 화면 오른쪽(월드 X -60cm)으로 함께 옮겼다. 상대 배치와 카메라는 유지한다. `Open-HarmonyLoungePassage.py`로 Harmony 맵에 적용했고, `Verify-HarmonyLoungePassage.py`에서 X 1270의 벽–소파 틈을 실제 이동 입력으로 양방향 통과했다. 변경 좌표와 결과는 `lounge_passage_changes.json`, `lounge_passage_runtime.json`에 기록한다.
 
 넘어진 화분이 소파에 가리는 문제는 화분·식물·흙 6개 Actor를 뒤쪽(월드 Y +50cm)으로 함께 옮겨 조정했다. `Move-HarmonyFallenPot.py`로 적용하며, 변경 좌표는 `fallen_pot_changes.json`에 기록한다.
+
+## 단서 설명 정합성
+
+`BP_CH_HUD_Linear`의 실제 조사 함수에 있는 문구를 배치와 대조했다. 욕실 앞 발자국을 책장 앞 러그로 설명하던 부분과, 책상 옆 바닥의 털을 의자 옆의 한 움큼으로 설명하던 부분을 수정했다. 화분은 눈에 보이는 넘어진 상태와 흩어진 흙을 설명하고, 화면에서 확인하기 어려운 흙 속 발자국 주장은 제거했다. 간식은 현재 남아 있는 상태로 설명한다. 열린 창문 설명은 유지하며, 최종 추리는 창밖으로 나갔다고 단정하지 않고 가능성으로 표현한다.
+
+공용 HUD의 문구 수정이므로 이 HUD를 사용하는 Original/Storybook에도 동일한 문구가 표시된다. 배치·단서 판정·수집 로직은 바꾸지 않는다. 적용 도구는 `Revise-ClientHomeClueDialogue.py`, PIE 검증 도구는 `Verify-ClientHomeClueDialogue.py`이며 변경 전후 문구와 실행 결과는 `clue_dialogue_changes.json`, `clue_dialogue_runtime.json`에 기록한다.
