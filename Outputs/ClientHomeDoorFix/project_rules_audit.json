@@ -1,0 +1,15 @@
+{
+  "files": [
+    "Content/Multimodal/01_Maps/ClientHome/LV_ClientHome_Harmony.umap",
+    "Content/Multimodal/02_Blueprints/Characters/Player/ClientHome/BP_CH_Player_Harmony.uasset",
+    "Build/Tools/ClientHome/Fix-ClientHomeDoorGaps.py",
+    "Docs/ClientHome/Harmony.md",
+    "Docs/ClientHome/Organization.md"
+  ],
+  "placement_valid": true,
+  "new_mesh_assets": 0,
+  "shared_engine_mesh": "/Engine/BasicShapes/Cube",
+  "material_directory": "/Game/Multimodal/03_Graphics/Materials/Buildings/ClientHome/Harmony",
+  "camera_regression_passed": true,
+  "asset_moves_required": false
+}

@@ -17,7 +17,7 @@ def tick(dt):
  if elapsed<3:return
  if not s['captured']:
   x,y,label=positions[s['index']];px=p.get_actor_location().x;cx=c.get_world_location().x
-  s['samples'].append({'position':label,'player_x':px,'camera_x':cx,'camera_y':c.get_world_location().y,'camera_z':c.get_world_location().z,'fov':c.field_of_view,'rotation':str(c.get_world_rotation()),'passed':abs(cx-min(max(px,-1450),1030))<1})
+  s['samples'].append({'position':label,'player_x':px,'camera_x':cx,'camera_y':c.get_world_location().y,'camera_z':c.get_world_location().z,'fov':c.field_of_view,'rotation':str(c.get_world_rotation()),'passed':abs(cx-min(max(px,-1390),1030))<1})
   u.SystemLibrary.execute_console_command(w,'Shot -showui -nosuffix filename=D:/Multimodal/Outputs/ClientHomeHarmony/Camera_'+label+'.png')
   s['captured']=True
  if elapsed<3.5:return
