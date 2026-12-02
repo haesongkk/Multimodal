@@ -1,0 +1,1562 @@
+[
+  {
+    "name": "Assets_Proxy_LR_Window_Proxy_100",
+    "label": "Assets_Proxy_LR_Window_Proxy",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_Window.SM_Window",
+        "loc": [
+          1409.65,
+          268.7,
+          209.9
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Assets_Proxy_LR_Chair_Proxy_109",
+    "label": "Assets_Proxy_LR_Chair_Proxy",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_LeatherCouch.SM_LeatherCouch",
+        "loc": [
+          1209.0059999999999,
+          206.034,
+          20.97
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Assets_Proxy_LR_Desk_Proxy2_155",
+    "label": "Assets_Proxy_LR_Desk_Proxy2",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_Desk.SM_Desk",
+        "loc": [
+          1266.25,
+          480.0,
+          72.0
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Assets_Proxy_LR_Table_Proxy_180",
+    "label": "Assets_Proxy_LR_Table_Proxy",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_TVSet.SM_TVSet",
+        "loc": [
+          935.0550000000001,
+          424.166,
+          20.661
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Cube7",
+    "label": "Cube7",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/Multimodal/03_Graphics/Meshes/Buildings/ClientHome/NoBathroom/SM_CH_Cube7.SM_CH_Cube7",
+        "loc": [
+          924.95,
+          678.351,
+          133.268
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Cube8",
+    "label": "Cube8",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/Multimodal/03_Graphics/Meshes/Buildings/ClientHome/NoBathroom/SM_CH_Cube8.SM_CH_Cube8",
+        "loc": [
+          924.949,
+          -182.917,
+          133.268
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Cube9",
+    "label": "Cube9",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/Multimodal/03_Graphics/Meshes/Buildings/ClientHome/NoBathroom/SM_CH_Cube9.SM_CH_Cube9",
+        "loc": [
+          701.863,
+          -182.916,
+          117.964
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Cube10",
+    "label": "Cube10",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/Multimodal/03_Graphics/Meshes/Buildings/ClientHome/NoBathroom/SM_CH_Cube10.SM_CH_Cube10",
+        "loc": [
+          924.949,
+          248.824,
+          -0.524
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowerPot_02_119",
+    "label": "SM_FlowerPot_02",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowerPot_02.SM_FlowerPot_02",
+        "loc": [
+          1169.25,
+          455.0,
+          39.0
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_SmallTable_01_96",
+    "label": "SM_SmallTable_01",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_SmallTable_01.SM_SmallTable_01",
+        "loc": [
+          1035.85,
+          316.246,
+          24.336
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_Frames_06_125",
+    "label": "SM_Frames_06",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_Frames_06.SM_Frames_06",
+        "loc": [
+          1083.464,
+          673.961,
+          204.217
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_Frames_7",
+    "label": "SM_Frames_7",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_Frames_05.SM_Frames_05",
+        "loc": [
+          1172.3110000000001,
+          673.961,
+          265.111
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_Frames_8",
+    "label": "SM_Frames_8",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_Frames_03.SM_Frames_03",
+        "loc": [
+          993.2910000000002,
+          673.961,
+          148.119
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowersPlant_02_155",
+    "label": "SM_FlowersPlant_02",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowersPlant_02.SM_FlowersPlant_02",
+        "loc": [
+          1152.25,
+          444.0,
+          29.0
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_Radio_166",
+    "label": "SM_Radio",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_Radio.SM_Radio",
+        "loc": [
+          1252.874,
+          505.387,
+          124.855
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_Bottles_169",
+    "label": "SM_Bottles_7",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_Bottles_06.SM_Bottles_06",
+        "loc": [
+          1318.498,
+          418.827,
+          20.953
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_Carpet_01_12",
+    "label": "SM_Carpet_01",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_Carpet_01.SM_Carpet_01",
+        "loc": [
+          1027.549,
+          313.553,
+          20.953
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Assets_Proxy_LR_Chair_Proxy2",
+    "label": "Assets_Proxy_LR_Chair_Proxy2",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_LeatherCouch.SM_LeatherCouch",
+        "loc": [
+          1024.351,
+          96.35500000000002,
+          20.97
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Light_Bulb_SM6",
+    "label": "Light_Bulb_SM6",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_Light_Bulb.SM_Light_Bulb",
+        "loc": [
+          965.328,
+          306.712,
+          352.552
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_Frames_2",
+    "label": "SM_Frames_10",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_Frames_04.SM_Frames_04",
+        "loc": [
+          993.2910000000002,
+          673.962,
+          247.522
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_Frames_11",
+    "label": "SM_Frames_11",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_Frames_06.SM_Frames_06",
+        "loc": [
+          1172.3110000000001,
+          673.961,
+          141.656
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Kitchen_Curtain_Low3",
+    "label": "Kitchen_Curtain_Low3",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_Kitchen_Curtain.SM_Kitchen_Curtain",
+        "loc": [
+          1330.47,
+          153.84,
+          257.347
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Kitchen_Curtain_Low4",
+    "label": "Kitchen_Curtain_Low4",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_Kitchen_Curtain.SM_Kitchen_Curtain",
+        "loc": [
+          1330.47,
+          312.027,
+          257.347
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Curtain_Rod2",
+    "label": "Curtain_Rod2",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_Curtain_Rod.SM_Curtain_Rod",
+        "loc": [
+          1326.222,
+          227.941,
+          322.426
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Wood_Bowl_A10",
+    "label": "Wood_Bowl_A10",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_Wood_Bowl_A.SM_Wood_Bowl_A",
+        "loc": [
+          1047.115,
+          313.658,
+          76.347
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_Food_SM_Apple_7",
+    "label": "SM_Food_SM_Apple_7",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_Food_SM_Apple_01.SM_Food_SM_Apple_01",
+        "loc": [
+          1049.885,
+          312.012,
+          70.107
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_Food_SM_Apple_9",
+    "label": "SM_Food_SM_Apple_9",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_Food_SM_Apple_02.SM_Food_SM_Apple_02",
+        "loc": [
+          1050.97,
+          320.592,
+          70.713
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_Food_SM_Apple_10",
+    "label": "SM_Food_SM_Apple_10",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_Food_SM_Apple_02.SM_Food_SM_Apple_02",
+        "loc": [
+          1051.618,
+          313.371,
+          81.797
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_Food_SM_Apple_11",
+    "label": "SM_Food_SM_Apple_11",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_Food_SM_Apple_01.SM_Food_SM_Apple_01",
+        "loc": [
+          1042.976,
+          318.499,
+          82.237
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_Food_SM_Apple_12",
+    "label": "SM_Food_SM_Apple_12",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_Food_SM_Apple_02.SM_Food_SM_Apple_02",
+        "loc": [
+          1039.2179999999998,
+          312.86,
+          70.107
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_Food_SM_Apple_13",
+    "label": "SM_Food_SM_Apple_13",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_Food_SM_Apple_01.SM_Food_SM_Apple_01",
+        "loc": [
+          1045.182,
+          310.152,
+          83.425
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowerPot_01_2",
+    "label": "SM_FlowerPot_01",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowerPot_01.SM_FlowerPot_01",
+        "loc": [
+          1032.993,
+          551.726,
+          20.953
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowerPot_5",
+    "label": "SM_FlowerPot_4",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowerPot_02.SM_FlowerPot_02",
+        "loc": [
+          1005.2089999999998,
+          581.007,
+          20.953
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowerPot_8",
+    "label": "SM_FlowerPot_7",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowerPot_04.SM_FlowerPot_04",
+        "loc": [
+          1041.143,
+          592.81,
+          20.953
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowerPot_03_15",
+    "label": "SM_FlowerPot_03",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowerPot_03.SM_FlowerPot_03",
+        "loc": [
+          1020.654,
+          617.732,
+          20.953
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowerPot_22",
+    "label": "SM_FlowerPot_8",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowerPot_04.SM_FlowerPot_04",
+        "loc": [
+          979.4450000000002,
+          605.158,
+          20.953
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowerPot_25",
+    "label": "SM_FlowerPot_9",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowerPot_03.SM_FlowerPot_03",
+        "loc": [
+          1000.0929999999998,
+          547.428,
+          20.953
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowerPot_07_28",
+    "label": "SM_FlowerPot_07",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowerPot_07.SM_FlowerPot_07",
+        "loc": [
+          1050.01,
+          523.838,
+          20.953
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowersPlant_31",
+    "label": "SM_FlowersPlant_6",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowersPlant_03.SM_FlowersPlant_03",
+        "loc": [
+          1003.384,
+          547.527,
+          56.519
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowersPlant_34",
+    "label": "SM_FlowersPlant_7",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowersPlant_02.SM_FlowersPlant_02",
+        "loc": [
+          1001.953,
+          580.779,
+          36.701
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowersPlant_01_37",
+    "label": "SM_FlowersPlant_01",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowersPlant_01.SM_FlowersPlant_01",
+        "loc": [
+          979.0140000000001,
+          604.28,
+          49.468
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowersPlant_40",
+    "label": "SM_FlowersPlant_8",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowersPlant_02.SM_FlowersPlant_02",
+        "loc": [
+          1031.28,
+          551.409,
+          34.67
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowersPlant_43",
+    "label": "SM_FlowersPlant_2",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowersPlant_03.SM_FlowersPlant_03",
+        "loc": [
+          1022.3049999999998,
+          619.148,
+          53.681
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowersPlant_9",
+    "label": "SM_FlowersPlant_9",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowersPlant_01.SM_FlowersPlant_01",
+        "loc": [
+          1040.842,
+          592.185,
+          53.681
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowersPlant_10",
+    "label": "SM_FlowersPlant_10",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowersPlant_03.SM_FlowersPlant_03",
+        "loc": [
+          1051.693,
+          524.899,
+          66.482
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowersPlant_11",
+    "label": "SM_FlowersPlant_11",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowersPlant_01.SM_FlowersPlant_01",
+        "loc": [
+          1051.693,
+          524.899,
+          46.5
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowerPot_2",
+    "label": "SM_FlowerPot_2",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowerPot_01.SM_FlowerPot_01",
+        "loc": [
+          924.992,
+          586.296,
+          20.953
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowerPot_11",
+    "label": "SM_FlowerPot_11",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowerPot_04.SM_FlowerPot_04",
+        "loc": [
+          908.005,
+          548.01,
+          20.953
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowerPot_12",
+    "label": "SM_FlowerPot_12",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowerPot_03.SM_FlowerPot_03",
+        "loc": [
+          1132.976,
+          84.631,
+          20.953
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowerPot_13",
+    "label": "SM_FlowerPot_13",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowerPot_04.SM_FlowerPot_04",
+        "loc": [
+          965.4760000000001,
+          522.395,
+          20.953
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowerPot_14",
+    "label": "SM_FlowerPot_14",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowerPot_03.SM_FlowerPot_03",
+        "loc": [
+          958.0320000000002,
+          583.252,
+          20.953
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowerPot_15",
+    "label": "SM_FlowerPot_15",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowerPot_07.SM_FlowerPot_07",
+        "loc": [
+          914.5260000000001,
+          617.243,
+          20.953
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowersPlant_12",
+    "label": "SM_FlowersPlant_12",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowersPlant_03.SM_FlowersPlant_03",
+        "loc": [
+          954.799,
+          583.88,
+          56.52
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowersPlant_14",
+    "label": "SM_FlowersPlant_14",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowersPlant_01.SM_FlowersPlant_01",
+        "loc": [
+          966.0900000000001,
+          523.157,
+          49.468
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowersPlant_15",
+    "label": "SM_FlowersPlant_15",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowersPlant_02.SM_FlowersPlant_02",
+        "loc": [
+          926.733,
+          586.228,
+          34.67
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowersPlant_16",
+    "label": "SM_FlowersPlant_16",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowersPlant_03.SM_FlowersPlant_03",
+        "loc": [
+          1134.5900000000001,
+          83.174,
+          53.681
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowersPlant_17",
+    "label": "SM_FlowersPlant_17",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowersPlant_01.SM_FlowersPlant_01",
+        "loc": [
+          908.437,
+          548.554,
+          53.681
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowersPlant_18",
+    "label": "SM_FlowersPlant_18",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowersPlant_03.SM_FlowersPlant_03",
+        "loc": [
+          912.65,
+          616.579,
+          66.483
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowerPot_16",
+    "label": "SM_FlowerPot_16",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowerPot_01.SM_FlowerPot_01",
+        "loc": [
+          997.6280000000002,
+          306.493,
+          67.953
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowerPot_18",
+    "label": "SM_FlowerPot_18",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowerPot_04.SM_FlowerPot_04",
+        "loc": [
+          1179.6219999999998,
+          68.16300000000001,
+          20.953
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowerPot_20",
+    "label": "SM_FlowerPot_20",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowerPot_04.SM_FlowerPot_04",
+        "loc": [
+          1094.25,
+          575.0,
+          20.953
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowerPot_21",
+    "label": "SM_FlowerPot_21",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowerPot_03.SM_FlowerPot_03",
+        "loc": [
+          859.25,
+          580.0,
+          20.953
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowerPot_105",
+    "label": "SM_FlowerPot_22",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowerPot_07.SM_FlowerPot_07",
+        "loc": [
+          1266.011,
+          535.8910000000001,
+          20.953
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowersPlant_19",
+    "label": "SM_FlowersPlant_19",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowersPlant_03.SM_FlowersPlant_03",
+        "loc": [
+          856.7239999999999,
+          577.888,
+          56.52
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowersPlant_21",
+    "label": "SM_FlowersPlant_21",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowersPlant_01.SM_FlowersPlant_01",
+        "loc": [
+          1094.046,
+          575.957,
+          49.468
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowersPlant_22",
+    "label": "SM_FlowersPlant_22",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowersPlant_02.SM_FlowersPlant_02",
+        "loc": [
+          998.491,
+          307.474,
+          78.241
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowersPlant_24",
+    "label": "SM_FlowersPlant_24",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowersPlant_01.SM_FlowersPlant_01",
+        "loc": [
+          1179.473,
+          68.84,
+          53.681
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SM_FlowersPlant_25",
+    "label": "SM_FlowersPlant_25",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_FlowersPlant_03.SM_FlowersPlant_03",
+        "loc": [
+          1267.233,
+          537.35,
+          66.483
+        ]
+      }
+    ]
+  },
+  {
+    "name": "StaticMeshActor_0",
+    "label": "CH_Minimal_Soil0",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+        "loc": [
+          1168.25,
+          469.0,
+          23.6
+        ]
+      }
+    ]
+  },
+  {
+    "name": "StaticMeshActor_1",
+    "label": "CH_Minimal_Soil1",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+        "loc": [
+          1187.25,
+          480.0,
+          23.6
+        ]
+      }
+    ]
+  },
+  {
+    "name": "StaticMeshActor_2",
+    "label": "CH_Minimal_Soil2",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+        "loc": [
+          1207.25,
+          491.0,
+          23.6
+        ]
+      }
+    ]
+  },
+  {
+    "name": "StaticMeshActor_3",
+    "label": "CH_Minimal_Soil3",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+        "loc": [
+          1226.25,
+          505.0,
+          23.6
+        ]
+      }
+    ]
+  },
+  {
+    "name": "StaticMeshActor_20",
+    "label": "CH_Minimal_Pawprint0_Pad",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+        "loc": [
+          530.0,
+          570.0,
+          23.3
+        ]
+      }
+    ]
+  },
+  {
+    "name": "StaticMeshActor_21",
+    "label": "CH_Minimal_Pawprint0_Toe0",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+        "loc": [
+          540.762,
+          570.871,
+          23.3
+        ]
+      }
+    ]
+  },
+  {
+    "name": "StaticMeshActor_22",
+    "label": "CH_Minimal_Pawprint0_Toe1",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+        "loc": [
+          541.452,
+          567.321,
+          23.3
+        ]
+      }
+    ]
+  },
+  {
+    "name": "StaticMeshActor_23",
+    "label": "CH_Minimal_Pawprint0_Toe2",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+        "loc": [
+          536.952,
+          564.908,
+          23.3
+        ]
+      }
+    ]
+  },
+  {
+    "name": "StaticMeshActor_24",
+    "label": "CH_Minimal_Pawprint0_Toe3",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+        "loc": [
+          529.063,
+          564.597,
+          23.3
+        ]
+      }
+    ]
+  },
+  {
+    "name": "StaticMeshActor_26",
+    "label": "CH_Minimal_Pawprint1_Toe0",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+        "loc": [
+          501.26199999999994,
+          593.299,
+          23.3
+        ]
+      }
+    ]
+  },
+  {
+    "name": "StaticMeshActor_27",
+    "label": "CH_Minimal_Pawprint1_Toe1",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+        "loc": [
+          503.312,
+          589.856,
+          23.3
+        ]
+      }
+    ]
+  },
+  {
+    "name": "StaticMeshActor_112",
+    "label": "CH_Cozy_HallRunner",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_Carpet_05.SM_Carpet_05",
+        "loc": [
+          539.0,
+          569.0527778625487,
+          21.3
+        ]
+      }
+    ]
+  },
+  {
+    "name": "StaticMeshActor_313",
+    "label": "CH_SmallBath_Bathroom_Bathtub",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_Bathtub.SM_Bathtub",
+        "loc": [
+          612.436,
+          943.2372910156249,
+          21.682
+        ]
+      }
+    ]
+  },
+  {
+    "name": "StaticMeshActor_315",
+    "label": "CH_SmallBath_Bathroom_Sink",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_Bathroom_Sink.SM_Bathroom_Sink",
+        "loc": [
+          688.952,
+          776.188291015625,
+          18.544
+        ]
+      }
+    ]
+  },
+  {
+    "name": "StaticMeshActor_316",
+    "label": "CH_SmallBath_Bathroom_Mirror",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_BTWindow.SM_BTWindow",
+        "loc": [
+          718.126,
+          777.1912910156251,
+          213.604
+        ]
+      }
+    ]
+  },
+  {
+    "name": "StaticMeshActor_317",
+    "label": "CH_SmallBath_Bathroom_Water_Glass",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_Bathroom_Water_Glass.SM_Bathroom_Water_Glass",
+        "loc": [
+          724.427,
+          814.1082910156251,
+          118.918
+        ]
+      }
+    ]
+  },
+  {
+    "name": "StaticMeshActor_318",
+    "label": "CH_SmallBath_SM_Soap_01",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_Soap_01.SM_Soap_01",
+        "loc": [
+          723.233,
+          745.7092910156249,
+          118.643
+        ]
+      }
+    ]
+  },
+  {
+    "name": "StaticMeshActor_319",
+    "label": "CH_SmallBath_Bathroom_Shower_Head",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_Shower_Head.SM_Shower_Head",
+        "loc": [
+          723.72,
+          945.790291015625,
+          249.804
+        ]
+      }
+    ]
+  },
+  {
+    "name": "StaticMeshActor_320",
+    "label": "CH_SmallBath_Bathroom_Towel_Rack2",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_Towel_Rack.SM_Towel_Rack",
+        "loc": [
+          723.997,
+          852.8202910156251,
+          150.771
+        ]
+      }
+    ]
+  },
+  {
+    "name": "StaticMeshActor_321",
+    "label": "CH_SmallBath_Bathroom_Towels2",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_Curtain_Towels_Towel_B.SM_Curtain_Towels_Towel_B",
+        "loc": [
+          717.725,
+          848.276291015625,
+          121.623
+        ]
+      }
+    ]
+  },
+  {
+    "name": "StaticMeshActor_322",
+    "label": "CH_SmallBath_Bathroom_Mat_A",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/ExternalAssets/StylizedKitchen/Meshes/SM_Placemat.SM_Placemat",
+        "loc": [
+          576.5,
+          798.373291015625,
+          22.0
+        ]
+      }
+    ]
+  },
+  {
+    "name": "StaticMeshActor_324",
+    "label": "CH_SmallBath_TileFloor",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/Multimodal/03_Graphics/Meshes/Buildings/ClientHome/SmallBathroom/SM_CH_Bath_TileFloor.SM_CH_Bath_TileFloor",
+        "loc": [
+          540.55,
+          834.373291015625,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "name": "StaticMeshActor_325",
+    "label": "CH_SmallBath_BackTile",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/Multimodal/03_Graphics/Meshes/Buildings/ClientHome/SmallBathroom/SM_CH_Bath_BackTile.SM_CH_Bath_BackTile",
+        "loc": [
+          540.55,
+          994.373291015625,
+          101.0
+        ]
+      }
+    ]
+  },
+  {
+    "name": "StaticMeshActor_326",
+    "label": "CH_SmallBath_BackUpper",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/Multimodal/03_Graphics/Meshes/Buildings/ClientHome/SmallBathroom/SM_CH_Bath_BackUpper.SM_CH_Bath_BackUpper",
+        "loc": [
+          540.55,
+          994.373291015625,
+          330.5
+        ]
+      }
+    ]
+  },
+  {
+    "name": "StaticMeshActor_327",
+    "label": "CH_SmallBath_BackTrim",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/Multimodal/03_Graphics/Meshes/Buildings/ClientHome/SmallBathroom/SM_CH_Bath_BackTrim.SM_CH_Bath_BackTrim",
+        "loc": [
+          540.55,
+          994.373291015625,
+          181.0
+        ]
+      }
+    ]
+  },
+  {
+    "name": "StaticMeshActor_328",
+    "label": "CH_SmallBath_LeftTile",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/Multimodal/03_Graphics/Meshes/Buildings/ClientHome/SmallBathroom/SM_CH_Bath_LeftTile.SM_CH_Bath_LeftTile",
+        "loc": [
+          731.2,
+          834.373291015625,
+          101.0
+        ]
+      }
+    ]
+  },
+  {
+    "name": "StaticMeshActor_329",
+    "label": "CH_SmallBath_LeftUpper",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/Multimodal/03_Graphics/Meshes/Buildings/ClientHome/SmallBathroom/SM_CH_Bath_LeftUpper.SM_CH_Bath_LeftUpper",
+        "loc": [
+          731.2,
+          834.373291015625,
+          330.5
+        ]
+      }
+    ]
+  },
+  {
+    "name": "StaticMeshActor_330",
+    "label": "CH_SmallBath_LeftTrim",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/Multimodal/03_Graphics/Meshes/Buildings/ClientHome/SmallBathroom/SM_CH_Bath_LeftTrim.SM_CH_Bath_LeftTrim",
+        "loc": [
+          732.2,
+          834.373291015625,
+          181.0
+        ]
+      }
+    ]
+  },
+  {
+    "name": "StaticMeshActor_45",
+    "label": "CH_Linear_FloorLeft",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/Multimodal/03_Graphics/Meshes/Buildings/ClientHome/Linear/SM_CH_Linear_FloorLeft.SM_CH_Linear_FloorLeft",
+        "loc": [
+          706.8,
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  {
+    "name": "StaticMeshActor_108",
+    "label": "CH_Linear_RearLeftA",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/Multimodal/03_Graphics/Meshes/Buildings/ClientHome/Linear/SM_CH_Linear_RearLeftA.SM_CH_Linear_RearLeftA",
+        "loc": [
+          706.8,
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  {
+    "name": "StaticMeshActor_109",
+    "label": "CH_Linear_RearLeftB",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/Multimodal/03_Graphics/Meshes/Buildings/ClientHome/Linear/SM_CH_Linear_RearLeftB.SM_CH_Linear_RearLeftB",
+        "loc": [
+          706.8,
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  {
+    "name": "StaticMeshActor_111",
+    "label": "CH_Linear_BaseLeftA",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/Multimodal/03_Graphics/Meshes/Buildings/ClientHome/Linear/SM_CH_Linear_BaseLeftA.SM_CH_Linear_BaseLeftA",
+        "loc": [
+          706.8,
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  {
+    "name": "StaticMeshActor_308",
+    "label": "CH_Linear_BaseLeftB",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/Multimodal/03_Graphics/Meshes/Buildings/ClientHome/Linear/SM_CH_Linear_BaseLeftB.SM_CH_Linear_BaseLeftB",
+        "loc": [
+          706.8,
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  {
+    "name": "StaticMeshActor_310",
+    "label": "CH_Linear_CrownLeftA",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/Multimodal/03_Graphics/Meshes/Buildings/ClientHome/Linear/SM_CH_Linear_CrownLeftA.SM_CH_Linear_CrownLeftA",
+        "loc": [
+          706.8,
+          0.0,
+          126.026
+        ]
+      }
+    ]
+  },
+  {
+    "name": "StaticMeshActor_311",
+    "label": "CH_Linear_CrownLeftB",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Game/Multimodal/03_Graphics/Meshes/Buildings/ClientHome/Linear/SM_CH_Linear_CrownLeftB.SM_CH_Linear_CrownLeftB",
+        "loc": [
+          706.8,
+          0.0,
+          126.026
+        ]
+      }
+    ]
+  },
+  {
+    "name": "StaticMeshActor_354",
+    "label": "CH_Linear_LivingBoundary",
+    "comps": [
+      {
+        "name": "StaticMeshComponent0",
+        "mesh": "/Engine/BasicShapes/Cube.Cube",
+        "loc": [
+          1350.8999999999999,
+          320.0,
+          170.0
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "stage": 1,
+  "hud": "BP_CH_HUD_Linear_C",
+  "nearby": 1,
+  "before_count": 0,
+  "popup": true,
+  "after_count": 1,
+  "passed": true
+}

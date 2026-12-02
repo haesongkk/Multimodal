@@ -64,3 +64,9 @@ Blueprint 컴파일과 PIE의 시작·정지·걷기·달리기·반대 방향 �
 ## 좌우 카메라 경계 복구
 
 Harmony의 활성 BeginPlay/Tick 카메라 한계가 이전 값 X [-1450, 1250]으로 남아 있는 것을 확인했다. 사용자의 지시에 따라 좌우 제한만 X [-1450, 1030]으로 복구한다. 카메라 각도(-15/90), FOV 60, 높이 350, 깊이 -508.316654 및 기존 보간은 유지한다. 중간에 추가한 회전·거리·높이 보정 노드는 모두 제거했다. `Fix-HarmonyCameraBounds.py`로 적용하고 `Verify-HarmonyCameraBounds.py`로 좌우 제한을 검증한다. Original 및 공용 플레이어는 이번 수정 대상이 아니다.
+
+## 거실 왼쪽 통로
+
+사용자가 표시한 소파 2개·작은 테이블·러그 및 딸린 과일/화분 17개 Actor를 화면 오른쪽(월드 X -60cm)으로 함께 옮겼다. 상대 배치와 카메라는 유지한다. `Open-HarmonyLoungePassage.py`로 Harmony 맵에 적용했고, `Verify-HarmonyLoungePassage.py`에서 X 1270의 벽–소파 틈을 실제 이동 입력으로 양방향 통과했다. 변경 좌표와 결과는 `lounge_passage_changes.json`, `lounge_passage_runtime.json`에 기록한다.
+
+넘어진 화분이 소파에 가리는 문제는 화분·식물·흙 6개 Actor를 뒤쪽(월드 Y +50cm)으로 함께 옮겨 조정했다. `Move-HarmonyFallenPot.py`로 적용하며, 변경 좌표는 `fallen_pot_changes.json`에 기록한다.
