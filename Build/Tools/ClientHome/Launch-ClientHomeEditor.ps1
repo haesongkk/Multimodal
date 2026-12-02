@@ -14,11 +14,11 @@ if ($version.MajorVersion -ne 5 -or $version.MinorVersion -ne 8) {
 if (Get-Process UnrealEditor -ErrorAction SilentlyContinue) {
     throw 'An Unreal Editor is already running. Inspect that session before starting another.'
 }
-$mapFile = Join-Path $projectRoot 'Content/Multimodal/90_Sandbox/Maps/ClientHome/LV_ClientHome_Harmony.umap'
+$mapFile = Join-Path $projectRoot 'Content/Multimodal/01_Maps/ClientHome/LV_ClientHome_Harmony.umap'
 if (!(Test-Path -LiteralPath $mapFile)) {
     throw 'Client home map is missing. Restore the saved project assets before launching.'
 }
-$map = '/Game/Multimodal/90_Sandbox/Maps/ClientHome/LV_ClientHome_Harmony'
+$map = '/Game/Multimodal/01_Maps/ClientHome/LV_ClientHome_Harmony'
 # Command-line overrides leave all shared project settings unchanged.
 $editorArgs = @(('"' + $projectFile + '"'), $map, '-ModelContextProtocolStartServer', '-EnablePlugins=PythonScriptPlugin', '-NoSplash')
 $editorProcess = Start-Process -FilePath $editor -ArgumentList $editorArgs -WorkingDirectory $projectRoot -PassThru

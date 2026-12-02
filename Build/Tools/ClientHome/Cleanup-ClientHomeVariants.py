@@ -3,10 +3,10 @@ import unreal as u,json
 from pathlib import Path
 from editor_toolset.toolsets.blueprint import BlueprintTools as B
 out=Path('D:/Multimodal/Outputs/ClientHomeCleanup')
-keep='/Game/Multimodal/90_Sandbox/Maps/ClientHome/LV_ClientHome_Harmony'
+keep='/Game/Multimodal/01_Maps/ClientHome/LV_ClientHome_Harmony'
 assert u.get_editor_subsystem(u.UnrealEditorSubsystem).get_editor_world().get_name()=='LV_ClientHome_Harmony'
 e=u.get_editor_subsystem(u.EditorAssetSubsystem)
-bp=u.load_asset('/Game/Multimodal/90_Sandbox/Experiments/ClientHome/Harmony/Framework/BP_CH_Player_Harmony')
+bp=u.load_asset('/Game/Multimodal/02_Blueprints/Characters/Player/ClientHome/BP_CH_Player_Harmony')
 g=B.get_graph(bp,'EventGraph');removed_nodes=[]
 for n in list(B.find_nodes(g)):
     old_open=any(str(p.get_pin_name())=='LevelName' and 'LV_ClientHome_' in p.get_pin_value() for p in n.list_all_pins())

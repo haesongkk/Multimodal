@@ -3,9 +3,9 @@ import unreal as u
 import math,json
 from pathlib import Path
 from editor_toolset.toolsets.blueprint import BlueprintTools as B
-base='/Game/Multimodal/90_Sandbox/Experiments/ClientHome/Harmony'
+base='/Game/Multimodal/03_Graphics/Animations/Characters/Player/ClientHome'
 src=u.load_asset('/Game/Multimodal/03_Graphics/Animations/Characters/Detective/AS_Detective_Walk_Loop')
-path=base+'/Animations/AS_CH_Harmony_Walk_Wide'
+path=base+'/AS_CH_Harmony_Walk_Wide'
 e=u.get_editor_subsystem(u.EditorAssetSubsystem)
 a=u.load_asset(path) if e.does_asset_exist(path) else e.duplicate_asset(src.get_path_name().split('.')[0],path)
 n=u.AnimationLibrary.get_num_frames(src);dt=src.get_play_length()/n
@@ -57,7 +57,7 @@ a.set_editor_property('enable_root_motion',False);a.set_editor_property('force_r
 assert e.save_loaded_asset(a)
 # Allow 10% slip to avoid an excessively hurried cadence.
 effective=native*160/.90
-bp=u.load_asset(base+'/Framework/BP_CH_Player_Harmony')
+bp=u.load_asset('/Game/Multimodal/02_Blueprints/Characters/Player/ClientHome/BP_CH_Player_Harmony')
 for node in B.find_nodes(B.get_graph(bp,'UpdateDetectiveAnimation')):
  for pin in node.list_all_pins():
   if str(pin.get_pin_name())=='NewAnimToPlay' and 'AS_CH_Harmony_Walk_' in pin.get_pin_value():

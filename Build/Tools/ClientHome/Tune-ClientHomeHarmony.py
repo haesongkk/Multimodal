@@ -2,14 +2,14 @@
 import unreal as u
 from editor_toolset.toolsets.blueprint import BlueprintTools as B
 
-BASE='/Game/Multimodal/90_Sandbox/Experiments/ClientHome/Harmony'
+BASE='/Game/Multimodal/03_Graphics/Materials/Buildings/ClientHome/Harmony'
 world=u.get_editor_subsystem(u.UnrealEditorSubsystem).get_editor_world()
 assert world.get_name()=='LV_ClientHome_Harmony'
 actors=u.get_editor_subsystem(u.EditorActorSubsystem)
 e=u.get_editor_subsystem(u.EditorAssetSubsystem)
 ml=u.MaterialEditingLibrary
-sky_path=BASE+'/Materials/M_CH_Harmony_DuskSky'
-sky=u.load_asset(sky_path) if e.does_asset_exist(sky_path) else u.AssetToolsHelpers.get_asset_tools().create_asset('M_CH_Harmony_DuskSky',BASE+'/Materials',u.Material,u.MaterialFactoryNew())
+sky_path=BASE+'/M_CH_Harmony_DuskSky'
+sky=u.load_asset(sky_path) if e.does_asset_exist(sky_path) else u.AssetToolsHelpers.get_asset_tools().create_asset('M_CH_Harmony_DuskSky',BASE,u.Material,u.MaterialFactoryNew())
 ml.delete_all_material_expressions(sky)
 sky.set_editor_property('shading_model',u.MaterialShadingModel.MSM_UNLIT)
 color=ml.create_material_expression(sky,u.MaterialExpressionConstant3Vector)
@@ -39,7 +39,7 @@ for name,x in [('Kitchen',-1300),('Dining',-650),('Study',150),('Living',1100)]:
                 'attenuation_radius':850.,'use_temperature':True,'temperature':4600.,'cast_shadows':False,
                 'indirect_lighting_intensity':.5}.items():c.set_editor_property(k,v)
 
-m=u.load_asset(BASE+'/Materials/M_CH_Harmony_Detective')
+m=u.load_asset('/Game/Multimodal/03_Graphics/Materials/Characters/Player/ClientHome/M_CH_Harmony_Detective')
 ml=u.MaterialEditingLibrary
 for n in ml.get_material_expressions(m):
     if isinstance(n,u.MaterialExpressionCustom) and str(n.get_editor_property('code')).startswith('float3 c=lerp(C,'):

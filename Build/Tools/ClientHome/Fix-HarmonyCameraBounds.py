@@ -2,7 +2,7 @@
 import unreal as u,json
 from pathlib import Path
 from editor_toolset.toolsets.blueprint import BlueprintTools as B
-bp=u.load_asset('/Game/Multimodal/90_Sandbox/Experiments/ClientHome/Harmony/Framework/BP_CH_Player_Harmony')
+bp=u.load_asset('/Game/Multimodal/02_Blueprints/Characters/Player/ClientHome/BP_CH_Player_Harmony')
 g=B.get_graph(bp,'EventGraph')
 limits={879:1030.,881:1030.,900:1030.,902:1030.,877:-1450.,882:-1450.,898:-1450.,903:-1450.}
 changed=[]

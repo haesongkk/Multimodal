@@ -2,17 +2,20 @@
 
 ## 현재 맵과 실행
 
-ClientHome의 유지 대상은 `/Game/Multimodal/90_Sandbox/Maps/ClientHome/LV_ClientHome_Harmony` 하나다.
+ClientHome의 유지 대상은 `/Game/Multimodal/01_Maps/ClientHome/LV_ClientHome_Harmony` 하나다.
 Original·Storybook·Linear·Minimal 비교 맵과 사용하지 않는 전용 에셋은 정리 대상이며, 과거 보존 요청은 이번 단일 맵 정리 요청으로 대체됐다. F1/F2 비교 맵 전환은 제거했다.
 
 실행 중인 에디터에서는 `python Build/Tools/ClientHome/Preview-ClientHomeHarmony.py`로 연다. 에디터가 꺼져 있으면 `Build/Tools/ClientHome/Launch-ClientHomeEditor.ps1`을 사용한다. 프로젝트 전체 기본 시작 맵인 Town은 변경하지 않는다.
 
 ## 현재 구성
 
-- 플레이어와 게임모드: `/Game/Multimodal/90_Sandbox/Experiments/ClientHome/Harmony/Framework`
+- 플레이어: `/Game/Multimodal/02_Blueprints/Characters/Player/ClientHome/BP_CH_Player_Harmony`
+- 게임모드: `/Game/Multimodal/02_Blueprints/Framework/ClientHome/BP_CH_GameMode_Harmony`
+- 환경 재질: `/Game/Multimodal/03_Graphics/Materials/Buildings/ClientHome/Harmony`
+- 탐정 재질: `/Game/Multimodal/03_Graphics/Materials/Characters/Player/ClientHome`
 - 조사 HUD: `/Game/Multimodal/02_Blueprints/Framework/ClientHome/BP_CH_HUD_Linear`
 - 공용 팝업: `/Game/Multimodal/04_UI/Widgets/ClientHome/WBP_CH_Popup`
-- 최종 걷기: `Harmony/Animations/AS_CH_Harmony_Walk_Wide`
+- 최종 걷기: `/Game/Multimodal/03_Graphics/Animations/Characters/Player/ClientHome/AS_CH_Harmony_Walk_Wide`
 
 이름에 Linear가 들어간 HUD와 환경 리소스 중 Harmony가 참조하는 파일은 유지한다. 다른 맵에서 사용하는 리소스와 외부 에셋 팩도 보존한다. 관련 에셋 삭제는 Unreal Asset Registry의 hard/soft 의존성 및 유지되는 전체 프로젝트 에셋의 참조를 기준으로 수행한다.
 
@@ -42,6 +45,6 @@ Original에서 이어받은 가구 배치와 민트색·붉은색 포인트에 �
 - 검증: `Verify-ClientHomeHarmony.py`, `Verify-ClientHomeClueDialogue.py`, `Verify-HarmonyCameraBounds.py`, `Verify-HarmonyLocomotion.py`, `Verify-HarmonyLoungePassage.py`
 - 정리 도구: `Cleanup-ClientHomeVariants.py`
 
-위 도구는 `Build/Tools/ClientHome`에 있다. 실행 중인 Python 브리지는 기존 연동 경로인 `Outputs/ClientHomeLinear/editor_bridge.py`, `mcp_client.py`를 계속 사용한다. 폴더 이름과 달리 현재 Harmony의 실행에 필요한 파일이다.
+위 도구와 `editor_bridge.py`, `mcp_client.py`는 `Build/Tools/ClientHome`에 있다. 생성 작업 파일 `job.py`와 실행 결과 `job_status.txt`만 기존 연동 경로 `Outputs/ClientHomeLinear`에 남긴다. 과거 제작 스크립트는 `Build/Tools/ClientHome/Archive`에 보관하며 현재 맵에 재실행하지 않는다.
 
-현재 검증 자료는 `Outputs/ClientHomeHarmony`, 삭제 목록과 참조 검사는 `Outputs/ClientHomeCleanup`에 기록한다. 이 맵은 Sandbox 작업본이며 패키징 검증이나 다른 레벨과의 전환 구현은 별도다.
+현재 검증 자료는 `Outputs/ClientHomeHarmony`, 삭제 목록과 참조 검사는 `Outputs/ClientHomeCleanup`에 기록한다. 채택된 맵과 에셋은 PROJECT_RULES.md 6절에 따라 Sandbox에서 제품 분류로 이동했다. 패키징 검증이나 다른 레벨과의 전환 구현은 별도다. 이동 목록과 참조 검증은 `Outputs/ClientHomeOrganization`에 있다. 검증 보고서에 기록된 과거 경로는 당시 상태를 나타내므로 유지한다.
