@@ -1,1 +1,0 @@
-/Game/Multimodal/01_Maps/ClientHome/LV_ClientHome_Minimal.LV_ClientHome_Minimal
