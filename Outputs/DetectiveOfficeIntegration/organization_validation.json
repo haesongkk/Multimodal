@@ -1,0 +1,22 @@
+{
+  "assets": 5,
+  "blueprints": [
+    {
+      "asset": "/Game/Multimodal/02_Blueprints/Characters/Player/DetectiveOffice/BP_DetectiveOfficePlayer",
+      "status": "<BlueprintStatus.BS_UP_TO_DATE: 3>"
+    },
+    {
+      "asset": "/Game/Multimodal/02_Blueprints/Framework/DetectiveOffice/BP_DetectiveOfficeController",
+      "status": "<BlueprintStatus.BS_UP_TO_DATE: 3>"
+    },
+    {
+      "asset": "/Game/Multimodal/02_Blueprints/Framework/DetectiveOffice/BP_DetectiveOfficeGameMode",
+      "status": "<BlueprintStatus.BS_UP_TO_DATE: 3>"
+    },
+    {
+      "asset": "/Game/Multimodal/02_Blueprints/World/DetectiveOffice/BP_DetectiveOfficeMonitorAudio",
+      "status": "<BlueprintStatus.BS_UP_TO_DATE: 3>"
+    }
+  ],
+  "violations": []
+}

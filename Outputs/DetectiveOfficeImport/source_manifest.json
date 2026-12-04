@@ -1,0 +1,1952 @@
+[
+  {
+    "path": "Content/Main_BuiltData.uasset",
+    "size": 1168,
+    "crc": 1182588537
+  },
+  {
+    "path": "Content/Team_eun_DetectiveOffice.umap",
+    "size": 878438,
+    "crc": 2408436879
+  },
+  {
+    "path": "Content/Main.umap",
+    "size": 52308,
+    "crc": 3769689141
+  },
+  {
+    "path": "Content/movie/MP_Video_Video.uasset",
+    "size": 2689,
+    "crc": 21085172
+  },
+  {
+    "path": "Content/movie/WBP_Video.uasset",
+    "size": 32218,
+    "crc": 2334200971
+  },
+  {
+    "path": "Content/movie/M_Video_UI.uasset",
+    "size": 19724,
+    "crc": 4112598382
+  },
+  {
+    "path": "Content/movie/WBP_BigData.uasset",
+    "size": 31533,
+    "crc": 747187672
+  },
+  {
+    "path": "Content/movie/M_MonitorScreen.uasset",
+    "size": 22835,
+    "crc": 392495818
+  },
+  {
+    "path": "Content/movie/MP_Video.uasset",
+    "size": 1233,
+    "crc": 1047022375
+  },
+  {
+    "path": "Content/movie/MS_Video.uasset",
+    "size": 9289,
+    "crc": 442857321
+  },
+  {
+    "path": "Content/BlankDefault/Levels/Blank_Empty.umap",
+    "size": 51661,
+    "crc": 1634874255
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_T_T_T_T_BaseNormal.uasset",
+    "size": 4591,
+    "crc": 522932963
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_wall_wood_1_Baked_001_Roughness.uasset",
+    "size": 8713827,
+    "crc": 1675713023
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_ceiling_extra_Normal.uasset",
+    "size": 80458860,
+    "crc": 1247299983
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_soil1.uasset",
+    "size": 2102363,
+    "crc": 1188475339
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_wooden_objects_Roughness.uasset",
+    "size": 7940244,
+    "crc": 4193126664
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_ceiling_plinth_Normal.uasset",
+    "size": 19475542,
+    "crc": 2919387367
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_floor_Normal.uasset",
+    "size": 8428014,
+    "crc": 3851980698
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_carpet_1_Roughness.uasset",
+    "size": 9976944,
+    "crc": 2753286780
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_cigarette_Diffuse.uasset",
+    "size": 338353,
+    "crc": 2048339791
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_window_Normal.uasset",
+    "size": 57332539,
+    "crc": 3035051995
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_wood_2_Baked_BaseColor.uasset",
+    "size": 17786691,
+    "crc": 1652109951
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_T_T_T_T_T_T_T_White.uasset",
+    "size": 5974,
+    "crc": 2342566527
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_wooden_panel_Baked_Baked_Baked_Normal.uasset",
+    "size": 57765590,
+    "crc": 646487811
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_handles_Baked_BaseColor.uasset",
+    "size": 15744331,
+    "crc": 931030354
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_T_Glass_Normal.uasset",
+    "size": 2799446,
+    "crc": 168463153
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_door_Roughness_002.uasset",
+    "size": 8412989,
+    "crc": 414805788
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_ceiling_Normal.uasset",
+    "size": 90831460,
+    "crc": 2569783128
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_cork2.uasset",
+    "size": 3722954,
+    "crc": 119227965
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_pillar_1_BaseColor.uasset",
+    "size": 18258233,
+    "crc": 3261238855
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_ceiling_Roughness.uasset",
+    "size": 10927809,
+    "crc": 4017760494
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_wood_1_Baked_BaseColor.uasset",
+    "size": 17218055,
+    "crc": 216021483
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_other_objects_Baked_001_Roughness.uasset",
+    "size": 7608091,
+    "crc": 391238976
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_metal_objects_Normal.uasset",
+    "size": 54832999,
+    "crc": 642866538
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_panels_BaseColor.uasset",
+    "size": 1501890,
+    "crc": 195466300
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_sofa_Baked_Normal.uasset",
+    "size": 81724123,
+    "crc": 82746945
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_books_Normal.uasset",
+    "size": 69847940,
+    "crc": 3163151872
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_wooden_cabinet_2_001_Baked_Normal.uasset",
+    "size": 56017539,
+    "crc": 1736901589
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_wooden_cabinet_1_Baked_001_Roughness.uasset",
+    "size": 6984820,
+    "crc": 3384863780
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_leaves2.uasset",
+    "size": 17910771,
+    "crc": 4226994414
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_office_desk_1_Baked_BaseColor.uasset",
+    "size": 15207151,
+    "crc": 1275870661
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_door_Diffuse_002.uasset",
+    "size": 18975635,
+    "crc": 3335046577
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_wooden_panel_Baked_Baked_Baked_Roughness.uasset",
+    "size": 7933698,
+    "crc": 1358702335
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_armchair_Baked_BaseColor.uasset",
+    "size": 16901933,
+    "crc": 2435920642
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_images_Diffuse.uasset",
+    "size": 30180503,
+    "crc": 591001718
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_metal_objects_Roughness.uasset",
+    "size": 7565977,
+    "crc": 1022173757
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_sofa_Baked_Roughness.uasset",
+    "size": 8756494,
+    "crc": 254303314
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_books_Roughness.uasset",
+    "size": 9677108,
+    "crc": 3136204686
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_window_Roughness.uasset",
+    "size": 6776234,
+    "crc": 2517183209
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_wallpaper_BaseColor.uasset",
+    "size": 25741406,
+    "crc": 1734724249
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_carpet_2_BaseColor.uasset",
+    "size": 29225468,
+    "crc": 4206794244
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_stair_module_1_Baked_003_Normal.uasset",
+    "size": 64360990,
+    "crc": 842376688
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_handles_Baked_Normal.uasset",
+    "size": 51776022,
+    "crc": 1731461466
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_office_chair_1_Baked_Normal.uasset",
+    "size": 75294737,
+    "crc": 2185471094
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_cardboard_objects_Baked_002_BaseColor.uasset",
+    "size": 20817395,
+    "crc": 4040334350
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_ceiling_plinth_BaseColor.uasset",
+    "size": 7422259,
+    "crc": 1270389033
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_wooden_cabinet_2_001_Baked_BaseColor.uasset",
+    "size": 19601930,
+    "crc": 3647969135
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_wall_wood_1_Baked_001_Normal.uasset",
+    "size": 69536642,
+    "crc": 4207938781
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_ceiling_extra_Roughness.uasset",
+    "size": 7926995,
+    "crc": 430787169
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_wood_2_Baked_Normal.uasset",
+    "size": 79299290,
+    "crc": 3811064006
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_floor_Roughness.uasset",
+    "size": 2905928,
+    "crc": 1651877344
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_handles_Baked_Metallic.uasset",
+    "size": 4452413,
+    "crc": 3574939253
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_wood_1_Baked_Normal.uasset",
+    "size": 68634439,
+    "crc": 260297410
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_panels_Normal.uasset",
+    "size": 3221744,
+    "crc": 3889968628
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_stair_module_1_Baked_003_BaseColor.uasset",
+    "size": 24031169,
+    "crc": 971998049
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_stairs_Baked_BaseColor.uasset",
+    "size": 23733542,
+    "crc": 2812981902
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_office_chair_1_Baked_Roughness.uasset",
+    "size": 7337180,
+    "crc": 4134623312
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_T_Sand_floor_1_Diffuse.uasset",
+    "size": 12460494,
+    "crc": 974682946
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_carpet_1_BaseColor.uasset",
+    "size": 32608677,
+    "crc": 1772013490
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_handles_Baked_Roughness.uasset",
+    "size": 10563310,
+    "crc": 2520051116
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_wood_2_Baked_Roughness.uasset",
+    "size": 7022238,
+    "crc": 2313803913
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_T_T_T_T_T_T_T_Black.uasset",
+    "size": 4530,
+    "crc": 4157957686
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_stairs_Baked_Normal.uasset",
+    "size": 61167312,
+    "crc": 4231418711
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_wall_wood_1_Baked_001_BaseColor.uasset",
+    "size": 25754189,
+    "crc": 2785195923
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_carpet_2_Normal.uasset",
+    "size": 104921090,
+    "crc": 2608301140
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_office_desk_1_Baked_Normal.uasset",
+    "size": 62221361,
+    "crc": 3549838656
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_wooden_objects_BaseColor.uasset",
+    "size": 22276228,
+    "crc": 694555362
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_wooden_cabinet_1_Baked_001_Normal.uasset",
+    "size": 66980357,
+    "crc": 375688840
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_carpet_1_Normal.uasset",
+    "size": 99159296,
+    "crc": 2467595557
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_panels_Roughness.uasset",
+    "size": 545269,
+    "crc": 1529320478
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_armchair_Baked_Normal.uasset",
+    "size": 77145059,
+    "crc": 1688030171
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_office_chair_1_Baked_Metallic.uasset",
+    "size": 1193415,
+    "crc": 2546478323
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_metal_objects_Metallic.uasset",
+    "size": 43561,
+    "crc": 3088293746
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_door_Normal_002.uasset",
+    "size": 14099392,
+    "crc": 1742299797
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_other_objects_Baked_001_BaseColor.uasset",
+    "size": 17337127,
+    "crc": 347996864
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_wood_1_Baked_Roughness.uasset",
+    "size": 7183246,
+    "crc": 2558070822
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_ceiling_BaseColor.uasset",
+    "size": 35663785,
+    "crc": 2983075246
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_pillar_1_Roughness.uasset",
+    "size": 7675944,
+    "crc": 3043701772
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_wallpaper_Normal.uasset",
+    "size": 83241782,
+    "crc": 3016846253
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_carpet_2_Roughness.uasset",
+    "size": 7456319,
+    "crc": 1772564500
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_wallpaper_Roughness.uasset",
+    "size": 10411489,
+    "crc": 702961168
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_other_objects_Baked_001_Metallic.uasset",
+    "size": 124283,
+    "crc": 1420248021
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_wooden_panel_Baked_Baked_Baked_BaseColor.uasset",
+    "size": 21507752,
+    "crc": 2703153331
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_armchair_Baked_Roughness.uasset",
+    "size": 8152520,
+    "crc": 1362944716
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_office_desk_1_Baked_Roughness.uasset",
+    "size": 7960622,
+    "crc": 2317850868
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_wooden_cabinet_1_Baked_001_BaseColor.uasset",
+    "size": 18260186,
+    "crc": 88727764
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_window_BaseColor.uasset",
+    "size": 13462764,
+    "crc": 1528332022
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_books_BaseColor.uasset",
+    "size": 19560901,
+    "crc": 4264315270
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_sofa_Baked_BaseColor.uasset",
+    "size": 13851149,
+    "crc": 4175264360
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_metal_objects_BaseColor.uasset",
+    "size": 17241789,
+    "crc": 760175934
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_stairs_Baked_Roughness.uasset",
+    "size": 9811507,
+    "crc": 4174291559
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_stair_module_1_Baked_003_Roughness.uasset",
+    "size": 8988696,
+    "crc": 3453182650
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_floor_BaseColor.uasset",
+    "size": 8968216,
+    "crc": 2218334343
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_cardboard_objects_Baked_002_Normal.uasset",
+    "size": 42545666,
+    "crc": 3597540521
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_wooden_objects_Metallic.uasset",
+    "size": 166467,
+    "crc": 3511757608
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_mask_001.uasset",
+    "size": 76063,
+    "crc": 2235842258
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_office_chair_1_Baked_BaseColor.uasset",
+    "size": 15312470,
+    "crc": 1666245547
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_wooden_objects_Normal.uasset",
+    "size": 70840096,
+    "crc": 3241393774
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_wooden_cabinet_2_001_Baked_Roughness.uasset",
+    "size": 6982485,
+    "crc": 4241824225
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_ceiling_plinth_Roughness.uasset",
+    "size": 2424896,
+    "crc": 3781599350
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_pillar_1_Normal.uasset",
+    "size": 46025902,
+    "crc": 552169863
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_cardboard_objects_Baked_002_Roughness.uasset",
+    "size": 10845038,
+    "crc": 1745921771
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_ceiling_extra_BaseColor.uasset",
+    "size": 26674309,
+    "crc": 3830176663
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_T_T_T_T_T_T_T_BaseNormal.uasset",
+    "size": 4621,
+    "crc": 3947852468
+  },
+  {
+    "path": "Content/DetectiveOffice/Textures/T_other_objects_Baked_001_Normal.uasset",
+    "size": 60515884,
+    "crc": 1023085121
+  },
+  {
+    "path": "Content/DetectiveOffice/Blueprints/BP_shelf_3.uasset",
+    "size": 39447,
+    "crc": 2260691333
+  },
+  {
+    "path": "Content/DetectiveOffice/Blueprints/BP_table_stack_4.uasset",
+    "size": 39712,
+    "crc": 2464050959
+  },
+  {
+    "path": "Content/DetectiveOffice/Blueprints/BP_paper_stack_1.uasset",
+    "size": 39664,
+    "crc": 2476834330
+  },
+  {
+    "path": "Content/DetectiveOffice/Blueprints/BP_paper_stack_3.uasset",
+    "size": 39934,
+    "crc": 146658687
+  },
+  {
+    "path": "Content/DetectiveOffice/Blueprints/BP_shelf_1.uasset",
+    "size": 35530,
+    "crc": 3579038453
+  },
+  {
+    "path": "Content/DetectiveOffice/Blueprints/BP_Lamp_table.uasset",
+    "size": 36199,
+    "crc": 2932338325
+  },
+  {
+    "path": "Content/DetectiveOffice/Blueprints/BP_box_stack_3.uasset",
+    "size": 34628,
+    "crc": 4142335341
+  },
+  {
+    "path": "Content/DetectiveOffice/Blueprints/BP_shelf_5.uasset",
+    "size": 37079,
+    "crc": 2711806013
+  },
+  {
+    "path": "Content/DetectiveOffice/Blueprints/BP_cabinet_stack_2.uasset",
+    "size": 48343,
+    "crc": 1546653710
+  },
+  {
+    "path": "Content/DetectiveOffice/Blueprints/BP_box_stack_1.uasset",
+    "size": 34735,
+    "crc": 391972460
+  },
+  {
+    "path": "Content/DetectiveOffice/Blueprints/BP_ceiling_lamp.uasset",
+    "size": 40501,
+    "crc": 1387910415
+  },
+  {
+    "path": "Content/DetectiveOffice/Blueprints/BP_shelf_7.uasset",
+    "size": 35354,
+    "crc": 1630677211
+  },
+  {
+    "path": "Content/DetectiveOffice/Blueprints/BP_table_stack_5.uasset",
+    "size": 40158,
+    "crc": 767692859
+  },
+  {
+    "path": "Content/DetectiveOffice/Blueprints/BP_box_stack_55.uasset",
+    "size": 39983,
+    "crc": 1313189951
+  },
+  {
+    "path": "Content/DetectiveOffice/Blueprints/BP_shelf_6_1.uasset",
+    "size": 35424,
+    "crc": 811209655
+  },
+  {
+    "path": "Content/DetectiveOffice/Blueprints/BP_box_stack_4.uasset",
+    "size": 40148,
+    "crc": 2639458068
+  },
+  {
+    "path": "Content/DetectiveOffice/Blueprints/BP_box_stack_6.uasset",
+    "size": 38836,
+    "crc": 3415017650
+  },
+  {
+    "path": "Content/DetectiveOffice/Blueprints/BP_floor_lamp.uasset",
+    "size": 33665,
+    "crc": 3062819542
+  },
+  {
+    "path": "Content/DetectiveOffice/Blueprints/BP_paper_stack_2.uasset",
+    "size": 40840,
+    "crc": 2135309023
+  },
+  {
+    "path": "Content/DetectiveOffice/Blueprints/BP_shelf_4.uasset",
+    "size": 36210,
+    "crc": 2253216133
+  },
+  {
+    "path": "Content/DetectiveOffice/Blueprints/BP_box_stack_2.uasset",
+    "size": 34346,
+    "crc": 3663430642
+  },
+  {
+    "path": "Content/DetectiveOffice/Blueprints/BP_cabinet_stack_1.uasset",
+    "size": 68936,
+    "crc": 1366798124
+  },
+  {
+    "path": "Content/DetectiveOffice/Blueprints/BP_table_lamp.uasset",
+    "size": 37126,
+    "crc": 1642272861
+  },
+  {
+    "path": "Content/DetectiveOffice/Blueprints/BP_folder_stack_1.uasset",
+    "size": 37157,
+    "crc": 2913162474
+  },
+  {
+    "path": "Content/DetectiveOffice/Blueprints/BP_table_stack_1.uasset",
+    "size": 38785,
+    "crc": 2076012673
+  },
+  {
+    "path": "Content/DetectiveOffice/Blueprints/BP_paper_stack_4.uasset",
+    "size": 42507,
+    "crc": 2943939223
+  },
+  {
+    "path": "Content/DetectiveOffice/Blueprints/BP_wall_lamp.uasset",
+    "size": 36300,
+    "crc": 3360094275
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_other_objects.uasset",
+    "size": 61842,
+    "crc": 495241234
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_pillar_1.uasset",
+    "size": 58857,
+    "crc": 615677463
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_glass.uasset",
+    "size": 59426,
+    "crc": 3842477416
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_wallpaper.uasset",
+    "size": 57848,
+    "crc": 1661586601
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_wooden_wall.uasset",
+    "size": 59320,
+    "crc": 1089204251
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_leaves.uasset",
+    "size": 65018,
+    "crc": 847012347
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_glass_dirt.uasset",
+    "size": 60150,
+    "crc": 1755453074
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_frames.uasset",
+    "size": 59888,
+    "crc": 3321346764
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_stairs_Baked_001.uasset",
+    "size": 59216,
+    "crc": 4272761075
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_wooden_cabinet_2_001_Baked.uasset",
+    "size": 59956,
+    "crc": 2042380020
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_wooden_objects.uasset",
+    "size": 61569,
+    "crc": 3505326789
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_cable.uasset",
+    "size": 55087,
+    "crc": 1789472143
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_office_chair_1.uasset",
+    "size": 60990,
+    "crc": 519895441
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_cork.uasset",
+    "size": 62149,
+    "crc": 2045848913
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_cardboard_objects.uasset",
+    "size": 59392,
+    "crc": 2247707473
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_ceiling_extra.uasset",
+    "size": 56952,
+    "crc": 3682884436
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_wooden_cabinet_1_Baked_001.uasset",
+    "size": 60349,
+    "crc": 2013026886
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_carpet_1.uasset",
+    "size": 65565,
+    "crc": 4128624582
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_wood_1.uasset",
+    "size": 59666,
+    "crc": 2799080075
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_handles.uasset",
+    "size": 61388,
+    "crc": 3422894188
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_stem.uasset",
+    "size": 55741,
+    "crc": 1302257164
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_stair_module_1_Baked_003.uasset",
+    "size": 59245,
+    "crc": 2545606055
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_office_desk_1.uasset",
+    "size": 59412,
+    "crc": 3676249784
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_metal_objects.uasset",
+    "size": 58815,
+    "crc": 292387336
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_ceiling.uasset",
+    "size": 59209,
+    "crc": 1798873601
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_armchair.uasset",
+    "size": 57219,
+    "crc": 3653003082
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_window_Baked_001.uasset",
+    "size": 60671,
+    "crc": 2946052403
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_cigarette_.uasset",
+    "size": 56406,
+    "crc": 2763979272
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_wooden_objects_translucent.uasset",
+    "size": 64005,
+    "crc": 606623379
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_ceiling_plinth.uasset",
+    "size": 60459,
+    "crc": 1052378761
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_door_Baked_002.uasset",
+    "size": 60160,
+    "crc": 3385798554
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_GlassDoor.uasset",
+    "size": 68693,
+    "crc": 824554325
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_carpet_2.uasset",
+    "size": 64451,
+    "crc": 2137299218
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_wood_2.uasset",
+    "size": 60727,
+    "crc": 441174553
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_images.uasset",
+    "size": 61215,
+    "crc": 4273762046
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_sofa.uasset",
+    "size": 59297,
+    "crc": 3998403947
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_wooden_panel.uasset",
+    "size": 59216,
+    "crc": 2302151198
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_other_objects_Baked_002.uasset",
+    "size": 55270,
+    "crc": 2289740284
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_books.uasset",
+    "size": 61267,
+    "crc": 2551479914
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_MI_emission.uasset",
+    "size": 9378,
+    "crc": 1426031083
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_floor.uasset",
+    "size": 60456,
+    "crc": 3890890137
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_MI_Unlit.uasset",
+    "size": 8464,
+    "crc": 2960679721
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_soil.uasset",
+    "size": 64919,
+    "crc": 2341194783
+  },
+  {
+    "path": "Content/DetectiveOffice/MaterialInstances/MI_pictures.uasset",
+    "size": 62490,
+    "crc": 1699674105
+  },
+  {
+    "path": "Content/DetectiveOffice/task/BIGDATA.uasset",
+    "size": 137019,
+    "crc": 2185620086
+  },
+  {
+    "path": "Content/DetectiveOffice/task/BIGDATA_Mat.uasset",
+    "size": 15248,
+    "crc": 3197766399
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_paper_019.uasset",
+    "size": 64171,
+    "crc": 742732998
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_book_054.uasset",
+    "size": 110663,
+    "crc": 337842118
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_frame_18_002.uasset",
+    "size": 79742,
+    "crc": 2621245507
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_wooden_wall_corner_1.uasset",
+    "size": 81189,
+    "crc": 1587961930
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_bulb_001.uasset",
+    "size": 101646,
+    "crc": 3472355509
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_book_046.uasset",
+    "size": 88441,
+    "crc": 2860355519
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_paper_068.uasset",
+    "size": 72250,
+    "crc": 3352838989
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_ceiling3.uasset",
+    "size": 65526,
+    "crc": 376838897
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_cup.uasset",
+    "size": 124784,
+    "crc": 2069478632
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_folder_007.uasset",
+    "size": 253251,
+    "crc": 2755120463
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_book_013.uasset",
+    "size": 64058,
+    "crc": 1488187763
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_frame_4_002.uasset",
+    "size": 80754,
+    "crc": 2950621113
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_door_handle.uasset",
+    "size": 152404,
+    "crc": 2215949477
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_wooden_cabinet_2_001_Baked_039.uasset",
+    "size": 184079,
+    "crc": 4156411702
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_frame_15_002.uasset",
+    "size": 79647,
+    "crc": 183749537
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_box_1_001.uasset",
+    "size": 88142,
+    "crc": 1347782082
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_frame_9_002.uasset",
+    "size": 77460,
+    "crc": 4224521724
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_wooden_cabinet_2_001_Baked_003.uasset",
+    "size": 177159,
+    "crc": 2821316826
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_ceiling_plinth_module_003.uasset",
+    "size": 147860,
+    "crc": 373549122
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_casset.uasset",
+    "size": 292233,
+    "crc": 973918522
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_wall_wood_1_011.uasset",
+    "size": 66457,
+    "crc": 1147264561
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_frame_11_003.uasset",
+    "size": 82983,
+    "crc": 1324582185
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_frame_27_002.uasset",
+    "size": 79788,
+    "crc": 2505333224
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_frame_10_002.uasset",
+    "size": 80201,
+    "crc": 3711357785
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_wooden_cabinet_2_001_Baked_029.uasset",
+    "size": 289287,
+    "crc": 448756680
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_armchair1.uasset",
+    "size": 395631,
+    "crc": 2635770088
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_frame_8_003.uasset",
+    "size": 81086,
+    "crc": 4233342888
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_pillar_1_001_Baked_001.uasset",
+    "size": 210109,
+    "crc": 3949345270
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_wooden_panel_corner_1.uasset",
+    "size": 129937,
+    "crc": 2798225738
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_wooden_cabinet_2_001_Baked_013.uasset",
+    "size": 297062,
+    "crc": 3606999115
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_wooden_cabinet_2_001_Baked_001.uasset",
+    "size": 818102,
+    "crc": 2607894740
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_book_044.uasset",
+    "size": 215139,
+    "crc": 264031869
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_paper_017.uasset",
+    "size": 64259,
+    "crc": 4055660474
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_book_056.uasset",
+    "size": 95093,
+    "crc": 3422654633
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_coffee_table.uasset",
+    "size": 799600,
+    "crc": 3239636114
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_cable1.uasset",
+    "size": 73582,
+    "crc": 2645938506
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_wooden_panel1.uasset",
+    "size": 707429,
+    "crc": 1311278272
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_lamp_001.uasset",
+    "size": 270033,
+    "crc": 4158284493
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_lamp_1.uasset",
+    "size": 1174311,
+    "crc": 393123294
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_evidance_board.uasset",
+    "size": 2052608,
+    "crc": 3064810197
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_frame_36_010.uasset",
+    "size": 77306,
+    "crc": 2888522918
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_frame_19_003.uasset",
+    "size": 81278,
+    "crc": 3643189708
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_ceiling_plinth1.uasset",
+    "size": 142654,
+    "crc": 907165167
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_metal_objects_Baked_002.uasset",
+    "size": 64003,
+    "crc": 518353222
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_folder_005.uasset",
+    "size": 103804,
+    "crc": 3012516366
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_ceiling1.uasset",
+    "size": 64656,
+    "crc": 794114110
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_ceiling_plinth_module_005.uasset",
+    "size": 149535,
+    "crc": 1495712337
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_book_1.uasset",
+    "size": 110637,
+    "crc": 1893818977
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_wall_wood_1_009.uasset",
+    "size": 65105,
+    "crc": 1551985884
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_hat.uasset",
+    "size": 471505,
+    "crc": 4259211701
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_wooden_cabinet_2_001_Baked_017.uasset",
+    "size": 158487,
+    "crc": 1946659795
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_frame_6_002.uasset",
+    "size": 78458,
+    "crc": 141934761
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_wooden_cabinet_2_001_Baked_021.uasset",
+    "size": 285649,
+    "crc": 2416897027
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_frame_2_003.uasset",
+    "size": 79900,
+    "crc": 2650284203
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_flowerpot_001.uasset",
+    "size": 313784,
+    "crc": 2332991407
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_frame_33.uasset",
+    "size": 79098,
+    "crc": 4201629004
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_frame_22_004.uasset",
+    "size": 79594,
+    "crc": 1357977191
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_book_015.uasset",
+    "size": 215139,
+    "crc": 2876105661
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_paper_046.uasset",
+    "size": 64663,
+    "crc": 671265395
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_ceiling5.uasset",
+    "size": 74083,
+    "crc": 992805351
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_wooden_panel_module_1.uasset",
+    "size": 136220,
+    "crc": 2401667319
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_ceiling9.uasset",
+    "size": 65076,
+    "crc": 2071923101
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_paper_054.uasset",
+    "size": 126272,
+    "crc": 31509884
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_frame_36_014.uasset",
+    "size": 76295,
+    "crc": 3439287524
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_frame_13_003.uasset",
+    "size": 80666,
+    "crc": 3241858232
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_stairs_Baked_002.uasset",
+    "size": 71468,
+    "crc": 945397540
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_frame_1.uasset",
+    "size": 88307,
+    "crc": 3571994156
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_book_052.uasset",
+    "size": 190446,
+    "crc": 1842738420
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_paper_062.uasset",
+    "size": 64289,
+    "crc": 3690897360
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_pen_007.uasset",
+    "size": 102521,
+    "crc": 2604424325
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_wooden_panel_Baked_Baked_Baked_011.uasset",
+    "size": 130709,
+    "crc": 2813219221
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_ceiling11.uasset",
+    "size": 68162,
+    "crc": 3347274606
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_notebook_1.uasset",
+    "size": 388883,
+    "crc": 2382245789
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_frame_20_002.uasset",
+    "size": 78428,
+    "crc": 293292050
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_frame_17_002.uasset",
+    "size": 79769,
+    "crc": 3078609219
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_book_040.uasset",
+    "size": 153088,
+    "crc": 1939161459
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_paper_070.uasset",
+    "size": 71492,
+    "crc": 4222460544
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_Blinds.uasset",
+    "size": 897016,
+    "crc": 2620117461
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_window_001.uasset",
+    "size": 449059,
+    "crc": 3503798562
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_wooden_panel_module_3.uasset",
+    "size": 136153,
+    "crc": 2896409468
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_frame_16_003.uasset",
+    "size": 79817,
+    "crc": 1252833962
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_paper_044.uasset",
+    "size": 64759,
+    "crc": 1113897788
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_ceiling7.uasset",
+    "size": 92244,
+    "crc": 2990151707
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_paper_027.uasset",
+    "size": 64261,
+    "crc": 2679325253
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_frame_25_002.uasset",
+    "size": 79915,
+    "crc": 4233873151
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_evidance_set_2.uasset",
+    "size": 76128,
+    "crc": 175910621
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_sofa1.uasset",
+    "size": 1269130,
+    "crc": 3089898143
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_pen_009.uasset",
+    "size": 85858,
+    "crc": 2374359399
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_ceiling13.uasset",
+    "size": 63798,
+    "crc": 166234295
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_book_033.uasset",
+    "size": 215139,
+    "crc": 1659764126
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_frame_3.uasset",
+    "size": 78485,
+    "crc": 85894268
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_book_3.uasset",
+    "size": 95067,
+    "crc": 1856688608
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_frame_19.uasset",
+    "size": 82352,
+    "crc": 1117333883
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_wooden_panel_corner.uasset",
+    "size": 127722,
+    "crc": 736272785
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_frame_28_002.uasset",
+    "size": 78919,
+    "crc": 1866187610
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_ceiling_plinth_module_002.uasset",
+    "size": 149535,
+    "crc": 38884878
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_frame_26_002.uasset",
+    "size": 80139,
+    "crc": 1164892825
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_wall_wood_1_010.uasset",
+    "size": 66076,
+    "crc": 460821886
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_ceiling_plinth_corner.uasset",
+    "size": 138694,
+    "crc": 332908544
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_wallpaper_1.uasset",
+    "size": 67033,
+    "crc": 2656484789
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_wooden_wall_module.uasset",
+    "size": 75948,
+    "crc": 2970581564
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_metal_objects_Baked_001.uasset",
+    "size": 86087,
+    "crc": 464926572
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_paper_022.uasset",
+    "size": 64596,
+    "crc": 37996734
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_book_012.uasset",
+    "size": 323904,
+    "crc": 3460879306
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_ceiling2.uasset",
+    "size": 64209,
+    "crc": 1742147054
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_folder_006.uasset",
+    "size": 113130,
+    "crc": 1680829517
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_lamp_2.uasset",
+    "size": 522857,
+    "crc": 549525665
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_stairs_Baked_005.uasset",
+    "size": 65496,
+    "crc": 612875889
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_frame_24_004.uasset",
+    "size": 79307,
+    "crc": 1616235225
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_book_055.uasset",
+    "size": 88441,
+    "crc": 171549020
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_book_036.uasset",
+    "size": 190446,
+    "crc": 587982971
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_radio.uasset",
+    "size": 228244,
+    "crc": 2951022864
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_wood_2_Baked.uasset",
+    "size": 659586,
+    "crc": 1005627073
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_paper_069.uasset",
+    "size": 72431,
+    "crc": 1443697489
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_carpet_21.uasset",
+    "size": 75311,
+    "crc": 3981217684
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_paper_014.uasset",
+    "size": 64169,
+    "crc": 3806904013
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_wooden_wall1.uasset",
+    "size": 82112,
+    "crc": 3412289881
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_frame_36_003.uasset",
+    "size": 77547,
+    "crc": 3297042520
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_folder_004.uasset",
+    "size": 288353,
+    "crc": 2368230921
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_ceiling0.uasset",
+    "size": 101637,
+    "crc": 1074293415
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_paper_020.uasset",
+    "size": 64261,
+    "crc": 3794133935
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_wooden_cabinet_1_Baked_004.uasset",
+    "size": 4065075,
+    "crc": 279769597
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_lighter_001.uasset",
+    "size": 241655,
+    "crc": 1947345602
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_wall_lamp_001.uasset",
+    "size": 696457,
+    "crc": 351694017
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_Rectangle_521B04B9.uasset",
+    "size": 14736,
+    "crc": 1124684265
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_ceiling14.uasset",
+    "size": 63956,
+    "crc": 2638016165
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_floor_2.uasset",
+    "size": 64243,
+    "crc": 2090854308
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_frame_5_002.uasset",
+    "size": 80389,
+    "crc": 2570144895
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_book_045.uasset",
+    "size": 95093,
+    "crc": 3626181892
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_cable0.uasset",
+    "size": 72818,
+    "crc": 3358057888
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_wall_wood_1_012.uasset",
+    "size": 355376,
+    "crc": 1266847166
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_frame_14_002.uasset",
+    "size": 79837,
+    "crc": 702834829
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_frame_23_002.uasset",
+    "size": 79266,
+    "crc": 2612653549
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_office_desk_11.uasset",
+    "size": 2713128,
+    "crc": 2474530596
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_stair_module_1_Baked_002.uasset",
+    "size": 262432,
+    "crc": 3042613261
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_wooden_cabinet_2_001_Baked_055.uasset",
+    "size": 283282,
+    "crc": 368342364
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_frame_36.uasset",
+    "size": 76380,
+    "crc": 1596872115
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_bottle.uasset",
+    "size": 145458,
+    "crc": 3577512066
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_pen_006.uasset",
+    "size": 110598,
+    "crc": 3592399509
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_ashtrey.uasset",
+    "size": 161673,
+    "crc": 4104224080
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_table_lamp.uasset",
+    "size": 339767,
+    "crc": 3222487591
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_book_053.uasset",
+    "size": 323904,
+    "crc": 3920351453
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_Shelf_2.uasset",
+    "size": 208318,
+    "crc": 317474201
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_evidance_set_1.uasset",
+    "size": 76238,
+    "crc": 690026568
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_ceiling10.uasset",
+    "size": 92249,
+    "crc": 80567641
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_ceiling4.uasset",
+    "size": 63962,
+    "crc": 817990611
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_frame_36_007.uasset",
+    "size": 75858,
+    "crc": 3618543755
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_paper_024.uasset",
+    "size": 64169,
+    "crc": 1031917067
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_carpet_11.uasset",
+    "size": 678750,
+    "crc": 2480805021
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_wooden_cabinet_1_Baked.uasset",
+    "size": 668677,
+    "crc": 1506704134
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_window_002.uasset",
+    "size": 898541,
+    "crc": 2050655206
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_stairs_Baked_003.uasset",
+    "size": 67702,
+    "crc": 1231373261
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_paper_055.uasset",
+    "size": 83180,
+    "crc": 4233074821
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_ceiling8.uasset",
+    "size": 64265,
+    "crc": 2049784783
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_safe.uasset",
+    "size": 369203,
+    "crc": 2965321821
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_cardboard_objects_Baked_002.uasset",
+    "size": 142942,
+    "crc": 1775869117
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_Plane.uasset",
+    "size": 63909,
+    "crc": 779554505
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_wallpaper1.uasset",
+    "size": 64379,
+    "crc": 1544715107
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_frame_32.uasset",
+    "size": 77207,
+    "crc": 2039653675
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_floor1.uasset",
+    "size": 64986,
+    "crc": 3351024787
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_frame_29_002.uasset",
+    "size": 78469,
+    "crc": 2633883443
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_ceiling_plinth_module_004.uasset",
+    "size": 149368,
+    "crc": 363656971
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_cigarette_pack.uasset",
+    "size": 138973,
+    "crc": 3589245173
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_wooden_cabinet_2_001_Baked_016.uasset",
+    "size": 266125,
+    "crc": 1112909259
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_ceiling_plinth_corner_straight.uasset",
+    "size": 134695,
+    "crc": 3735990490
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_cigarette.uasset",
+    "size": 101048,
+    "crc": 790205490
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_frame_16.uasset",
+    "size": 78110,
+    "crc": 391257772
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_wall_wood_1_008.uasset",
+    "size": 65085,
+    "crc": 3714574235
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_clock.uasset",
+    "size": 249856,
+    "crc": 974550900
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_door_Baked_0021.uasset",
+    "size": 349069,
+    "crc": 2546843434
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_frame_7_002.uasset",
+    "size": 79963,
+    "crc": 2380120173
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_wooden_cabinet_2_001_Baked_022.uasset",
+    "size": 280998,
+    "crc": 646649220
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_door_lock.uasset",
+    "size": 120957,
+    "crc": 36396821
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_wall_wood_1_014.uasset",
+    "size": 67413,
+    "crc": 2533793265
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_recorder.uasset",
+    "size": 617012,
+    "crc": 2288974077
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_wooden_cabinet_2_001_Baked_018.uasset",
+    "size": 78804,
+    "crc": 1007029780
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_pen_008.uasset",
+    "size": 107988,
+    "crc": 4265412616
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_ceiling12.uasset",
+    "size": 64020,
+    "crc": 4075523908
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_coat_rack.uasset",
+    "size": 352171,
+    "crc": 1223191971
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_wooden_wall_corner.uasset",
+    "size": 80785,
+    "crc": 2868460236
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_book_020.uasset",
+    "size": 64058,
+    "crc": 1650589761
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_book_051.uasset",
+    "size": 153088,
+    "crc": 3121881512
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_office_chair_11.uasset",
+    "size": 1424962,
+    "crc": 1087778202
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_paper_061.uasset",
+    "size": 64236,
+    "crc": 423912386
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_frame_21_002.uasset",
+    "size": 79725,
+    "crc": 1901109383
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_wooden_panel_module_2.uasset",
+    "size": 136227,
+    "crc": 3169434955
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_paper_049.uasset",
+    "size": 65015,
+    "crc": 89283962
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_box_2_001.uasset",
+    "size": 97554,
+    "crc": 4060864151
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_book_2_001.uasset",
+    "size": 88463,
+    "crc": 3559047504
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_ceiling_plinth_module.uasset",
+    "size": 149324,
+    "crc": 2667062686
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_ceiling6.uasset",
+    "size": 64211,
+    "crc": 764086421
+  },
+  {
+    "path": "Content/DetectiveOffice/StaticMeshes/SM_paper_045.uasset",
+    "size": 83925,
+    "crc": 3905968142
+  },
+  {
+    "path": "Content/DetectiveOffice/Levels/SL_DetectiveOffice_lighting.umap",
+    "size": 40584,
+    "crc": 2776256477
+  },
+  {
+    "path": "Content/DetectiveOffice/Material/M_Basic_Glass.uasset",
+    "size": 123753,
+    "crc": 3189067971
+  },
+  {
+    "path": "Content/DetectiveOffice/Material/M_Basic1.uasset",
+    "size": 121170,
+    "crc": 3097970343
+  },
+  {
+    "path": "Content/BlankDefault/Levels/Thumbnails/Thumbnail_Empty.uasset",
+    "size": 21656,
+    "crc": 2119307776
+  },
+  {
+    "path": "Content/DetectiveOffice/computer/desktop_computer/Textures/desktop_computer_texture_0.uasset",
+    "size": 654390,
+    "crc": 2742463480
+  },
+  {
+    "path": "Content/DetectiveOffice/computer/desktop_computer/Textures/desktop_computer_texture_2.uasset",
+    "size": 169730,
+    "crc": 899068308
+  },
+  {
+    "path": "Content/DetectiveOffice/computer/desktop_computer/Textures/desktop_computer_texture_1.uasset",
+    "size": 756205,
+    "crc": 582217625
+  },
+  {
+    "path": "Content/DetectiveOffice/computer/desktop_computer/Textures/desktop_computer_texture_3.uasset",
+    "size": 1302256,
+    "crc": 2985128889
+  },
+  {
+    "path": "Content/DetectiveOffice/computer/desktop_computer/Materials/01___Default.uasset",
+    "size": 83151,
+    "crc": 363022610
+  },
+  {
+    "path": "Content/DetectiveOffice/computer/desktop_computer/StaticMeshes/desktop_computer.uasset",
+    "size": 123685,
+    "crc": 2604779914
+  }
+]

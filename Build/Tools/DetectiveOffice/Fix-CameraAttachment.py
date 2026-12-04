@@ -1,0 +1,11 @@
+from editor_toolset.toolsets.blueprint import BlueprintTools as B
+bp=u.load_asset('/Game/Multimodal/02_Blueprints/Characters/Player/DetectiveOffice/BP_DetectiveOfficePlayer')
+s=u.get_engine_subsystem(u.SubobjectDataSubsystem)
+hs=s.k2_gather_subobject_data_for_blueprint(bp)
+def obj(h):return u.SubobjectDataBlueprintFunctionLibrary.get_object(u.SubobjectDataBlueprintFunctionLibrary.get_data(h))
+a=next(h for h in hs if isinstance(obj(h),u.SpringArmComponent))
+c=next(h for h in hs if isinstance(obj(h),u.CameraComponent))
+r=s.attach_subobject(a,c)
+B.compile_blueprint(bp)
+u.get_editor_subsystem(u.EditorAssetSubsystem).save_loaded_asset(bp,False)
+(out/'camera_attach.txt').write_text(str(r))

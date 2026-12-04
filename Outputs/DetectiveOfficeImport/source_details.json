@@ -1,0 +1,17 @@
+{
+  "video_path": "./movie/qest.mp4",
+  "maps": {
+    "/Game/Team_eun_DetectiveOffice": {
+      "game_mode": "None"
+    },
+    "/Game/Main": {
+      "game_mode": "None"
+    },
+    "/Game/BlankDefault/Levels/Blank_Empty": {
+      "game_mode": "None"
+    },
+    "/Game/DetectiveOffice/Levels/SL_DetectiveOffice_lighting": {
+      "game_mode": "None"
+    }
+  }
+}
