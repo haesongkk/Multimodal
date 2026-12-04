@@ -74,9 +74,8 @@ Plugins/**/Intermediate/*
 # Cache files for the editor to use
 DerivedDataCache/*
 
-# Fab licensed source assets: acquire through each collaborator's library.
+# Raw Fab source downloads stay local; imported StylizedKitchen runtime assets are tracked with Git LFS.
 /Content/StylizedKitchen/
-/Content/ExternalAssets/StylizedKitchen/
 
 #bat file
 
