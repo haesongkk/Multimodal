@@ -43,3 +43,9 @@ Content/
 - 최신 이동 전 백업: `Saved/FolderOrganizationBackup_Approved_73c256c6`
 - 최초 백업: `Saved/FolderOrganizationBackup_20261111`
 - 기존 `Outputs/VarcoCat`, `Outputs/VarcoDetective` 작업 묶음과 루트 참고 이미지는 이번 에셋 정리 범위 밖으로 유지했다.
+
+## 2026-12-06 추가 정리 (Unreal MCP)
+
+- `/Game/StaticMeshes/SM_OldConditioner`, `/Game/StaticMeshes/SM_OldConditioner_AtlasTexture`: `Old_Air_Conditioner` 이동 후 남은 ObjectRedirector. 참조자 0개를 확인하고 Unreal MCP `AssetTools.delete`로 에디터에서 강제 삭제했다. 에디터가 디스크 파일을 지우지 못해 남은 `.uasset` 2개와 빈 `Content/StaticMeshes` 폴더는 git에서 제거했다. 프로젝트 리다이렉터는 다시 0개다.
+- 루트의 `varco-detective-refined.png`를 `Outputs/VarcoDetective/`로 옮겼다(규칙 1: 검토용 이미지는 `Outputs`).
+- 예외 유지: `Content/Fab`은 Fab/Megascans 임포트가 사용하는 공급자 필수 경로(`/Game/Fab`)라 이동하지 않았다(규칙 3.1). `Collections`, `Developers`, `__ExternalActors__`, `__ExternalObjects__`는 엔진 관리 폴더라 그대로 둔다(규칙 3.2).
