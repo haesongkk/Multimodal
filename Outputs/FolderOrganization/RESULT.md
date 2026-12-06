@@ -43,3 +43,33 @@ Content/
 - 최신 이동 전 백업: `Saved/FolderOrganizationBackup_Approved_73c256c6`
 - 최초 백업: `Saved/FolderOrganizationBackup_20261111`
 - 기존 `Outputs/VarcoCat`, `Outputs/VarcoDetective` 작업 묶음과 루트 참고 이미지는 이번 에셋 정리 범위 밖으로 유지했다.
+
+## 2026-12-06 추가 정리 (Unreal MCP)
+
+- `/Game/StaticMeshes/SM_OldConditioner`, `/Game/StaticMeshes/SM_OldConditioner_AtlasTexture`: `Old_Air_Conditioner` 이동 후 남은 ObjectRedirector. 참조자 0개를 확인하고 Unreal MCP `AssetTools.delete`로 에디터에서 강제 삭제했다. 에디터가 디스크 파일을 지우지 못해 남은 `.uasset` 2개와 빈 `Content/StaticMeshes` 폴더는 git에서 제거했다. 프로젝트 리다이렉터는 다시 0개다.
+- 루트의 `varco-detective-refined.png`를 `Outputs/VarcoDetective/`로 옮겼다(규칙 1: 검토용 이미지는 `Outputs`).
+- 예외 유지: `Content/Fab`은 Fab/Megascans 임포트가 사용하는 공급자 필수 경로(`/Game/Fab`)라 이동하지 않았다(규칙 3.1). `Collections`, `Developers`, `__ExternalActors__`, `__ExternalObjects__`는 엔진 관리 폴더라 그대로 둔다(규칙 3.2).
+
+## 2026-12-06 미사용 에셋 삭제 (Unreal MCP, 사용자 승인)
+
+- 기준: `01_Maps`의 게임 맵과 `Config`에서 참조하는 에셋부터 레퍼런스를 따라가 도달하지 못하고, 데모·샌드박스 맵에서도 쓰지 않는 에셋.
+- 사용자가 고른 범위: 통째로 안 쓰는 외부 팩 전체 + 일부만 쓰는 팩 안의 미사용분. 에디터 `AssetTools.delete`로 1,108개 삭제.
+  - `Content/ExternalAssets/Japan_Street_Narrow_Alley`: 382개
+  - `Content/ExternalAssets/KayKit_Restaurant_Bits`: 152개
+  - `Content/ExternalAssets/KayKit_Forest_Nature_Pack`: 107개
+  - `Content/ExternalAssets/UnrealTemplates`: 107개
+  - `Content/ExternalAssets/KayKit_Resource_Bits`: 78개
+  - `Content/Fab/Megascans`: 76개
+  - `Content/ExternalAssets/KayKit_City_Builder_Bits`: 63개
+  - `Content/ExternalAssets/KayKit_Furniture_Bits`: 55개
+  - `Content/Fab/Materials`: 26개
+  - `Content/ExternalAssets/Free_Realistic_Cardboard_Boxes`: 25개
+  - `Content/ExternalAssets/NYCStreetProps`: 15개
+  - `Content/ExternalAssets/Wood_Utility_Poles`: 8개
+  - `Content/ExternalAssets/Monstera_Plant_in_Pot`: 7개
+  - `Content/Fab/Textures`: 6개
+  - `Content/ExternalAssets/Wall_Bundle`: 1개
+- 유지: `Content/Fab/MaterialFunctions`·`MaterialParameterCollection`, `Fab/Textures/Standard/T_Default_WindNoise`(남은 `QMF_WindGust`가 참조), `Content/Multimodal` 안의 미사용 11개, 데모·샌드박스 맵 6개와 그 맵에서만 쓰는 에셋 260개.
+- 규칙 3.1 예외: 일부만 쓰는 팩(UnrealTemplates, Free_Realistic_Cardboard_Boxes, NYCStreetProps, Wood_Utility_Poles, Wall_Bundle, Fab)은 '팩 내부 구조 유지' 대신 사용자 지시에 따라 미사용분을 지웠다.
+- 확인: 남은 에셋 649개, 리다이렉터 0개, `/Game` 내부의 깨진 의존성 0개.
+- `SourceAssets/ExternalAssets`의 KayKit 원본 파일은 건드리지 않았다.
